@@ -1,12 +1,12 @@
 # KOORDINATOR — keadaan repo dalam satu halaman
 
-Dijana `BacktestShariah2/standard/koordinator.py` pada 2026-12-12 23:04 (waktu pelayan). Tiada rangkaian, tiada LLM, tiada penalaan — semuanya dibaca daripada fail keadaan repo. **Jangan ubah manual.**
+Dijana `BacktestShariah2/standard/koordinator.py` pada 2026-12-13 01:10 (waktu pelayan). Tiada rangkaian, tiada LLM, tiada penalaan — semuanya dibaca daripada fail keadaan repo. **Jangan ubah manual.**
 
 ## 0. Salinan kerja
 
 | Cawangan | HEAD | Commit di belakang origin/main | origin/main (fetch terakhir) |
 |---|---|---|---|
-| main | 2026-12-12 | 0 | 2026-12-12 |
+| main | 2026-12-13 | 0 | 2026-12-13 |
 
 
 Selari dengan `origin/main` pada fetch terakhir — angka kesegaran di bawah boleh dipercayai.
@@ -78,16 +78,16 @@ Jejak berasingan daripada §2. Semua di bawah ini dipacu oleh isyarat kaedah **M
 
 | Sumber | Terakhir | Umur (hari) | Status |
 |---|---|---|---|
-| Stor harga | 20261211 | 1 | OK |
-| Trend D10H2-r2 | 20261211 | 1 | OK |
-| Lejar Penuh | 2026-12-11 | 1 | OK |
-| portfolio_slot | 2026-12-11 | 1 | OK |
-| Papan Penganalisis | 2026-12-12 | 0 | OK |
-| RS pasaran | 2026-12-11 | 1 | OK |
-| Gred kumpulan | 2026-12-11 | 1 | OK |
+| Stor harga | 20261211 | 2 | OK |
+| Trend D10H2-r2 | 20261211 | 2 | OK |
+| Lejar Penuh | 2026-12-11 | 2 | OK |
+| portfolio_slot | 2026-12-11 | 2 | OK |
+| Papan Penganalisis | 2026-12-12 | 1 | OK |
+| RS pasaran | 2026-12-11 | 2 | OK |
+| Gred kumpulan | 2026-12-11 | 2 | OK |
 | SEC fundamental | fail diubah | 0 | OK |
 | Senarai bursa | fail diubah | 0 | OK |
-| Senarai Shariah (skrin Moomoo manual) | 2026-10-26 | 47 | **LEWAT 47 hari** (had 35 hari) |
+| Senarai Shariah (skrin Moomoo manual) | 2026-10-26 | 48 | **LEWAT 48 hari** (had 35 hari) |
 
 
 Ambang LEWAT: > 3 hari. Dua sebab biasa **bukan** kerosakan: hujung minggu atau cuti pasaran, dan salinan kerja yang lama (lihat §0). Periksa kedua-duanya, kemudian `penjaga_jadual` dan log workflow, sebelum menganggap saluran rosak.
