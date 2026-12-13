@@ -4,8 +4,8 @@
 
 Dijana `kajian/carian_setup/cs_mesin.py` (workflow `mesin_carian.yml`). Peraturan dikunci dalam `kajian/SPEC_CARIAN_SETUP.md` pindaan 14 Nov 2026 (n)(c). **Jangan sunting secara manual; `papan.csv` tambah-sahaja.**
 
-- Larian setakat ini: **10** (terakhir 2026-12-13); varian berskor terkumpul: **4,143** (1,214 kaedah M, 2,929 keluarga indikator).
-- Skor A > 0: 3,654. Dinilai pada saham tidak dilihat (15 terbaik setiap larian): 150; mengatasi rawak dalam K1, K2 DAN K3 dengan belian ≥ 300: **124**.
+- Larian setakat ini: **11** (terakhir 2026-12-13); varian berskor terkumpul: **4,558** (1,334 kaedah M, 3,224 keluarga indikator).
+- Skor A > 0: 4,017. Dinilai pada saham tidak dilihat (15 terbaik setiap larian): 165; mengatasi rawak dalam K1, K2 DAN K3 dengan belian ≥ 300: **136**.
 - Skor A = min dua era carian bagi [kelebihan kadar "naik lagi" atas saham rawak hari sama − 2 ralat piawai]. Semakin banyak varian dicuba, semakin melambung skor A terbaik; lajur B yang dibaca.
 
 ## 30 teratas ikut skor A (maks 2 setiap induk)
@@ -22,26 +22,26 @@ Dijana `kajian/carian_setup/cs_mesin.py` (workflow `mesin_carian.yml`). Peratura
 | 8 | 4 | `K11.r4_2` Supertrend(22, 1.6) bertukar naik | QA01+QF01 | F17 RS >= 90 DAN F18 dalam 15% dari puncak 52 minggu | +7.1 | 327 | 10.4 (7.2) | +3.7 / +2.1 / +4.0 |
 | 9 | 3 | `M111.1003` kaedah M111 (varian rawak) | QA05+QF01 | F17 RS >= 90 DAN F30 hari naik (tutup > buka) | +7.0 | 394 | 12.2 (7.5) | +4.7 / +3.6 / +8.0 |
 | 10 | 10 | `M159.1010` kaedah M159 (varian rawak) | QH02+QF01 | F14 ADX < 20 DAN F30 hari naik (tutup > buka) | +6.9 | 637 | 11.0 (5.2) | +5.4 / +8.8 / -3.8 |
-| 11 | 4 | `K11.r4_6` Supertrend(7, 1.1) bertukar naik | QA01+QF01 | F17 RS >= 90 DAN F18 dalam 15% dari puncak 52 minggu | +6.9 | 550 | 11.6 (6.9) | +4.0 / +4.4 / +9.0 |
-| 12 | 2 | `K13.r2_10` Stochastic(12) silang naik dari bawah 39 | QA01+QF01 | F17 RS >= 90 DAN F18 dalam 15% dari puncak 52 minggu | +6.9 | 395 | 14.9 (6.9) | +10.5 / +1.7 / +11.9 |
-| 13 | 8 | `M20.1008` kaedah M20 (varian rawak) | QA05+QF01 | F20 >= 30% di bawah puncak 52 minggu DAN F30 hari naik (tutup > buka) | +6.8 | 379 | 17.2 (10.3) | +4.6 / +7.5 / +8.5 |
-| 14 | 9 | `M124.1009` kaedah M124 (varian rawak) | QH07+QF01 | F11 MACD > isyarat DAN F22 volum 10 hari > volum 50 hari | +6.8 | 342 | 14.0 (7.1) | +10.8 / +2.3 / -6.4 |
-| 15 | 9 | `K09.r9_5` MACD(11,29,3) silang naik | QC05+QF01 | F14 ADX < 20 DAN F20 >= 30% di bawah puncak 52 minggu | +6.8 | 755 | 15.0 (9.1) | +7.4 / +5.4 / +4.2 |
-| 16 | 3 | `K02.r3_3` RSI(5) silang atas 56 | QA05+QF01 | F06 MA50 naik (lawan 20 bar lalu) DAN F20 >= 30% di bawah puncak 52 minggu | +6.7 | 498 | 13.9 (9.5) | +6.7 / +3.5 / +3.2 |
-| 17 | 3 | `K05.r3_7` tutup silang atas jalur atas BB(10, 1.9) | QC03+QF01 | F17 RS >= 90 DAN F29 tutup dalam 25% teratas julat hari | +6.7 | 371 | 10.5 (7.3) | +0.7 / +5.1 / +11.4 |
-| 18 | 9 | `K17.r9_5` undur ke ema9 yang naik (tol 2.3%) + atas MA200 | QH02+QF01 | F15 Supertrend naik DAN F18 dalam 15% dari puncak 52 minggu | +6.6 | 1,396 | 11.2 (4.2) | +6.9 / +6.8 / +23.2 |
-| 19 | 5 | `K18.r5_6` jatuh >= 6% dalam 25 hari | QC05+QF01 | F12 MACD > 0 DAN F14 ADX < 20 | +6.6 | 249 | 12.4 (9.3) | +7.9 / -1.1 / +0.8 |
-| 20 | 5 | `K08.r5_6` ema10 silang atas ema38 | QA02+QF01 | F03 tutup > MA200 DAN F22 volum 10 hari > volum 50 hari | +6.6 | 441 | 14.7 (7.4) | +7.0 / +7.0 / +10.6 |
-| 21 | 4 | `K24.r4_3` bar pembalikan (buka <= 13%, tutup >= 79% julat) | QC05+QF01 | F17 RS >= 90 DAN F18 dalam 15% dari puncak 52 minggu | +6.6 | 851 | 11.2 (6.5) | +4.3 / +5.7 / +3.7 |
-| 22 | 9 | `K17.r9_11` undur ke sma67 yang naik (tol 1.8%) | QH01+QF01 | F14 ADX < 20 DAN F22 volum 10 hari > volum 50 hari | +6.6 | 305 | 16.4 (8.3) | +8.2 / +9.7 / -0.9 |
-| 23 | 5 | `M125.1005` kaedah M125 (varian rawak) | QH02+QF01 | F11 MACD > isyarat DAN F29 tutup dalam 25% teratas julat hari | +6.6 | 843 | 12.9 (5.1) | +7.8 / +8.8 / -3.8 |
-| 24 | 3 | `K02.r3_11` RSI(3) silang atas 65 | QH02+QF01 | F11 MACD > isyarat DAN F15 Supertrend naik | +6.6 | 888 | 10.9 (5.4) | +5.3 / +5.6 / +22.2 |
-| 25 | 3 | `M14.1003` kaedah M14 (varian rawak) | QC04+QF01 | F17 RS >= 90 DAN F18 dalam 15% dari puncak 52 minggu | +6.6 | 1,952 | 14.1 (6.7) | +8.4 / +6.7 / +4.0 |
-| 26 | 4 | `M125.1004` kaedah M125 (varian rawak) | QH02+QF01 | F09 RSI14 > 60 DAN F11 MACD > isyarat | +6.5 | 899 | 10.6 (4.7) | +6.0 / +5.4 / -3.6 |
-| 27 | 5 | `M14.1005` kaedah M14 (varian rawak) | QC04+QF01 | F17 RS >= 90 DAN F18 dalam 15% dari puncak 52 minggu | +6.5 | 1,953 | 14.1 (6.7) | +8.4 / +6.8 / +3.5 |
-| 28 | 3 | `K05.r3_10` tutup silang atas jalur atas BB(59, 1.33) | QB03+QF01 | F17 RS >= 90 DAN F18 dalam 15% dari puncak 52 minggu | +6.5 | 599 | 13.5 (7.0) | +6.5 / +8.1 / +1.4 |
-| 29 | 8 | `K08.r8_9` ema6 silang atas ema27 | QA11+QF01 | F05 MA50 > MA200 DAN F30 hari naik (tutup > buka) | +6.5 | 715 | 13.1 (7.4) | +7.8 / +3.5 / +5.2 |
-| 30 | 8 | `K24.r8_7` bar pembalikan (buka <= 15%, tutup >= 80% julat) | QC05+QF01 | F17 RS >= 90 DAN F18 dalam 15% dari puncak 52 minggu | +6.4 | 892 | 11.4 (6.3) | +5.0 / +5.7 / +4.5 |
+| 11 | 11 | `M20.1011` kaedah M20 (varian rawak) | QA11+QF01 | F16 RS >= 70 DAN F18 dalam 15% dari puncak 52 minggu | +6.9 | 436 | 12.4 (8.2) | +6.1 / +3.9 / -1.6 |
+| 12 | 4 | `K11.r4_6` Supertrend(7, 1.1) bertukar naik | QA01+QF01 | F17 RS >= 90 DAN F18 dalam 15% dari puncak 52 minggu | +6.9 | 550 | 11.6 (6.9) | +4.0 / +4.4 / +9.0 |
+| 13 | 2 | `K13.r2_10` Stochastic(12) silang naik dari bawah 39 | QA01+QF01 | F17 RS >= 90 DAN F18 dalam 15% dari puncak 52 minggu | +6.9 | 395 | 14.9 (6.9) | +10.5 / +1.7 / +11.9 |
+| 14 | 8 | `M20.1008` kaedah M20 (varian rawak) | QA05+QF01 | F20 >= 30% di bawah puncak 52 minggu DAN F30 hari naik (tutup > buka) | +6.8 | 379 | 17.2 (10.3) | +4.6 / +7.5 / +8.5 |
+| 15 | 9 | `M124.1009` kaedah M124 (varian rawak) | QH07+QF01 | F11 MACD > isyarat DAN F22 volum 10 hari > volum 50 hari | +6.8 | 342 | 14.0 (7.1) | +10.8 / +2.3 / -6.4 |
+| 16 | 9 | `K09.r9_5` MACD(11,29,3) silang naik | QC05+QF01 | F14 ADX < 20 DAN F20 >= 30% di bawah puncak 52 minggu | +6.8 | 755 | 15.0 (9.1) | +7.4 / +5.4 / +4.2 |
+| 17 | 3 | `K02.r3_3` RSI(5) silang atas 56 | QA05+QF01 | F06 MA50 naik (lawan 20 bar lalu) DAN F20 >= 30% di bawah puncak 52 minggu | +6.7 | 498 | 13.9 (9.5) | +6.7 / +3.5 / +3.2 |
+| 18 | 3 | `K05.r3_7` tutup silang atas jalur atas BB(10, 1.9) | QC03+QF01 | F17 RS >= 90 DAN F29 tutup dalam 25% teratas julat hari | +6.7 | 371 | 10.5 (7.3) | +0.7 / +5.1 / +11.4 |
+| 19 | 9 | `K17.r9_5` undur ke ema9 yang naik (tol 2.3%) + atas MA200 | QH02+QF01 | F15 Supertrend naik DAN F18 dalam 15% dari puncak 52 minggu | +6.6 | 1,396 | 11.2 (4.2) | +6.9 / +6.8 / +23.2 |
+| 20 | 5 | `K18.r5_6` jatuh >= 6% dalam 25 hari | QC05+QF01 | F12 MACD > 0 DAN F14 ADX < 20 | +6.6 | 249 | 12.4 (9.3) | +7.9 / -1.1 / +0.8 |
+| 21 | 5 | `K08.r5_6` ema10 silang atas ema38 | QA02+QF01 | F03 tutup > MA200 DAN F22 volum 10 hari > volum 50 hari | +6.6 | 441 | 14.7 (7.4) | +7.0 / +7.0 / +10.6 |
+| 22 | 4 | `K24.r4_3` bar pembalikan (buka <= 13%, tutup >= 79% julat) | QC05+QF01 | F17 RS >= 90 DAN F18 dalam 15% dari puncak 52 minggu | +6.6 | 851 | 11.2 (6.5) | +4.3 / +5.7 / +3.7 |
+| 23 | 9 | `K17.r9_11` undur ke sma67 yang naik (tol 1.8%) | QH01+QF01 | F14 ADX < 20 DAN F22 volum 10 hari > volum 50 hari | +6.6 | 305 | 16.4 (8.3) | +8.2 / +9.7 / -0.9 |
+| 24 | 5 | `M125.1005` kaedah M125 (varian rawak) | QH02+QF01 | F11 MACD > isyarat DAN F29 tutup dalam 25% teratas julat hari | +6.6 | 843 | 12.9 (5.1) | +7.8 / +8.8 / -3.8 |
+| 25 | 3 | `K02.r3_11` RSI(3) silang atas 65 | QH02+QF01 | F11 MACD > isyarat DAN F15 Supertrend naik | +6.6 | 888 | 10.9 (5.4) | +5.3 / +5.6 / +22.2 |
+| 26 | 3 | `M14.1003` kaedah M14 (varian rawak) | QC04+QF01 | F17 RS >= 90 DAN F18 dalam 15% dari puncak 52 minggu | +6.6 | 1,952 | 14.1 (6.7) | +8.4 / +6.7 / +4.0 |
+| 27 | 4 | `M125.1004` kaedah M125 (varian rawak) | QH02+QF01 | F09 RSI14 > 60 DAN F11 MACD > isyarat | +6.5 | 899 | 10.6 (4.7) | +6.0 / +5.4 / -3.6 |
+| 28 | 5 | `M14.1005` kaedah M14 (varian rawak) | QC04+QF01 | F17 RS >= 90 DAN F18 dalam 15% dari puncak 52 minggu | +6.5 | 1,953 | 14.1 (6.7) | +8.4 / +6.8 / +3.5 |
+| 29 | 3 | `K05.r3_10` tutup silang atas jalur atas BB(59, 1.33) | QB03+QF01 | F17 RS >= 90 DAN F18 dalam 15% dari puncak 52 minggu | +6.5 | 599 | 13.5 (7.0) | +6.5 / +8.1 / +1.4 |
+| 30 | 8 | `K08.r8_9` ema6 silang atas ema27 | QA11+QF01 | F05 MA50 > MA200 DAN F30 hari naik (tutup > buka) | +6.5 | 715 | 13.1 (7.4) | +7.8 / +3.5 / +5.2 |
 
 ## Setiap larian
 
@@ -57,5 +57,6 @@ Dijana `kajian/carian_setup/cs_mesin.py` (workflow `mesin_carian.yml`). Peratura
 | 8 | 2026-11-29 | 414 | 367 | +6.8 | 15 | 14 |
 | 9 | 2026-12-06 | 418 | 367 | +7.3 | 15 | 11 |
 | 10 | 2026-12-13 | 420 | 366 | +6.9 | 15 | 10 |
+| 11 | 2026-12-13 | 415 | 363 | +6.9 | 15 | 12 |
 
 Kaveat: kumpulan B sudah dilihat berkali-kali (bukan tahanan bersih); tiada saham delist; setup di sini BUKAN calon papertrade tanpa keputusan pengguna berasingan.
