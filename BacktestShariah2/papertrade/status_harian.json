@@ -1,41 +1,22 @@
 {
  "beli": {
-  "tarikh": "2026-12-11",
-  "masa": "2026-12-11 23:29 MYT",
-  "isyarat": "2026-12-10",
-  "calon": 789,
-  "direkod": 776,
-  "dilangkau": 13,
+  "tarikh": "2026-12-14",
+  "masa": "2026-12-14 23:51 MYT",
+  "isyarat": "2026-12-11",
+  "calon": 1097,
+  "direkod": 1093,
+  "dilangkau": 4,
   "langkau": [
-   "CAH M13: buka 268.65 <= henti 270.45",
-   "BSM M13: buka 13.26 <= henti 13.31",
-   "ZETA M14: buka 33.09 <= henti 33.50",
-   "TS M14: buka 57.49 <= henti 58.17",
-   "ATEN M70: buka 36.46 <= henti 36.67",
-   "TRMD M70: buka 36.00 <= henti 37.41",
-   "BMRN M70: buka 66.34 <= henti 66.37",
-   "CHWY M70: buka 25.13 <= henti 25.53",
-   "YPF M125: isyarat batal pada buka (peraturan kaedah)",
-   "LSCC M153: isyarat batal pada buka (peraturan kaedah)",
-   "AVGO M153: isyarat batal pada buka (peraturan kaedah)",
-   "GPRE M153: isyarat batal pada buka (peraturan kaedah)",
-   "CLS M153: isyarat batal pada buka (peraturan kaedah)"
+   "SAIL M08: buka 24.60 > buka_maks 24.37",
+   "ASML M13: buka 1308.11 <= henti 1383.33",
+   "CAH M153: isyarat batal pada buka (peraturan kaedah)",
+   "RYAAY M153: isyarat batal pada buka (peraturan kaedah)"
   ],
-  "saham_unik": 257,
-  "sumber_buka": "buka sementara yfinance 10:29 NY",
-  "fail": "claude_388.csv",
-  "belian_semula": 180,
-  "buka_lewat": [
-   "NSYS M20",
-   "NSYS M49",
-   "NSYS N27X36",
-   "NSYS N36X14",
-   "NSYS N36X16",
-   "NSYS N36X36",
-   "NSYS N47X16",
-   "NSYS N47X36",
-   "NSYS N56X17"
-  ]
+  "saham_unik": 343,
+  "sumber_buka": "buka sementara yfinance 10:51 NY",
+  "fail": "claude_395.csv",
+  "belian_semula": 316,
+  "buka_lewat": []
  },
  "malam": {
   "sesi": "2026-12-11",
