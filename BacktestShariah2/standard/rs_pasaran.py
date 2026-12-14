@@ -35,6 +35,17 @@ def univ_stor():
         return set()
 
 
+def univ_f3():
+    """Saham papertrade F Top 100 (jejak_f3/isyarat.csv): diimbas atas semua saham AS, jadi kebanyakannya tiada dalam
+    stor harga. Ditulis juga supaya posisi_f3.py boleh mengisi RS mereka (14 Dis 2026)."""
+    import csv
+    p = os.path.join(BS2, 'jejak_f3', 'isyarat.csv')
+    if not os.path.exists(p):
+        return set()
+    with open(p, encoding='utf-8') as f:
+        return {r['saham'] for r in csv.DictReader(f) if r.get('saham')}
+
+
 def senarai(us):
     s = set(K.senarai()) | us
     return sorted(t for t in s if t and t.replace('.', '').replace('-', '').isalnum())
@@ -95,6 +106,7 @@ def main(argv=None):
     ap.add_argument('--semua', action='store_true', help='tulis semua saham pasaran (lalai: ticker stor harga sahaja)')
     a = ap.parse_args(argv)
     us = univ_stor()
+    us = us | univ_f3() if us else us
     os.makedirs(a.keluar, exist_ok=True)
     if a.cache and os.path.exists(a.cache):
         D = pd.read_pickle(a.cache); c, gagal = D['c'], D.get('gagal', [])

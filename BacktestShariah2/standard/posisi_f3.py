@@ -128,6 +128,29 @@ def gred_baharu(kunci, tarikh, sementara):
     return out
 
 
+RS = ['rs_rating', 'gred_rs', 'rs_sah', 'rs_tanda', 'rs_industri', 'rs_sumber']
+
+
+def isi_rs_kosong(lama, folder_rs=os.path.join(BS2, 'data', 'rs')):
+    """Isi lajur RS yang kosong (saham di luar stor Shariah: RS seluruh pasaran baru ditulis untuk saham F sejak
+    14 Dis 2026) daripada data/rs/rs_pasaran.csv pada tarikh isyarat. Lajur gred lain tidak disentuh (gred keseluruhan
+    tidak memakai RS). Pulang bilangan yang diisi."""
+    sys.path.insert(0, HERE)
+    import gred as G
+    perlu = [k for k, g in lama.items() if not g.get('rs_rating')]
+    n, cache = 0, {}
+    for saham, t in perlu:
+        if t not in cache:
+            cache[t] = G.baca_rs_pasaran(folder_rs, t)
+        pas, atas = cache[t]
+        if pas is None or saham not in pas.index:
+            continue
+        x = pas.loc[saham].to_dict(); x['rs_sumber'] = 'pasaran'
+        G.isi_rs(lama[(saham, t)], x, atas)
+        n += 1
+    return n
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--lejar', default=LEJAR); ap.add_argument('--keluar', default=KELUAR)
@@ -147,6 +170,7 @@ def main(argv=None):
         tarikh = max(iso(r['tarikh_isyarat']) for r in L)
         with tempfile.TemporaryDirectory() as tmp:
             lama.update(gred_baharu(perlu, tarikh, tmp))
+    n_rs = isi_rs_kosong(lama) if not a.tanpa_gred else 0
     for r in R:
         g = lama.get((r['saham'], r['tarikh_isyarat']), {})
         r.update({k: g.get(k, '') for k in GRED})
@@ -156,7 +180,7 @@ def main(argv=None):
     with open(a.keluar, 'w', newline='', encoding='utf-8') as fh:
         w = csv.DictWriter(fh, LAJUR); w.writeheader(); w.writerows(R)
     print(f'posisi_f3: {len(R)} baris ({sum(not r["keluar"] for r in R)} dipegang lorong 1, '
-          f'{sum(r["tutup_semua"] for r in R)} tutup semua); gred baharu {len(perlu) if not a.tanpa_gred else 0} -> {a.keluar}')
+          f'{sum(r["tutup_semua"] for r in R)} tutup semua); RS diisi {n_rs}; gred baharu {len(perlu) if not a.tanpa_gred else 0} -> {a.keluar}')
 
 
 if __name__ == '__main__':
