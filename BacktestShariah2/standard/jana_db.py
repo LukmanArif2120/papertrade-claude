@@ -1560,6 +1560,18 @@ def main(argv=None):
         docs['harian/trend'] = dict(TS.bawa_semalam(TS.dokumen(H, TS.alam(a.folder, H), nota_h, I), lama), dibina=dibina)
         docs['posisi/lorong2'] = dict(L2.dokumen(H, a.folder), dibina=dibina, harga_hingga=f'{S} tutup')
         docs['harian/stage'] = dict(ST.dokumen(H, TS.alam(a.folder, H), I), dibina=dibina)
+        # saham papertrade F di luar stor Shariah (standard/papar_f3.py, dijana jejak_f.yml): tambah baris yang belum ada
+        try:
+            import papar_f3 as PF
+            for k, p in (('harian/trend', PF.TREND), ('harian/stage', PF.STAGE)):
+                if os.path.exists(p):
+                    d, n = PF.gabung(dict(docs[k]), json.load(open(p, encoding='utf-8')))
+                    if bait(d) <= 0.95 * HAD_DB:
+                        docs[k] = d
+                    else:
+                        print(f'amaran: {k} + F melebihi had db; baris F tidak ditambah', file=sys.stderr)
+        except Exception as e3:  # noqa: BLE001
+            print(f'amaran: gabung trend/stage F gagal: {e3!r}', file=sys.stderr)
         try:  # posisi/jalur: jalur jangkaan ke hadapan (carta kedua helaian posisi)
             import jalur_jangka as JJ
             docs['posisi/jalur'] = dict(JJ.dokumen(H, docs['posisi/lorong2'].get('rows')),

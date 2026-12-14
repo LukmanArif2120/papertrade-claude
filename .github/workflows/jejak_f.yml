@@ -69,6 +69,8 @@ jobs:
           # posisi F bentuk Papertrade C untuk dashboard (Posisi / Akaun → Papertrade F; standard/posisi_f3.py, 11 Dis 2026).
           # Gagal di sini tidak menghalang lejar F: posisi.csv lama kekal dan dashboard memapar data semalam.
           python3 BacktestShariah2/standard/posisi_f3.py || echo "::warning::posisi_f3.py gagal"
+          # Trend / 52W / Stage / Sejak beli bagi saham F di luar stor Shariah (standard/papar_f3.py, 14 Dis 2026)
+          python3 BacktestShariah2/standard/papar_f3.py --stor "$H" || echo "::warning::papar_f3.py gagal"
           # ntfy hanya apabila hari baharu diproses (Lejar berjalan dua kali sehari; tiada mesej berganda)
           if [ "$(cat BacktestShariah2/jejak_f3/hari.csv | wc -l)" -gt "$N0" ]; then
             { echo "pesan<<AKHIR"; python3 $J ntfy; echo "AKHIR"; } >> "$GITHUB_OUTPUT"
