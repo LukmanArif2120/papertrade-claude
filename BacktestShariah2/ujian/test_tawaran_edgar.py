@@ -143,5 +143,25 @@ class TestCutiPersekutuan(unittest.TestCase):
         self.assertFalse(any('20261111' in u for u in dicuba))
 
 
+
+class TestTutupTanpaJadual(unittest.TestCase):
+    """14 Dis 2026: indeks 7 Dis memberi 403 (bukan cuti persekutuan) dan edgar.yml tersangkut seminggu."""
+    def test_403_dilangkau_jika_hari_kemudian_berjaya(self):
+        def ambil(url):
+            if '20261207' in url:
+                raise RuntimeError(f'{url}: HTTP 403')
+            return INDEKS.split('\n')[0] + '\n'
+        kod, st = TestBelumTerbit.jalan(self, ambil, hingga='2026-12-09', mula='2026-12-07')
+        self.assertEqual((kod, st['gagal'], st['hari_terakhir']), (0, [], '2026-12-09'))
+        self.assertEqual(len(st['langkau_403']), 1)
+
+    def test_403_semua_hari_kekal_gagal(self):
+        def ambil(url):
+            raise RuntimeError(f'{url}: HTTP 403')
+        kod, st = TestBelumTerbit.jalan(self, ambil, hingga='2026-12-09', mula='2026-12-07')
+        self.assertEqual(kod, 1)
+        self.assertNotIn('hari_terakhir', st)
+        self.assertNotIn('langkau_403', st)
+
 if __name__ == '__main__':
     unittest.main()

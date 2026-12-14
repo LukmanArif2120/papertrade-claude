@@ -189,6 +189,10 @@ def jalan(a):
     tik = {c: [t for t in ts] for c, ts in peta.items()}
     univ = universe()
     rekod, calon, proses, gagal = [], [], [], []
+    # 403 pada hari lepas = indeks tiada (cuti / EDGAR ditutup tanpa jadual; SEC beri 403, bukan 404) ATAU sekatan sebenar.
+    # Sejak 14 Dis 2026 (7 Dis tersangkut seminggu): cuba hari seterusnya; jika hari kemudian berjaya, hari 403 itu dilangkau
+    # dan direkod dalam `langkau_403`; jika tiada hari kemudian berjaya, kekal gagal seperti dahulu.
+    tunda, langkau = [], []
     for d in list(hari_kerja(mula, hingga))[:a.maks_hari]:
         url = INDEKS.format(y=d.year, q=(d.month - 1) // 3 + 1, d=d.strftime('%Y%m%d'))
         try:
@@ -196,7 +200,8 @@ def jalan(a):
         except Exception as e:
             if d == hingga:     # hari terakhir: indeks mungkin belum terbit; cuba semula larian seterusnya
                 break
-            gagal.append(f'{d}: {e}'); break
+            tunda.append(f'{d}: {e}'); continue
+        langkau += tunda; tunda = []
         if teks is None:            # 404: cuti (hari lepas) atau belum terbit (hari terakhir: jangan tanda diproses)
             if d == hingga:
                 break
@@ -223,6 +228,7 @@ def jalan(a):
             for t in saham:
                 x = dict(status=status, saham=t, tarikh=r0.tarikh, borang=r0.borang, akses=akses, pembeli=pembeli)
                 (calon if status == 'calon' else rekod).append(x)
+    gagal = tunda + gagal
     tambah, tamat = kemas_ambil(rekod)
     if calon:
         p = os.path.join(EDGAR, 'calon.csv')
@@ -232,8 +238,11 @@ def jalan(a):
         st['hari_terakhir'] = proses[-1]
     st.update(dijana=datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC'), hari=proses[-15:], ditambah=tambah, ditamatkan=tamat,
               calon=len(calon), gagal=gagal[:20], ua_rahsia=bool(os.environ.get('SEC_USER_AGENT')))
+    if langkau:
+        st['langkau_403'] = sorted(set(st.get('langkau_403', [])) | set(langkau))[-30:]
     json.dump(st, open(stp, 'w'), ensure_ascii=False, indent=1)
-    print(json.dumps(dict(hari=proses, ditambah=tambah, ditamatkan=tamat, calon=len(calon), gagal=gagal[:5]), ensure_ascii=False))
+    print(json.dumps(dict(hari=proses, ditambah=tambah, ditamatkan=tamat, calon=len(calon), gagal=gagal[:5], langkau_403=langkau),
+                     ensure_ascii=False))
     return 1 if gagal and not proses else 0
 
 
