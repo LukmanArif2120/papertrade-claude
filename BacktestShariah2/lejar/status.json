@@ -114,8 +114,8 @@
    "sesi_terakhir_lama": "2026-12-03"
   }
  ],
- "sesi_terakhir": "2026-12-11",
- "kemaskini": "2026-12-12 11:29 MYT",
+ "sesi_terakhir": "2026-12-14",
+ "kemaskini": "2026-12-15 17:15 MYT",
  "bil_kaedah": 232,
  "larian": [
   {
@@ -741,6 +741,19 @@
     "N113X36 DDS: laras x0.9309"
    ],
    "masa_s": 340
+  },
+  {
+   "sesi": "2026-12-14",
+   "beli": 1523,
+   "tutup": 2307,
+   "langkau": 14,
+   "isyarat": 8532,
+   "terbuka": 74339,
+   "tunggu": 943,
+   "kaedah_isyarat": 161,
+   "ralat": [],
+   "nota": [],
+   "masa_s": 486
   }
  ]
 }

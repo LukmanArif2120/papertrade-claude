@@ -1,11 +1,11 @@
 # Banding Papertrade C dengan Lejar Penuh (fasa 1)
 
-Dijana oleh `standard/lejar.py banding`. Lejar bermula 2026-10-15; sesi terakhir 2026-12-11. Kunci: kaedah + saham + tarikh_isyarat. Beza dijangka: sumber harga (C: Moomoo; lejar: yfinance), had 10 sekaedah dan keutamaan 431 dalam C (lejar membeli semua isyarat).
+Dijana oleh `standard/lejar.py banding`. Lejar bermula 2026-10-15; sesi terakhir 2026-12-14. Kunci: kaedah + saham + tarikh_isyarat. Beza dijangka: sumber harga (C: Moomoo; lejar: yfinance), had 10 sekaedah dan keutamaan 431 dalam C (lejar membeli semua isyarat).
 
-- Posisi C (isyarat >= 2026-10-15): 40447; ada dalam lejar: 26810; tiada: 13637 {'isyarat ada, dipegang lejar': 13461, 'tiada isyarat dalam lejar': 149, 'isyarat batal pada buka (peraturan kaedah)': 8, 'isyarat ada, belum diproses': 15, 'saham tidak cair': 4}
-- Posisi lejar: 110260 (C hanya 40447; lejar 2.7×)
-- Harga beli berbeza > 0.5%: 195 daripada 26810
-- Status keluar sama: 26795 daripada 26810; berbeza: 15
+- Posisi C (isyarat >= 2026-10-15): 41538; ada dalam lejar: 27529; tiada: 14009 {'isyarat ada, dipegang lejar': 13833, 'tiada isyarat dalam lejar': 149, 'isyarat batal pada buka (peraturan kaedah)': 8, 'isyarat ada, belum diproses': 15, 'saham tidak cair': 4}
+- Posisi lejar: 111783 (C hanya 41538; lejar 2.7×)
+- Harga beli berbeza > 0.5%: 195 daripada 27529
+- Status keluar sama: 27513 daripada 27529; berbeza: 16
 
 ## Harga beli berbeza > 0.5%
 
@@ -81,8 +81,9 @@ Dijana oleh `standard/lejar.py banding`. Lejar bermula 2026-10-15; sesi terakhir
 - M124 TS 2026-11-09: C keluar 2026-11-20 / lejar keluar 2026-11-23 isyarat keluar
 - N50X17 JBSS 2026-11-16: C keluar 2026-11-25 / lejar keluar 2026-12-08 isyarat keluar
 - M106 JBSS 2026-11-17: C keluar 2026-11-27 / lejar terbuka
-- M34 INSW 2026-12-07: C terbuka / lejar keluar 2026-12-11 henti
-- M92 INSW 2026-12-07: C terbuka / lejar keluar 2026-12-11 henti
+- M34 INSW 2026-12-07: C keluar 2026-12-14 / lejar keluar 2026-12-11 henti
+- M79 INSW 2026-12-07: C terbuka / lejar keluar 2026-12-14 henti
+- M92 INSW 2026-12-07: C keluar 2026-12-14 / lejar keluar 2026-12-11 henti
 - M111 INSW 2026-12-07: C terbuka / lejar keluar 2026-12-11 henti
 - M13 SBH 2026-10-15: C keluar 2026-10-19 / lejar keluar 2026-10-20 henti
 - M18 MHK 2026-10-27: C keluar 2026-11-05 / lejar keluar 2026-11-02 sasaran
