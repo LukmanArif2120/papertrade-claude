@@ -1,12 +1,12 @@
 # KOORDINATOR — keadaan repo dalam satu halaman
 
-Dijana `BacktestShariah2/standard/koordinator.py` pada 2026-12-13 02:52 (waktu pelayan). Tiada rangkaian, tiada LLM, tiada penalaan — semuanya dibaca daripada fail keadaan repo. **Jangan ubah manual.**
+Dijana `BacktestShariah2/standard/koordinator.py` pada 2026-12-15 06:14 (waktu pelayan). Tiada rangkaian, tiada LLM, tiada penalaan — semuanya dibaca daripada fail keadaan repo. **Jangan ubah manual.**
 
 ## 0. Salinan kerja
 
 | Cawangan | HEAD | Commit di belakang origin/main | origin/main (fetch terakhir) |
 |---|---|---|---|
-| main | 2026-12-13 | 0 | 2026-12-13 |
+| main | 2026-12-15 | 0 | 2026-12-15 |
 
 
 Selari dengan `origin/main` pada fetch terakhir — angka kesegaran di bawah boleh dipercayai.
@@ -31,7 +31,7 @@ REVERSE menguji **signal dan indikator** untuk ENTRY/HOLD/EXIT. Ia **tidak** men
 
 | Sumber | Hari dagangan | Mula | Akhir | Suku (anggaran) | Baris | Cukup? |
 |---|---|---|---|---|---|---|
-| RS pasaran | 30 | 2026-10-30 | 2026-12-11 | 0.5 |  | tidak |
+| RS pasaran | 30 | 2026-11-02 | 2026-12-14 | 0.5 |  | tidak |
 | Gred kumpulan | 55 | 2026-09-25 | 2026-12-11 | 0.9 |  | tidak |
 | SEC EPS/hasil | 4123 | 2009-04-15 | 2026-12-11 | 65.4 | 272405 | ya |
 | SEC earnings 8-K | 5477 | 2004-08-23 | 2026-12-11 | 86.9 | 180449 | ya |
@@ -78,16 +78,16 @@ Jejak berasingan daripada §2. Semua di bawah ini dipacu oleh isyarat kaedah **M
 
 | Sumber | Terakhir | Umur (hari) | Status |
 |---|---|---|---|
-| Stor harga | 20261211 | 2 | OK |
-| Trend D10H2-r2 | 20261211 | 2 | OK |
-| Lejar Penuh | 2026-12-11 | 2 | OK |
-| portfolio_slot | 2026-12-11 | 2 | OK |
-| Papan Penganalisis | 2026-12-12 | 1 | OK |
-| RS pasaran | 2026-12-11 | 2 | OK |
-| Gred kumpulan | 2026-12-11 | 2 | OK |
+| Stor harga | 20261214 | 1 | OK |
+| Trend D10H2-r2 | 20261214 | 1 | OK |
+| Lejar Penuh | 2026-12-11 | 4 | **LEWAT 4 hari** |
+| portfolio_slot | 2026-12-11 | 4 | **LEWAT 4 hari** |
+| Papan Penganalisis | 2026-12-12 | 3 | OK |
+| RS pasaran | 2026-12-14 | 1 | OK |
+| Gred kumpulan | 2026-12-11 | 4 | **LEWAT 4 hari** |
 | SEC fundamental | fail diubah | 0 | OK |
 | Senarai bursa | fail diubah | 0 | OK |
-| Senarai Shariah (skrin Moomoo manual) | 2026-10-26 | 48 | **LEWAT 48 hari** (had 35 hari) |
+| Senarai Shariah (skrin Moomoo manual) | 2026-10-26 | 50 | **LEWAT 50 hari** (had 35 hari) |
 
 
 Ambang LEWAT: > 3 hari. Dua sebab biasa **bukan** kerosakan: hujung minggu atau cuti pasaran, dan salinan kerja yang lama (lihat §0). Periksa kedua-duanya, kemudian `penjaga_jadual` dan log workflow, sebelum menganggap saluran rosak.

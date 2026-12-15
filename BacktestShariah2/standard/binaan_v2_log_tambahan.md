@@ -880,3 +880,11 @@ Audit akhir (semua tab, 1900px dan 1600px, mod Padat): **tiada kegagalan berat**
 - Direkod 1093 (343 saham; belian semula 316; fail claude_395.csv); dilangkau 4. Harga: buka sementara yfinance 10:51 NY.
 - Dilangkau: SAIL M08: buka 24.60 > buka_maks 24.37; ASML M13: buka 1308.11 <= henti 1383.33; CAH M153: isyarat batal pada buka (peraturan kaedah); RYAAY M153: isyarat batal pada buka (peraturan kaedah).
 - Tiada order. Tiada wang sebenar.
+
+## 2026-12-15 13:45 MYT — GitHub Actions: kemas kini + imbas (sesi AS 2026-12-14)
+- Keluar baharu 1433 (C {'isyarat': 1139, 'henti': 266, 'sasaran': 11, 'masa': 16}, M {'isyarat': 1}); menunggu buka sesi seterusnya: 759.
+- Harga beli sementara dibetulkan kepada buka rasmi bar harian: 281 (beza > 0.5%: 34). Tidak dibeli baharu: tiada.
+- Senarai beli 823 baris (331 saham, 142 kaedah; 37 daripada watchlist; belian semula 204). Ditolak: {'dipegang': 3875, 'had': 3296, 'tidak_cair': 238, 'ambil_alih': 258, 'henti_beli': 10, 'kelas_berganda': 32}.
+- Watchlist 507 (baharu 221, dibuang 212, ke senarai beli 37). Isyarat direkod: 8532 (data/isyarat/2026-12-14_malam.csv.gz).
+- Ralat kaedah: tiada. Nota: M SNDK M81: buka stor 208.69 lawan harga_beli 1643.505 (> 15%; split/data tidak sepadan) — tidak dinilai; C SENEB M11: buka stor 36.43 lawan harga_beli 184.38 (> 15%; split/data tidak sepadan) — tidak dinilai; C SENEA M99: buka stor 37.14 lawan harga_beli 185.68 (> 15%; split/data tidak sepadan) — tidak dinilai; C SNDK M73: buka stor 164.21 lawan harga_beli 1313.65 (> 15%; split/data tidak sepadan) — tidak dinilai; C SENEA M89: buka stor 36.85 lawan harga_beli 184.25 (> 15%; split/data tidak sepadan) — tidak dinilai; C SNDK M76: buka stor 178.42 lawan harga_beli 1427.38 (> 15%; split/data tidak sepadan) — tidak dinilai; C SNDK M81: buka stor 178.42 lawan harga_beli 1427.38 (> 15%; split/data tidak sepadan) — tidak dinilai; C SNDK M13: buka stor 169.57 lawan harga_beli 1356.6 (> 15%; split/data tidak sepadan) — tidak dinilai.
+- Tiada order. Tiada wang sebenar.
