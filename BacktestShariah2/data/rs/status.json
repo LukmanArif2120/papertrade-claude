@@ -1,11 +1,10 @@
 {
- "dijana": "2026-12-15 05:26 UTC",
- "sesi_terakhir": "2026-12-14",
- "saham_pasaran": 3425,
- "saham_ditulis": 1371,
+ "dijana": "2026-12-15 23:23 UTC",
+ "sesi_terakhir": "2026-12-15",
+ "saham_pasaran": 3356,
+ "saham_ditulis": 1422,
  "gagal_tarik": 0,
  "spy_atas200": {
-  "2026-11-02": true,
   "2026-11-03": true,
   "2026-11-04": true,
   "2026-11-05": true,
@@ -34,6 +33,7 @@
   "2026-12-09": false,
   "2026-12-10": false,
   "2026-12-11": false,
-  "2026-12-14": false
+  "2026-12-14": false,
+  "2026-12-15": false
  }
 }
