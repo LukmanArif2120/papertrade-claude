@@ -1,6 +1,6 @@
 # CANTAS — calon berhenti direkod (label maklumat bulanan; bukan tindakan)
 
-Dijana 2026-12-15 09:17 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga 2026-12-14. Pradaftar `standard/SPEC_CANTAS.md`. **Tiada Lejar atau kad skor diubah**; cantas sebenar = keputusan pengguna dalam `koordinator/keputusan.csv`.
+Dijana 2026-12-15 11:01 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga 2026-12-14. Pradaftar `standard/SPEC_CANTAS.md`. **Tiada Lejar atau kad skor diubah**; cantas sebenar = keputusan pengguna dalam `koordinator/keputusan.csv`.
 
 > **Status keputusan (kad skor, harga 2026-12-14):** TERBUKTI 0 · CALON 0 · BELUM CUKUP 120 · GAGAL 109 · NEGATIF 0. Rejim QQQ OFF sejak 2026-10-16. Hanya **TERBUKTI** layak untuk wang sebenar (`laporan/KAD_SKOR.md`); nombor dalam laporan ini BUKAN keputusan dan tidak boleh dibaca sebagai pangkat untuk wang sebenar.
 
@@ -11,7 +11,7 @@ Dijana 2026-12-15 09:17 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga
 | C1 | 13 |
 | C2 | 109 |
 | C3 | 0 |
-| C4 | 100 |
+| C4 | 109 |
 | C5 | 0 |
 
 | Kaedah | Status kad | Peraturan | Sebab | Bulan berturut |
@@ -36,14 +36,14 @@ Dijana 2026-12-15 09:17 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga
 | `M76` Undercut & Rally pada Low Pent | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 2 |
 | `M02` MACD + SMA200 | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M106` DMI Wilder | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
-| `M128` Inventory Retracement Bar (IRB | GAGAL | C2 | pantau BERSARA | 1 |
+| `M128` Inventory Retracement Bar (IRB | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M13` Garis Trend Action/Safety Line | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M148` Natural Number Method | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
-| `M150` Trend Bar Failure (Brooks) | GAGAL | C2 | pantau BERSARA | 1 |
+| `M150` Trend Bar Failure (Brooks) | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M160` Measured Move Up | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M47` Holy Grail Raschke | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
-| `M50` Elder Triple Screen | GAGAL | C2 | pantau BERSARA | 1 |
-| `M57` Landry Trend Knockout (TKO) | GAGAL | C1, C2 | henti hari-0 23% daripada 256 posisi; pantau BERSARA | 1 |
+| `M50` Elder Triple Screen | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
+| `M57` Landry Trend Knockout (TKO) | GAGAL | C1, C2, C4 | henti hari-0 23% daripada 256 posisi; pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M92` CCI-50 | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N06X36` Golden cross MA50/MA200 → kelu | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N07X16` Tiga MA tersusun → keluar bila | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
@@ -88,24 +88,24 @@ Dijana 2026-12-15 09:17 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga
 | `N36X36` Pocket pivot → keluar selepas  | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N37X14` Gap and go → keluar bila rsi14 | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N37X16` Gap and go → keluar bila super | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
-| `N37X17` Gap and go → keluar bila adx14 | GAGAL | C2 | pantau BERSARA | 1 |
+| `N37X17` Gap and go → keluar bila adx14 | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N37X36` Gap and go → keluar selepas DU | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N38X36` VCP pecah → keluar selepas DUA | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N39X36` NR7 kemudian pecah → keluar se | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
-| `N40X36` OBV tinggi baharu + MA50 → kel | GAGAL | C2 | pantau BERSARA | 1 |
+| `N40X36` OBV tinggi baharu + MA50 → kel | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N41X16` CMF20>0 + tutup>EMA20 → keluar | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N41X36` CMF20>0 + tutup>EMA20 → keluar | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
-| `N42X14` Lonjakan volum 2x → keluar bil | GAGAL | C2 | pantau BERSARA | 1 |
+| `N42X14` Lonjakan volum 2x → keluar bil | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N42X15` Lonjakan volum 2x → ekori Chan | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N42X16` Lonjakan volum 2x → keluar bil | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N42X17` Lonjakan volum 2x → keluar bil | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
-| `N42X36` Lonjakan volum 2x → keluar sel | GAGAL | C2 | pantau BERSARA | 1 |
+| `N42X36` Lonjakan volum 2x → keluar sel | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N43X36` Undur EMA8 + penapis MA50 → ke | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N45X16` Undur EMA21 cerun positif → ke | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N45X36` Undur EMA21 cerun positif → ke | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N47X16` NR7 + EMA9>EMA21 → keluar bila | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N47X36` NR7 + EMA9>EMA21 → keluar sele | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
-| `N48X36` Inside day pecah → keluar sele | GAGAL | C2 | pantau BERSARA | 1 |
+| `N48X36` Inside day pecah → keluar sele | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N50X17` Mampat + pecah volum 1.5x → ke | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N51X16` BB squeeze + Supertrend → kelu | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N51X36` BB squeeze + Supertrend → kelu | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
