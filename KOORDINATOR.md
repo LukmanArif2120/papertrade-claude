@@ -1,6 +1,6 @@
 # KOORDINATOR — keadaan repo dalam satu halaman
 
-Dijana `BacktestShariah2/standard/koordinator.py` pada 2026-12-15 06:14 (waktu pelayan). Tiada rangkaian, tiada LLM, tiada penalaan — semuanya dibaca daripada fail keadaan repo. **Jangan ubah manual.**
+Dijana `BacktestShariah2/standard/koordinator.py` pada 2026-12-15 09:12 (waktu pelayan). Tiada rangkaian, tiada LLM, tiada penalaan — semuanya dibaca daripada fail keadaan repo. **Jangan ubah manual.**
 
 ## 0. Salinan kerja
 
@@ -32,12 +32,12 @@ REVERSE menguji **signal dan indikator** untuk ENTRY/HOLD/EXIT. Ia **tidak** men
 | Sumber | Hari dagangan | Mula | Akhir | Suku (anggaran) | Baris | Cukup? |
 |---|---|---|---|---|---|---|
 | RS pasaran | 30 | 2026-11-02 | 2026-12-14 | 0.5 |  | tidak |
-| Gred kumpulan | 55 | 2026-09-25 | 2026-12-11 | 0.9 |  | tidak |
-| SEC EPS/hasil | 4123 | 2009-04-15 | 2026-12-11 | 65.4 | 272405 | ya |
-| SEC earnings 8-K | 5477 | 2004-08-23 | 2026-12-11 | 86.9 | 180449 | ya |
+| Gred kumpulan | 56 | 2026-09-25 | 2026-12-14 | 0.9 |  | tidak |
+| SEC EPS/hasil | 4124 | 2009-04-15 | 2026-12-14 | 65.5 | 272422 | ya |
+| SEC earnings 8-K | 5478 | 2004-08-23 | 2026-12-14 | 87.0 | 180457 | ya |
 
 
-Leg **RS/gred**: terbaik **55 / 250** hari dagangan. Peristiwa sah ialah fungsi deterministik stor harga, jadi join peristiwa × data titik-masa boleh dibuat **retrospektif** — yang perlu ditunggu ialah masa, bukan kod.
+Leg **RS/gred**: terbaik **56 / 250** hari dagangan. Peristiwa sah ialah fungsi deterministik stor harga, jadi join peristiwa × data titik-masa boleh dibuat **retrospektif** — yang perlu ditunggu ialah masa, bukan kod.
 
 
 Leg **SEC** tidak menunggu: nilai pertama difail = titik-masa retrospektif sejak 2009 (`SPEC_FASA2.md` §4.1). Halangannya **liputan ticker**: 2848 daripada 3302 ticker universe ada data EPS/hasil, 0 belum diisi. Universe REVERSE kira-kira 2,300 setahun.
@@ -84,7 +84,7 @@ Jejak berasingan daripada §2. Semua di bawah ini dipacu oleh isyarat kaedah **M
 | portfolio_slot | 2026-12-11 | 4 | **LEWAT 4 hari** |
 | Papan Penganalisis | 2026-12-12 | 3 | OK |
 | RS pasaran | 2026-12-14 | 1 | OK |
-| Gred kumpulan | 2026-12-11 | 4 | **LEWAT 4 hari** |
+| Gred kumpulan | 2026-12-14 | 1 | OK |
 | SEC fundamental | fail diubah | 0 | OK |
 | Senarai bursa | fail diubah | 0 | OK |
 | Senarai Shariah (skrin Moomoo manual) | 2026-10-26 | 50 | **LEWAT 50 hari** (had 35 hari) |
