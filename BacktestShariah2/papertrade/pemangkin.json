@@ -196,6 +196,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Warren Buffett’s Wife Could Own Nearly 11 Times More Of NVDA, AAPL And MSFT Than Berkshire Through One Index Fund",
+    "tarikh": "2026-12-15",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://stocktwits.com/news-articles/markets/equity/warren-buffett-will-wife-nvidia-apple-microsoft-17-million/cN5Us6nRaGk?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Apple Rises 25% in a Year: Buy, Sell or Hold the AAPL Stock?",
     "tarikh": "2026-12-14",
     "selepas_tutup": false,
@@ -842,16 +850,7 @@
  "AGL": {
   "dikumpul": "2026-12-15",
   "sumber_pemangkin": "yahoo",
-  "berita": [
-   {
-    "tajuk": "agilon health (AGL) Stock Looks About Right Given Its Sales Base",
-    "tarikh": "2026-12-04",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/agilon-health-agl-stock-looks-071626680.html?.tsrc=rss",
-    "sumber": "yahoo"
-   }
-  ],
+  "berita": [],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -1387,16 +1386,7 @@
  "ANF": {
   "dikumpul": "2026-12-15",
   "sumber_pemangkin": "yahoo",
-  "berita": [
-   {
-    "tajuk": "Is Abercrombie & Fitch (ANF) Undervalued After Strong Q3 Results And Higher Guidance?",
-    "tarikh": "2026-12-04",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/abercrombie-fitch-anf-undervalued-strong-061119618.html?.tsrc=rss",
-    "sumber": "yahoo"
-   }
-  ],
+  "berita": [],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -3232,14 +3222,6 @@
     "selepas_tutup": false,
     "hari_lalu": 3,
     "url": "https://finance.yahoo.com/energy/articles/lng-canada-phase-2-order-130754258.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Baker Hughes (BKR) Secures LNG Canada Phase 2 Order With Four Compression Trains",
-    "tarikh": "2026-12-12",
-    "selepas_tutup": false,
-    "hari_lalu": 3,
-    "url": "https://finance.yahoo.com/energy/articles/baker-hughes-bkr-secures-lng-110940575.html?.tsrc=rss",
     "sumber": "yahoo"
    },
    {
@@ -7110,14 +7092,6 @@
     "hari_lalu": 11,
     "url": "https://finance.yahoo.com/markets/stocks/articles/does-fastly-fsly-potential-rally-135502387.html?.tsrc=rss",
     "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Fastly (FSLY) Stock Could Be 39% Overvalued On Cash Flow Outlook",
-    "tarikh": "2026-12-04",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/fastly-fsly-stock-could-39-081133830.html?.tsrc=rss",
-    "sumber": "yahoo"
    }
   ],
   "analisis": [],
@@ -7777,14 +7751,6 @@
     "selepas_tutup": false,
     "hari_lalu": 11,
     "url": "https://finance.yahoo.com/markets/stocks/articles/w-w-grainger-gww-down-153021907.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "W.W. Grainger (GWW) Expands Its AI Push, Is The Stock Fully Priced?",
-    "tarikh": "2026-12-04",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/w-w-grainger-gww-expands-081205014.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -10679,6 +10645,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Warren Buffett’s Wife Could Own Nearly 11 Times More Of NVDA, AAPL And MSFT Than Berkshire Through One Index Fund",
+    "tarikh": "2026-12-15",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://stocktwits.com/news-articles/markets/equity/warren-buffett-will-wife-nvidia-apple-microsoft-17-million/cN5Us6nRaGk?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Microsoft (MSFT) Said An Internal Glitch Caused Its Azure Storage Outage",
     "tarikh": "2026-12-14",
     "selepas_tutup": true,
@@ -11608,11 +11582,11 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
-    "tajuk": "Cathie Wood’s ARK Invest Trims NVDA Stock For Second Week, Doubles Down On This Gene-Editing Company",
-    "tarikh": "2026-12-14",
-    "selepas_tutup": true,
-    "hari_lalu": 1,
-    "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-trims-nvda-stock-for-second-week-doubles-down-on-this-gene-editing-company/cN5UF8lRaG4?.tsrc=rss",
+    "tajuk": "Warren Buffett’s Wife Could Own Nearly 11 Times More Of NVDA, AAPL And MSFT Than Berkshire Through One Index Fund",
+    "tarikh": "2026-12-15",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://stocktwits.com/news-articles/markets/equity/warren-buffett-will-wife-nvidia-apple-microsoft-17-million/cN5Us6nRaGk?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -12486,16 +12460,7 @@
  "PAYX": {
   "dikumpul": "2026-12-15",
   "sumber_pemangkin": "yahoo",
-  "berita": [
-   {
-    "tajuk": "Paychex (PAYX) Stock May Be 40% Undervalued On Cash Flow",
-    "tarikh": "2026-12-04",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/paychex-payx-stock-may-40-081456183.html?.tsrc=rss",
-    "sumber": "yahoo"
-   }
-  ],
+  "berita": [],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -12937,16 +12902,7 @@
  "PNR": {
   "dikumpul": "2026-12-15",
   "sumber_pemangkin": "yahoo",
-  "berita": [
-   {
-    "tajuk": "Pentair (PNR) Stock May Be Undervalued On Future Cash Flow",
-    "tarikh": "2026-12-04",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/pentair-pnr-stock-may-undervalued-081252405.html?.tsrc=rss",
-    "sumber": "yahoo"
-   }
-  ],
+  "berita": [],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -15382,14 +15338,6 @@
     "hari_lalu": 11,
     "url": "https://finance.yahoo.com/markets/stocks/articles/data-center-construction-altering-investment-121246854.html?.tsrc=rss",
     "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Is Steel Dynamics (STLD) Still Cheap After A 297% Five Year Run?",
-    "tarikh": "2026-12-04",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/steel-dynamics-stld-still-cheap-061428715.html?.tsrc=rss",
-    "sumber": "yahoo"
    }
   ],
   "analisis": [],
@@ -16354,14 +16302,6 @@
     "hari_lalu": 1,
     "url": "https://finance.yahoo.com/energy/articles/totalenergies-enxtpa-tte-lifts-casa-140758406.html?.tsrc=rss",
     "sumber": "yahoo"
-   },
-   {
-    "tajuk": "What Could TotalEnergies (ENXTPA:TTE) Risk In Germany's Offshore Wind Dispute?",
-    "tarikh": "2026-12-11",
-    "selepas_tutup": false,
-    "hari_lalu": 4,
-    "url": "https://finance.yahoo.com/energy/articles/could-totalenergies-enxtpa-tte-risk-131519896.html?.tsrc=rss",
-    "sumber": "yahoo"
    }
   ],
   "analisis": [],
@@ -17292,16 +17232,7 @@
  "WAY": {
   "dikumpul": "2026-12-15",
   "sumber_pemangkin": "yahoo",
-  "berita": [
-   {
-    "tajuk": "Waystar (WAY) Stock May Trade Above Fair Value Despite a 24% Slide",
-    "tarikh": "2026-12-04",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/waystar-way-stock-may-trade-071630681.html?.tsrc=rss",
-    "sumber": "yahoo"
-   }
-  ],
+  "berita": [],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
