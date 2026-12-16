@@ -1,9 +1,9 @@
 {
- "dijana": "2026-12-15 22:21 UTC",
+ "dijana": "2026-12-16 09:38 UTC",
  "sumber": "https://scanner.tradingview.com/america/scan",
  "tv": {
-  "baris": 4022,
-  "jumlah_padan": 4022,
+  "baris": 4021,
+  "jumlah_padan": 4021,
   "harga_min": 5.0,
   "medan_tiada_data": [
    "is_shariah_compliant"
@@ -11,7 +11,7 @@
   "is_shariah_compliant": {
    "benar": 0,
    "salah": 0,
-   "tiada": 4022
+   "tiada": 4021
   }
  },
  "etf": {
