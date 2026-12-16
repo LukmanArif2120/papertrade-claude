@@ -4,7 +4,7 @@
 
 > Ujian dalam laporan ini memakai posisi DITUTUP sahaja dengan SE berkelompok ikut hari beli. Ujian plasebo 7 Nov 2026 (`laporan/PLASEBO_GATE.md`) mengukur SE jenis itu meluluskan pemilihan rawak sehingga 45% masa, dan penapisan keluar memesongkan sampel ditutup. Bilangan "terbukti NEGATIF/positif" di bawah ialah DIAGNOSTIK, bukan label kaedah; label yang sah hanya dalam kad skor.
 
-Dijana 2026-12-16 11:53 UTC oleh `standard/kaedah_terbaik.py`. Rekod analisis sahaja.
+Dijana 2026-12-16 17:23 UTC oleh `standard/kaedah_terbaik.py`. Rekod analisis sahaja.
 
 Papan Penganalisis (`laporan/PENGANALISIS.md`) sudah membanding semua kaedah dan dijana semula setiap malam. Dokumen ini tidak mengulanginya — ia menjawab soalan yang mesti dijawab **dahulu** sebelum mana-mana pangkat boleh dipercayai.
 
@@ -12,13 +12,13 @@ Papan Penganalisis (`laporan/PENGANALISIS.md`) sudah membanding semua kaedah dan
 
 ## 1. Jawapan pendek
 
-**4 kaedah lulus ujian itu — tetapi baca bahagian 3a sebelum mempercayainya.** Daripada 186 kaedah yang mempunyai cukup posisi ditutup untuk diuji, **157 terbukti NEGATIF** pada BH-FDR q ≤ 0.05 dengan ralat piawai berkelompok ikut hari beli, dan **4 terbukti positif**.
+**4 kaedah lulus ujian itu — tetapi baca bahagian 3a sebelum mempercayainya.** Daripada 189 kaedah yang mempunyai cukup posisi ditutup untuk diuji, **160 terbukti NEGATIF** pada BH-FDR q ≤ 0.05 dengan ralat piawai berkelompok ikut hari beli, dan **4 terbukti positif**.
 
 Itu bukan bermakna semua kaedah buruk. Ia bermakna tingkap hadapan masih terlalu pendek, dan bahagian 2 menunjukkan mengapa pangkat yang anda lihat sekarang tidak boleh diguna.
 
 ## 2. Adakah pangkat backtest meramal prestasi hadapan?
 
-Korelasi mentah jangkaan backtest lawan pulangan realisasi Papertrade C merentas **128 kaedah**: Spearman rho **-0.776**, p 0.0000.
+Korelasi mentah jangkaan backtest lawan pulangan realisasi Papertrade C merentas **128 kaedah**: Spearman rho **-0.777**, p 0.0000.
 
 Negatif. Dibaca mentah, itu bermakna kaedah dengan backtest LEBIH BAIK berprestasi LEBIH BURUK ke hadapan — dan itu akan menjadi dapatan yang besar. **Ia salah.**
 
@@ -26,36 +26,36 @@ Jangkaan backtest berkorelasi **+0.878** dengan hari pegang backtest — sepele:
 
 | Korelasi | rho | p |
 |---|---|---|
-| Mentah: backtest → realisasi | **-0.776** | 0.0000 |
+| Mentah: backtest → realisasi | **-0.777** | 0.0000 |
 | Separa, kawal lebar henti | -0.751 | 0.0000 |
-| **Separa, kawal hari pegang** | **-0.117** | **0.1886** |
+| **Separa, kawal hari pegang** | **-0.106** | **0.2325** |
 
-Mengawal hari pegang, korelasi bertukar daripada -0.776 kepada **-0.117** dan **tidak lagi signifikan** (p 0.189). Jadi tanda negatif itu **artifak panjang tingkap**, bukan bukti pangkat terbalik.
+Mengawal hari pegang, korelasi bertukar daripada -0.777 kepada **-0.106** dan **tidak lagi signifikan** (p 0.233). Jadi tanda negatif itu **artifak panjang tingkap**, bukan bukti pangkat terbalik.
 
 **Kesimpulan bahagian ini:** pangkat backtest tidak mempunyai kuasa ramalan yang boleh diukur pada data hadapan sekarang — tidak positif, tidak negatif. Jadi "kaedah teratas papan" bukan jawapan kepada "kaedah terbaik".
 
 ## 3. Ada kaedah yang positif secara boleh ukur?
 
-Ujian: purata pulangan realisasi setiap kaedah dengan ≥ 20 posisi ditutup, t dengan ralat piawai **berkelompok ikut hari beli** (posisi hari sama bergerak bersama pasaran), BH-FDR q ≤ 0.05 merentas 186 kaedah yang diuji.
+Ujian: purata pulangan realisasi setiap kaedah dengan ≥ 20 posisi ditutup, t dengan ralat piawai **berkelompok ikut hari beli** (posisi hari sama bergerak bersama pasaran), BH-FDR q ≤ 0.05 merentas 189 kaedah yang diuji.
 
 | Kaedah | n | Hari beli | Realisasi | Median | Menang | t | p | FDR | Backtest hari |
 |---|---|---|---|---|---|---|---|---|---|
-| `M102` Stockbee SLTB | 303 | 44 | -3.25% | -2.78% | 3% | -16.0 | 0.0000 | **lulus** | 15.6 |
-| `M131` Ross Hook (Joe Ross) | 114 | 31 | -6.84% | -6.39% | 0% | -20.4 | 0.0000 | **lulus** | 30.3 |
-| `M125` 2-Bar Breakout | 180 | 36 | -10.15% | -8.84% | 0% | -18.5 | 0.0000 | **lulus** | 443.0 |
-| `M12` Parabolic SAR | 251 | 43 | -5.38% | -4.67% | 6% | -14.9 | 0.0000 | **lulus** | 23.2 |
-| `M147` Improved Three-Bar Pullbac | 56 | 20 | -14.91% | -14.89% | 0% | -36.8 | 0.0000 | **lulus** | 441.7 |
-| `M136` Short/Intermediate-term Lo | 189 | 37 | -10.28% | -9.79% | 0% | -29.6 | 0.0000 | **lulus** | 343.2 |
-| `M79` Radge: 20% Flipper | 146 | 34 | -10.91% | -12.30% | 3% | -18.7 | 0.0000 | **lulus** | 59.8 |
-| `M49` Ichimoku (Tutup Atas Awan  | 251 | 43 | -5.12% | -3.55% | 0% | -14.2 | 0.0000 | **lulus** | 34.2 |
-| `M54` IBD Power Trend | 151 | 34 | -6.64% | -6.12% | 1% | -19.9 | 0.0000 | **lulus** | 36.8 |
-| `M55` Guppy GMMA | 221 | 39 | -5.57% | -4.55% | 1% | -15.3 | 0.0000 | **lulus** | 28.2 |
+| `M102` Stockbee SLTB | 319 | 44 | -3.24% | -2.79% | 3% | -16.9 | 0.0000 | **lulus** | 15.6 |
+| `M131` Ross Hook (Joe Ross) | 121 | 31 | -6.81% | -6.40% | 0% | -20.3 | 0.0000 | **lulus** | 30.3 |
+| `M125` 2-Bar Breakout | 194 | 36 | -10.04% | -8.78% | 0% | -18.6 | 0.0000 | **lulus** | 443.0 |
+| `M12` Parabolic SAR | 271 | 44 | -5.36% | -4.70% | 6% | -14.9 | 0.0000 | **lulus** | 23.2 |
+| `M147` Improved Three-Bar Pullbac | 57 | 20 | -14.86% | -14.86% | 0% | -36.8 | 0.0000 | **lulus** | 441.7 |
+| `M136` Short/Intermediate-term Lo | 201 | 37 | -10.26% | -9.79% | 0% | -30.3 | 0.0000 | **lulus** | 343.2 |
+| `M55` Guppy GMMA | 236 | 41 | -5.40% | -4.42% | 2% | -14.5 | 0.0000 | **lulus** | 28.2 |
+| `M79` Radge: 20% Flipper | 152 | 34 | -10.93% | -12.36% | 4% | -21.0 | 0.0000 | **lulus** | 59.8 |
+| `M49` Ichimoku (Tutup Atas Awan  | 262 | 45 | -5.13% | -3.58% | 0% | -14.2 | 0.0000 | **lulus** | 34.2 |
+| `M54` IBD Power Trend | 161 | 35 | -6.63% | -6.12% | 1% | -22.1 | 0.0000 | **lulus** | 36.8 |
 
-**157 daripada 186 kaedah terbukti negatif; 4 terbukti positif.** Jadual di atas 10 teratas ikut p.
+**160 daripada 189 kaedah terbukti negatif; 4 terbukti positif.** Jadual di atas 10 teratas ikut p.
 
 Calon positif terbaik ialah `N75X14` RSI14 < 40 tanpa penapis x X14: **+5.47%** atas 128 posisi ditutup merentas 25 hari beli, kadar menang 84%, median +5.12%, t +6.78, p 0.0000.
 
-Ia **bertahan** pembetulan pelbagai ujian (p 0.0000 ≤ ambang BH 0.0226 merentas 186 kaedah). Itu syarat statistik sahaja; bahagian 3a menunjukkan mengapa ia masih belum boleh dibaca sebagai kelebihan.
+Ia **bertahan** pembetulan pelbagai ujian (p 0.0000 ≤ ambang BH 0.0238 merentas 189 kaedah). Itu syarat statistik sahaja; bahagian 3a menunjukkan mengapa ia masih belum boleh dibaca sebagai kelebihan.
 
 ### 3a. HAD YANG MENGIKAT: ujian ini melihat posisi DITUTUP sahaja
 
@@ -78,11 +78,11 @@ Jadi mana-mana kaedah bersasaran yang muncul positif di sini, dan mana-mana kaed
 
 | Kumpulan backtest | Kaedah | Posisi masih terbuka | Realisasi purata | Positif |
 |---|---|---|---|---|
-| pegang ≤ 10 hari | 20 | 10% | -1.37% | 0/18 |
-| pegang 11–20 hari | 27 | 20% | -3.40% | 0/27 |
-| pegang > 20 hari | 85 | 46% | -7.53% | 2/60 |
+| pegang ≤ 10 hari | 20 | 8% | -1.41% | 0/18 |
+| pegang 11–20 hari | 27 | 17% | -3.37% | 0/27 |
+| pegang > 20 hari | 85 | 43% | -7.58% | 1/62 |
 
-Kaedah pegang-panjang mempunyai **46% posisi masih terbuka**, jadi "realisasi" bagi mereka hanyalah himpunan posisi yang dihentikan awal — yang paling buruk daripada taburan. Angka itu bukan prestasi kaedah; ia prestasi hentinya dalam tiga minggu.
+Kaedah pegang-panjang mempunyai **43% posisi masih terbuka**, jadi "realisasi" bagi mereka hanyalah himpunan posisi yang dihentikan awal — yang paling buruk daripada taburan. Angka itu bukan prestasi kaedah; ia prestasi hentinya dalam tiga minggu.
 
 ## 5. "Setiap kaedah ada sebab musabab daripada pakar" — ya, dan ini yang diukur
 
@@ -99,22 +99,22 @@ Semakan 2000-saham-AS ialah yang paling menuntut kerana ia menguji kaedah LENGKA
 
 ## 6. Bila pangkat kaedah boleh dipercayai
 
-Sisihan piawai pulangan setiap posisi (median dalam-kaedah): **6.66 mata**.
+Sisihan piawai pulangan setiap posisi (median dalam-kaedah): **6.70 mata**.
 
 | Untuk membezakan dua kaedah yang berbeza | Perlu posisi DITUTUP setiap kaedah |
 |---|---|
 | 3.0 mata setiap posisi | ~39 |
-| 2.0 mata setiap posisi | ~87 |
-| 1.0 mata setiap posisi | ~348 |
-| 0.5 mata setiap posisi | ~1,392 |
+| 2.0 mata setiap posisi | ~88 |
+| 1.0 mata setiap posisi | ~351 |
+| 0.5 mata setiap posisi | ~1,406 |
 
-Sekarang: median **99** posisi ditutup setiap kaedah, maksimum **387**. Jadi perbezaan bawah ~2 mata setiap posisi belum boleh dilihat bagi hampir semua kaedah.
+Sekarang: median **101** posisi ditutup setiap kaedah, maksimum **390**. Jadi perbezaan bawah ~2 mata setiap posisi belum boleh dilihat bagi hampir semua kaedah.
 
 ## 7. Syor
 
 1. **Jangan pilih kaedah sekarang.** Pangkat backtest tiada kuasa ramalan yang boleh diukur (bahagian 2); mana-mana kaedah yang kelihatan positif pada posisi ditutup tertakluk kepada penapisan keluar (bahagian 3a), dan lift yang dipadan ikut hari beli tidak bertahan BH-FDR bagi satu kaedah pun.
 2. **Betulkan kecacatan henti hari-0 dahulu.** `REVERSE/KOLAM_EKOR.md` §4a: 421 daripada 1,770 posisi dibeli dan dihentikan pada hari masuk dengan kadar menang 0.00% kerana paras henti terletak dalam julat intrabar hari masuk. Itu bukan prestasi kaedah, itu pepijat pelaksanaan, dan ia mencemari setiap pangkat di atas.
-3. **Perhatikan kaedah pegang-pendek dahulu.** Hanya kumpulan ≤ 10 hari ada data yang hampir matang (10% masih terbuka lawan 46% bagi pegang-panjang). Pangkat pegang-panjang tidak bermakna sebelum satu tempoh pegang penuh berlalu.
+3. **Perhatikan kaedah pegang-pendek dahulu.** Hanya kumpulan ≤ 10 hari ada data yang hampir matang (8% masih terbuka lawan 43% bagi pegang-panjang). Pangkat pegang-panjang tidak bermakna sebelum satu tempoh pegang penuh berlalu.
 4. **Baca semula selepas 6 bulan.** Papan dijana semula setiap malam tanpa kos. Jadual bahagian 6 memberi bilangan posisi yang diperlukan.
 
 **Ia tidak akan mencapai +10%/bulan.** Kaedah teratas papan ikut skor sebulan memberi +3.40% dengan status BELUM CUKUP dan 0 posisi hadapan matang. Lihat `REVERSE/SASARAN.md`.

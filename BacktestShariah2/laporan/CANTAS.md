@@ -1,10 +1,10 @@
 # CANTAS — calon berhenti direkod (label maklumat bulanan; bukan tindakan)
 
-Dijana 2026-12-16 11:53 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga 2026-12-14. Pradaftar `standard/SPEC_CANTAS.md`. **Tiada Lejar atau kad skor diubah**; cantas sebenar = keputusan pengguna dalam `koordinator/keputusan.csv`.
+Dijana 2026-12-16 17:25 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga 2026-12-15. Pradaftar `standard/SPEC_CANTAS.md`. **Tiada Lejar atau kad skor diubah**; cantas sebenar = keputusan pengguna dalam `koordinator/keputusan.csv`.
 
-> **Status keputusan (kad skor, harga 2026-12-14):** TERBUKTI 0 · CALON 0 · BELUM CUKUP 118 · GAGAL 111 · NEGATIF 0. Rejim QQQ OFF sejak 2026-10-16. Hanya **TERBUKTI** layak untuk wang sebenar (`laporan/KAD_SKOR.md`); nombor dalam laporan ini BUKAN keputusan dan tidak boleh dibaca sebagai pangkat untuk wang sebenar.
+> **Status keputusan (kad skor, harga 2026-12-15):** TERBUKTI 0 · CALON 0 · BELUM CUKUP 118 · GAGAL 111 · NEGATIF 0. Rejim QQQ OFF sejak 2026-10-16. Hanya **TERBUKTI** layak untuk wang sebenar (`laporan/KAD_SKOR.md`); nombor dalam laporan ini BUKAN keputusan dan tidak boleh dibaca sebagai pangkat untuk wang sebenar.
 
-**Calon cantas: 118 daripada 229 kaedah.** Dicadangkan untuk keputusan (calon ≥ 2 bulan berturut): **18** — `M127`, `M35`, `M46`, `M23`, `M74`, `M49`, `M29`, `M18`, `M08`, `M14`, `M102`, `M03`, `M159`, `M20`, `M70`, `M76`, `M19`, `M123`.
+**Calon cantas: 118 daripada 229 kaedah.** Dicadangkan untuk keputusan (calon ≥ 2 bulan berturut): **18** — `M127`, `M35`, `M23`, `M46`, `M74`, `M49`, `M29`, `M18`, `M08`, `M14`, `M102`, `M03`, `M159`, `M20`, `M70`, `M76`, `M19`, `M123`.
 
 | Peraturan | Bilangan |
 |---|---|
@@ -18,20 +18,20 @@ Dijana 2026-12-16 11:53 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga
 |---|---|---|---|---|
 | `M03` BB Break + Divergence RSI | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 2 |
 | `M08` SMA20 + SMA200 | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 2 |
-| `M102` Stockbee SLTB | GAGAL | C1, C2, C4 | henti hari-0 30% daripada 592 posisi; pantau BERSARA; GAGAL 2 larian berturut | 2 |
-| `M123` CCI Correction (Lambert, Chart | GAGAL | C1, C2, C4 | henti hari-0 32% daripada 344 posisi; pantau BERSARA; GAGAL 2 larian berturut | 2 |
+| `M102` Stockbee SLTB | GAGAL | C1, C2, C4 | henti hari-0 30% daripada 593 posisi; pantau BERSARA; GAGAL 2 larian berturut | 2 |
+| `M123` CCI Correction (Lambert, Chart | GAGAL | C1, C2, C4 | henti hari-0 32% daripada 345 posisi; pantau BERSARA; GAGAL 2 larian berturut | 2 |
 | `M127` Slingshot Bullish | BELUM CUKUP | C1 | henti hari-0 25% daripada 126 posisi | 2 |
-| `M14` Walking with the Whales | GAGAL | C1, C2, C4 | henti hari-0 22% daripada 1426 posisi; pantau BERSARA; GAGAL 2 larian berturut | 2 |
+| `M14` Walking with the Whales | GAGAL | C1, C2, C4 | henti hari-0 22% daripada 1443 posisi; pantau BERSARA; GAGAL 2 larian berturut | 2 |
 | `M159` Heikin-Ashi Trend | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 2 |
-| `M18` EMA9/21 Pullback | GAGAL | C1, C2, C4 | henti hari-0 23% daripada 717 posisi; pantau BERSARA; GAGAL 2 larian berturut | 2 |
+| `M18` EMA9/21 Pullback | GAGAL | C1, C2, C4 | henti hari-0 23% daripada 722 posisi; pantau BERSARA; GAGAL 2 larian berturut | 2 |
 | `M19` Sneaky Pivot (proksi harian) | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 2 |
 | `M20` EMA10/15 Crossover + Sudut | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 2 |
-| `M23` Breitstein Kapitulasi + Kesina | BELUM CUKUP | C1 | henti hari-0 36% daripada 152 posisi | 2 |
-| `M29` EMA3 + RSI75 + Stokastik | BELUM CUKUP | C1 | henti hari-0 26% daripada 78 posisi | 2 |
-| `M35` Pocket Pivot Morales & Kacher | BELUM CUKUP | C1 | henti hari-0 24% daripada 483 posisi | 2 |
+| `M23` Breitstein Kapitulasi + Kesina | BELUM CUKUP | C1 | henti hari-0 36% daripada 153 posisi | 2 |
+| `M29` EMA3 + RSI75 + Stokastik | BELUM CUKUP | C1 | henti hari-0 25% daripada 79 posisi | 2 |
+| `M35` Pocket Pivot Morales & Kacher | BELUM CUKUP | C1 | henti hari-0 24% daripada 485 posisi | 2 |
 | `M46` Jurang Naik Boleh Beli (Buyabl | BELUM CUKUP | C1 | henti hari-0 32% daripada 44 posisi | 2 |
-| `M49` Ichimoku (Tutup Atas Awan + Te | BELUM CUKUP | C1 | henti hari-0 22% daripada 492 posisi | 2 |
-| `M70` Pecahan Hari Dalam | GAGAL | C1, C2, C4 | henti hari-0 49% daripada 680 posisi; pantau BERSARA; GAGAL 2 larian berturut | 2 |
+| `M49` Ichimoku (Tutup Atas Awan + Te | BELUM CUKUP | C1 | henti hari-0 22% daripada 498 posisi | 2 |
+| `M70` Pecahan Hari Dalam | GAGAL | C1, C2, C4 | henti hari-0 49% daripada 685 posisi; pantau BERSARA; GAGAL 2 larian berturut | 2 |
 | `M74` Lulus Baharu Trend Template Mi | BELUM CUKUP | C1 | henti hari-0 21% daripada 144 posisi | 2 |
 | `M76` Undercut & Rally pada Low Pent | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 2 |
 | `M02` MACD + SMA200 | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
@@ -43,7 +43,7 @@ Dijana 2026-12-16 11:53 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga
 | `M160` Measured Move Up | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M47` Holy Grail Raschke | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M50` Elder Triple Screen | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
-| `M57` Landry Trend Knockout (TKO) | GAGAL | C1, C2, C4 | henti hari-0 23% daripada 256 posisi; pantau BERSARA; GAGAL 2 larian berturut | 1 |
+| `M57` Landry Trend Knockout (TKO) | GAGAL | C1, C2, C4 | henti hari-0 23% daripada 262 posisi; pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M66` IBD Undur Pertama ke Purata 50 | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M92` CCI-50 | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N06X36` Golden cross MA50/MA200 → kelu | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
