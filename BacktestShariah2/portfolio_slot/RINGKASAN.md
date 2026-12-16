@@ -9,10 +9,10 @@ Tempoh: 2026-10-16 hingga 2026-12-15 (42 sesi). SPY dalam tempoh sama: -10.95% (
 | Portfolio | Pulangan % | MDD % | Posisi dipegang | Dagangan keluar | Kadar menang % | Purata untung keluar % |
 |---|---|---|---|---|---|---|
 | RS_10 — RS pasaran tertinggi | -4.27 | -9.46 | 10 | 8 | 12 | -9.47 |
-| RAWAK_10 — Rawak (kawalan) | -9.75 | -13.97 | 10 | 9 | 0 | -20.05 |
-| GABUNGAN_10 — Gabungan kaedah beku | -7.14 | -9.96 | 6 | 46 | 13 | -1.58 |
+| RAWAK_10 — Rawak (kawalan) | -10.18 | -14.39 | 10 | 11 | 0 | -17.01 |
+| GABUNGAN_10 — Gabungan kaedah beku | -6.75 | -9.59 | 4 | 48 | 15 | -1.70 |
 | TOP1_10 — Kaedah #1 sahaja | +1.10 | -7.29 | 8 | 60 | 0 | -1.87 |
-| RAWAK_KAEDAH_10 — Kaedah rawak (kawalan gabungan) | -9.47 | -16.96 | 10 | 11 | 9 | -13.56 |
+| RAWAK_KAEDAH_10 — Kaedah rawak (kawalan gabungan) | -9.56 | -16.96 | 10 | 11 | 9 | -13.56 |
 | RISIKO_10 — RS pasaran tertinggi, saiz berskala risiko | -0.61 | -5.40 | 10 | 8 | 12 | -9.47 |
 
 ## RS_10 — posisi dipegang
@@ -36,14 +36,14 @@ Tempoh: 2026-10-16 hingga 2026-12-15 (42 sesi). SPY dalam tempoh sama: -10.95% (
 |---|---|---|---|---|---|---|
 | BRZE | M82 |  | 2026-10-16 | 30.65 | 46.65 | +52.20 |
 | RXO | M153 |  | 2026-10-16 | 29.09 | 28.83 | -0.89 |
-| TTC | M27 |  | 2026-10-16 | 101.46 | 99.21 | -2.22 |
 | EXTR | M105 |  | 2026-10-29 | 24.58 | 27.96 | +13.75 |
 | GMED | M158 | 71 | 2026-11-06 | 74.10 | 77.89 | +5.11 |
-| TGLS | M148 | 21 | 2026-11-06 | 44.33 | 54.77 | +23.55 |
-| TXO | M01 | 27 | 2026-11-06 | 12.45 | 11.60 | -6.80 |
+| TGLS | M148 | 21 | 2026-11-06 | 44.33 | 54.22 | +22.31 |
 | USPH | M95 | 79 | 2026-11-06 | 96.62 | 93.83 | -2.89 |
 | FTK | M03 | 85 | 2026-11-27 | 24.97 | 22.57 | -9.61 |
 | NE | M159 | 61 | 2026-12-09 | 40.97 | 38.77 | -5.37 |
+| GKOS | M20 | 97 | 2026-12-15 | 268.63 | 261.39 | -2.70 |
+| GLUE | M14 | 11 | 2026-12-15 | 10.50 | 10.15 | -3.33 |
 
 ## GABUNGAN_10 — posisi dipegang
 
@@ -51,8 +51,6 @@ Tempoh: 2026-10-16 hingga 2026-12-15 (42 sesi). SPY dalam tempoh sama: -10.95% (
 |---|---|---|---|---|---|---|
 | BDC | M03 |  | 2026-10-22 | 105.50 | 96.53 | -8.50 |
 | JBTM | M03 |  | 2026-10-22 | 106.16 | 123.68 | +16.50 |
-| ESCA | M70 |  | 2026-11-02 | 19.60 | 19.85 | +1.28 |
-| BKE | M03 | 24 | 2026-11-23 | 44.93 | 38.43 | -14.47 |
 | SENEA | M70 | 75 | 2026-11-23 | 34.98 | 35.31 | +0.94 |
 | RGLD | M70 | 74 | 2026-12-01 | 255.72 | 253.21 | -0.98 |
 
@@ -80,7 +78,7 @@ Tempoh: 2026-10-16 hingga 2026-12-15 (42 sesi). SPY dalam tempoh sama: -10.95% (
 | AXON | M11 | 7 | 2026-11-20 | 303.81 | 391.94 | +29.01 |
 | PANW | M148 | 93 | 2026-11-20 | 359.04 | 439.64 | +22.45 |
 | DHT | M11 | 88 | 2026-11-23 | 20.45 | 19.52 | -4.55 |
-| TGLS | M11 | 67 | 2026-11-23 | 48.10 | 54.77 | +13.87 |
+| TGLS | M11 | 67 | 2026-11-23 | 48.10 | 54.22 | +12.72 |
 | APG | M111 | 73 | 2026-11-24 | 45.06 | 43.41 | -3.66 |
 | USNA | M111 | 23 | 2026-12-08 | 19.02 | 18.29 | -3.84 |
 
@@ -103,9 +101,9 @@ Tempoh: 2026-10-16 hingga 2026-12-15 (42 sesi). SPY dalam tempoh sama: -10.95% (
 
 | Portfolio | Kaedah (slot, lorong) | Sesi | Pulangan % | SPY tempoh sama % |
 |---|---|---|---|---|
-| GABUNGAN_10 | M70 (4, kaedah), M03 (3, henti), M18 (3, kaedah) | 38 | -7.14 | -10.15 |
+| GABUNGAN_10 | M70 (4, kaedah), M03 (3, henti), M18 (3, kaedah) | 38 | -6.75 | -10.15 |
 | TOP1_10 | M70 (10, kaedah) | 38 | +1.10 | -10.15 |
-| RAWAK_KAEDAH_10 | M11 (4, henti), M111 (3, henti), M148 (3, henti) | 38 | -9.47 | -10.15 |
+| RAWAK_KAEDAH_10 | M11 (4, henti), M111 (3, henti), M148 (3, henti) | 38 | -9.56 | -10.15 |
 
 Penilaian adil memerlukan sekurang-kurangnya 6–12 bulan (KAJIAN_PORTFOLIO.md). Kelebihan yang dicari: RS_10 mengatasi RAWAK_10 dan SPY dengan MDD yang setanding; GABUNGAN_10 mengatasi TOP1_10, RAWAK_KAEDAH_10 dan SPY.
 
@@ -115,13 +113,13 @@ RISIKO_10 dipasangkan dengan RS_10: susunan calon SAMA, hanya saiz berbeza (risi
 
 ### Jalur kawalan rawak (20 cabutan, sesi 2026-12-15)
 
-Jalur: min 0.8854 | p10 0.8999 | median 0.9367 | p90 0.9989 | maks 1.1354
+Jalur: min 0.8827 | p10 0.8999 | median 0.9362 | p90 0.9983 | maks 1.1341
 
 | Lorong | Ekuiti | Persentil dalam jalur | Di luar jalur? |
 |---|---|---|---|
-| GABUNGAN_10 | 0.9286 | 30 | tidak |
-| RAWAK_10 | 0.9025 | 20 | tidak |
-| RAWAK_KAEDAH_10 | 0.9053 | 20 | tidak |
+| GABUNGAN_10 | 0.9325 | 45 | tidak |
+| RAWAK_10 | 0.8982 | 10 | tidak |
+| RAWAK_KAEDAH_10 | 0.9044 | 20 | tidak |
 | RISIKO_10 | 0.9939 | 80 | tidak |
 | RS_10 | 0.9573 | 70 | tidak |
 | TOP1_10 | 1.0110 | 95 | tidak |
