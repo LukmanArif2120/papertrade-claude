@@ -93,7 +93,7 @@ ASML,tiada_maklumat,,0,0,1,1
 ASND,tiada_maklumat,,0,0,1,1
 ASO,tiada_maklumat,,0,0,1,1
 ASST,tiada_maklumat,,0,0,1,1
-ASTE,tiada_maklumat,,0,0,1,1
+ASTE,tiada_maklumat,,0,0,1,0
 ASX,tiada_maklumat,,0,0,1,1
 ASYS,tiada_maklumat,,0,0,1,1
 ATEN,tiada_maklumat,,0,0,1,1
@@ -177,7 +177,7 @@ CCS,tiada_maklumat,,0,0,1,0
 CDE,tiada_maklumat,,0,0,1,1
 CDNS,disahkan_etf,SPTE+SPUS,1,1,1,1
 CECO,tiada_maklumat,,0,0,1,1
-CEG,disahkan_etf,SPUS,1,1,1,0
+CEG,disahkan_etf,SPUS,1,1,1,1
 CENX,tiada_maklumat,,0,0,1,1
 CEPU,tiada_maklumat,,0,0,1,1
 CERT,tiada_maklumat,,0,0,1,1
@@ -324,7 +324,7 @@ FORR,tiada_maklumat,,0,0,1,1
 FOX,sp500_tiada_spus,,0,1,1,1
 FOXA,sp500_tiada_spus,,0,1,1,1
 FPS,tiada_maklumat,,0,0,1,1
-FRD,tiada_maklumat,,0,0,1,0
+FRD,tiada_maklumat,,0,0,1,1
 FRPT,tiada_maklumat,,0,0,1,1
 FSLR,disahkan_etf,SPTE+SPUS,1,1,1,1
 FSLY,tiada_maklumat,,0,0,1,1
@@ -351,7 +351,7 @@ GLOB,tiada_maklumat,,0,0,1,1
 GLUE,tiada_maklumat,,0,0,1,1
 GLW,disahkan_etf,SPTE+SPUS,1,1,1,1
 GMED,tiada_maklumat,,0,0,1,1
-GNK,tiada_maklumat,,0,0,1,1
+GNK,tiada_maklumat,,0,0,1,0
 GNRC,disahkan_etf,SPUS,1,1,1,1
 GNTX,tiada_maklumat,,0,0,1,1
 GPOR,tiada_maklumat,,0,0,1,0
@@ -393,7 +393,7 @@ HUBG,tiada_maklumat,,0,0,1,1
 HURC,tiada_maklumat,,0,0,1,1
 HVT,tiada_maklumat,,0,0,1,1
 HWKN,tiada_maklumat,,0,0,1,1
-HXL,tiada_maklumat,,0,0,1,0
+HXL,tiada_maklumat,,0,0,1,1
 HY,tiada_maklumat,,0,0,1,1
 IAG,tiada_maklumat,,0,0,1,1
 IBEX,tiada_maklumat,,0,0,1,1
@@ -464,7 +464,7 @@ KVUE,tiada_maklumat,,0,0,1,1
 KWR,tiada_maklumat,,0,0,1,0
 LAUR,tiada_maklumat,,0,0,1,1
 LBRT,tiada_maklumat,,0,0,1,1
-LEA,tiada_maklumat,,0,0,1,0
+LEA,tiada_maklumat,,0,0,1,1
 LEN,sp500_tiada_spus,,0,1,1,1
 LFST,tiada_maklumat,,0,0,1,1
 LFUS,tiada_maklumat,,0,0,1,0
@@ -490,10 +490,10 @@ LYFT,tiada_maklumat,,0,0,1,1
 LYTS,tiada_maklumat,,0,0,1,1
 LZB,tiada_maklumat,,0,0,1,1
 M,tiada_maklumat,,0,0,1,1
-MAN,tiada_maklumat,,0,0,1,1
+MAN,tiada_maklumat,,0,0,1,0
 MATX,tiada_maklumat,,0,0,1,1
 MAYS,tiada_maklumat,,0,0,1,0
-MBUU,tiada_maklumat,,0,0,1,0
+MBUU,tiada_maklumat,,0,0,1,1
 MCFT,tiada_maklumat,,0,0,1,1
 MCK,disahkan_etf,SPUS,1,1,1,1
 MD,tiada_maklumat,,0,0,1,1
@@ -501,7 +501,7 @@ MDA,tiada_maklumat,,0,0,1,1
 MDT,disahkan_etf,SPUS,1,1,1,1
 MEDP,tiada_maklumat,,0,0,1,1
 MEI,tiada_maklumat,,0,0,1,0
-MESO,tiada_maklumat,,0,0,1,0
+MESO,tiada_maklumat,,0,0,1,1
 MGA,tiada_maklumat,,0,0,1,1
 MGEE,tiada_maklumat,,0,0,1,1
 MGNI,tiada_maklumat,,0,0,1,1
@@ -693,7 +693,7 @@ RPM,tiada_maklumat,,0,0,1,1
 RRC,tiada_maklumat,,0,0,1,1
 RS,tiada_maklumat,,0,0,1,1
 RUSHA,tiada_maklumat,,0,0,1,1
-RUSHB,tiada_maklumat,,0,0,1,1
+RUSHB,tiada_maklumat,,0,0,1,0
 RVTY,disahkan_etf,SPUS,1,1,1,1
 RXO,tiada_maklumat,,0,0,1,1
 RYAAY,tiada_maklumat,,0,0,1,1
@@ -749,7 +749,7 @@ SPB,tiada_maklumat,,0,0,1,1
 SPOK,tiada_maklumat,,0,0,1,1
 SPSC,tiada_maklumat,,0,0,1,1
 SPT,tiada_maklumat,,0,0,1,1
-SPXC,tiada_maklumat,,0,0,1,1
+SPXC,tiada_maklumat,,0,0,1,0
 SQM,tiada_maklumat,,0,0,1,1
 SRAD,tiada_maklumat,,0,0,1,1
 SRE,sp500_tiada_spus,,0,1,1,1
@@ -764,7 +764,7 @@ STM,tiada_maklumat,,0,0,1,1
 STNE,tiada_maklumat,,0,0,1,0
 STNG,tiada_maklumat,,0,0,1,1
 STRA,tiada_maklumat,,0,0,1,1
-STRL,tiada_maklumat,,0,0,1,1
+STRL,tiada_maklumat,,0,0,1,0
 STRS,tiada_maklumat,,0,0,1,1
 STRT,tiada_maklumat,,0,0,1,1
 STVN,tiada_maklumat,,0,0,1,1
@@ -840,7 +840,7 @@ VALE,tiada_maklumat,,0,0,1,1
 VC,tiada_maklumat,,0,0,1,1
 VCEL,tiada_maklumat,,0,0,1,1
 VCYT,tiada_maklumat,,0,0,1,1
-VECO,tiada_maklumat,,0,0,1,1
+VECO,tiada_maklumat,,0,0,1,0
 VERX,tiada_maklumat,,0,0,1,1
 VET,tiada_maklumat,,0,0,1,1
 VGNT,tiada_maklumat,,0,0,1,1
@@ -872,7 +872,7 @@ WFG,tiada_maklumat,,0,0,1,1
 WFRD,tiada_maklumat,,0,0,1,1
 WGO,tiada_maklumat,,0,0,1,1
 WGS,tiada_maklumat,,0,0,1,1
-WHD,tiada_maklumat,,0,0,1,1
+WHD,tiada_maklumat,,0,0,1,0
 WHR,tiada_maklumat,,0,0,1,1
 WK,tiada_maklumat,,0,0,1,1
 WKC,tiada_maklumat,,0,0,1,1
@@ -887,7 +887,7 @@ WPP,tiada_maklumat,,0,0,1,1
 WRBY,tiada_maklumat,,0,0,1,1
 WS,tiada_maklumat,,0,0,1,1
 WSM,disahkan_etf,SPUS,1,1,1,1
-WSO,tiada_maklumat,,0,0,1,1
+WSO,tiada_maklumat,,0,0,1,0
 WST,disahkan_etf,SPUS,1,1,1,1
 WTS,tiada_maklumat,,0,0,1,1
 WTTR,tiada_maklumat,,0,0,1,1
