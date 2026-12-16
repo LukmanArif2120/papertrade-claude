@@ -1,12 +1,12 @@
 # KOORDINATOR — keadaan repo dalam satu halaman
 
-Dijana `BacktestShariah2/standard/koordinator.py` pada 2026-12-15 11:45 (waktu pelayan). Tiada rangkaian, tiada LLM, tiada penalaan — semuanya dibaca daripada fail keadaan repo. **Jangan ubah manual.**
+Dijana `BacktestShariah2/standard/koordinator.py` pada 2026-12-16 01:10 (waktu pelayan). Tiada rangkaian, tiada LLM, tiada penalaan — semuanya dibaca daripada fail keadaan repo. **Jangan ubah manual.**
 
 ## 0. Salinan kerja
 
 | Cawangan | HEAD | Commit di belakang origin/main | origin/main (fetch terakhir) |
 |---|---|---|---|
-| main | 2026-12-15 | 0 | 2026-12-15 |
+| main | 2026-12-16 | 0 | 2026-12-16 |
 
 
 Selari dengan `origin/main` pada fetch terakhir — angka kesegaran di bawah boleh dipercayai.
@@ -31,13 +31,13 @@ REVERSE menguji **signal dan indikator** untuk ENTRY/HOLD/EXIT. Ia **tidak** men
 
 | Sumber | Hari dagangan | Mula | Akhir | Suku (anggaran) | Baris | Cukup? |
 |---|---|---|---|---|---|---|
-| RS pasaran | 30 | 2026-11-02 | 2026-12-14 | 0.5 |  | tidak |
-| Gred kumpulan | 56 | 2026-09-25 | 2026-12-14 | 0.9 |  | tidak |
-| SEC EPS/hasil | 4124 | 2009-04-15 | 2026-12-14 | 65.5 | 272422 | ya |
-| SEC earnings 8-K | 5478 | 2004-08-23 | 2026-12-14 | 87.0 | 180457 | ya |
+| RS pasaran | 30 | 2026-11-03 | 2026-12-15 | 0.5 |  | tidak |
+| Gred kumpulan | 57 | 2026-09-25 | 2026-12-15 | 0.9 |  | tidak |
+| SEC EPS/hasil | 4125 | 2009-04-15 | 2026-12-15 | 65.5 | 272435 | ya |
+| SEC earnings 8-K | 5479 | 2004-08-23 | 2026-12-15 | 87.0 | 180463 | ya |
 
 
-Leg **RS/gred**: terbaik **56 / 250** hari dagangan. Peristiwa sah ialah fungsi deterministik stor harga, jadi join peristiwa × data titik-masa boleh dibuat **retrospektif** — yang perlu ditunggu ialah masa, bukan kod.
+Leg **RS/gred**: terbaik **57 / 250** hari dagangan. Peristiwa sah ialah fungsi deterministik stor harga, jadi join peristiwa × data titik-masa boleh dibuat **retrospektif** — yang perlu ditunggu ialah masa, bukan kod.
 
 
 Leg **SEC** tidak menunggu: nilai pertama difail = titik-masa retrospektif sejak 2009 (`SPEC_FASA2.md` §4.1). Halangannya **liputan ticker**: 2848 daripada 3302 ticker universe ada data EPS/hasil, 0 belum diisi. Universe REVERSE kira-kira 2,300 setahun.
@@ -77,16 +77,16 @@ Jejak berasingan daripada §2. Semua di bawah ini dipacu oleh isyarat kaedah **M
 
 | Sumber | Terakhir | Umur (hari) | Status |
 |---|---|---|---|
-| Stor harga | 20261214 | 1 | OK |
-| Trend D10H2-r2 | 20261214 | 1 | OK |
-| Lejar Penuh | 2026-12-14 | 1 | OK |
-| portfolio_slot | 2026-12-14 | 1 | OK |
-| Papan Penganalisis | 2026-12-15 | 0 | OK |
-| RS pasaran | 2026-12-14 | 1 | OK |
-| Gred kumpulan | 2026-12-14 | 1 | OK |
+| Stor harga | 20261215 | 1 | OK |
+| Trend D10H2-r2 | 20261215 | 1 | OK |
+| Lejar Penuh | 2026-12-14 | 2 | OK |
+| portfolio_slot | 2026-12-14 | 2 | OK |
+| Papan Penganalisis | 2026-12-15 | 1 | OK |
+| RS pasaran | 2026-12-15 | 1 | OK |
+| Gred kumpulan | 2026-12-15 | 1 | OK |
 | SEC fundamental | fail diubah | 0 | OK |
 | Senarai bursa | fail diubah | 0 | OK |
-| Senarai Shariah (skrin Moomoo manual) | 2026-10-26 | 50 | **LEWAT 50 hari** (had 35 hari) |
+| Senarai Shariah (skrin Moomoo manual) | 2026-10-26 | 51 | **LEWAT 51 hari** (had 35 hari) |
 
 
 Ambang LEWAT: > 3 hari. Dua sebab biasa **bukan** kerosakan: hujung minggu atau cuti pasaran, dan salinan kerja yang lama (lihat §0). Periksa kedua-duanya, kemudian `penjaga_jadual` dan log workflow, sebelum menganggap saluran rosak.
