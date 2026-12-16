@@ -1,6 +1,6 @@
 # KOORDINATOR — keadaan repo dalam satu halaman
 
-Dijana `BacktestShariah2/standard/koordinator.py` pada 2026-12-16 16:27 (waktu pelayan). Tiada rangkaian, tiada LLM, tiada penalaan — semuanya dibaca daripada fail keadaan repo. **Jangan ubah manual.**
+Dijana `BacktestShariah2/standard/koordinator.py` pada 2026-12-16 17:59 (waktu pelayan). Tiada rangkaian, tiada LLM, tiada penalaan — semuanya dibaca daripada fail keadaan repo. **Jangan ubah manual.**
 
 ## 0. Salinan kerja
 
@@ -34,7 +34,7 @@ REVERSE menguji **signal dan indikator** untuk ENTRY/HOLD/EXIT. Ia **tidak** men
 | RS pasaran | 30 | 2026-11-03 | 2026-12-15 | 0.5 |  | tidak |
 | Gred kumpulan | 57 | 2026-09-25 | 2026-12-15 | 0.9 |  | tidak |
 | SEC EPS/hasil | 4125 | 2009-04-15 | 2026-12-15 | 65.5 | 272435 | ya |
-| SEC earnings 8-K | 5479 | 2004-08-23 | 2026-12-15 | 87.0 | 180463 | ya |
+| SEC earnings 8-K | 5480 | 2004-08-23 | 2026-12-16 | 87.0 | 180466 | ya |
 
 
 Leg **RS/gred**: terbaik **57 / 250** hari dagangan. Peristiwa sah ialah fungsi deterministik stor harga, jadi join peristiwa × data titik-masa boleh dibuat **retrospektif** — yang perlu ditunggu ialah masa, bukan kod.
@@ -53,10 +53,10 @@ Jejak berasingan daripada §2. Semua di bawah ini dipacu oleh isyarat kaedah **M
 | Lorong | Ekuiti | Dipegang | Keluar | Sesi terakhir |
 |---|---|---|---|---|
 | RS_10 | 0.9573 | 10 | 8 | 2026-12-15 |
-| RAWAK_10 | 0.90255 | 10 | 9 | 2026-12-15 |
-| GABUNGAN_10 | 0.928616 | 6 | 46 | 2026-12-15 |
+| RAWAK_10 | 0.898192 | 10 | 11 | 2026-12-15 |
+| GABUNGAN_10 | 0.93248 | 4 | 48 | 2026-12-15 |
 | TOP1_10 | 1.010976 | 8 | 60 | 2026-12-15 |
-| RAWAK_KAEDAH_10 | 0.905323 | 10 | 11 | 2026-12-15 |
+| RAWAK_KAEDAH_10 | 0.904356 | 10 | 11 | 2026-12-15 |
 | RISIKO_10 | 0.993891 | 10 | 8 | 2026-12-15 |
 
 
@@ -79,9 +79,9 @@ Jejak berasingan daripada §2. Semua di bawah ini dipacu oleh isyarat kaedah **M
 |---|---|---|---|
 | Stor harga | 20261215 | 1 | OK |
 | Trend D10H2-r2 | 20261215 | 1 | OK |
-| Lejar Penuh | 2026-12-14 | 2 | OK |
+| Lejar Penuh | 2026-12-15 | 1 | OK |
 | portfolio_slot | 2026-12-15 | 1 | OK |
-| Papan Penganalisis | 2026-12-16 | 0 | OK |
+| Papan Penganalisis | 2026-12-17 | -1 | OK |
 | RS pasaran | 2026-12-15 | 1 | OK |
 | Gred kumpulan | 2026-12-15 | 1 | OK |
 | SEC fundamental | fail diubah | 0 | OK |
