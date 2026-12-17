@@ -13516,3 +13516,30 @@ tarikh,simbol,peristiwa,nama,bursa,etf,biasa
 2026-12-16,MTLX,tambah,Direxion Daily Rare Earth & Strategic Metals Bull 2X ETF,NYSE Arca,1,0
 2026-12-16,TAIV,tambah,Transamerica International Equity Active ETF,NYSE Arca,1,0
 2026-12-16,XCLO,tambah,PGIM Investment Grade CLO ETF,NYSE Arca,1,0
+2026-12-17,FYEG,tambah,Fidelity Yield Enhanced Gold ETF,Cboe BZX,1,0
+2026-12-17,JEMP,tambah,JOHCM Emerging Markets ETF,NYSE,1,0
+2026-12-17,JOHI,tambah,JOHCM International Opportunities ETF,NYSE,1,0
+2026-12-17,WAGI,tambah,WisdomTree AI Infrastructure Fund,Cboe BZX,1,0
+2026-12-17,BABW,buang,Roundhill BABA WeeklyPay ETF,Cboe BZX,1,0
+2026-12-17,BRKW,buang,Roundhill BRKB WeeklyPay ETF,Cboe BZX,1,0
+2026-12-17,BSCQ,buang,Invesco BulletShares 2026 Corporate Bond ETF,NASDAQ,1,0
+2026-12-17,BSJQ,buang,Invesco BulletShares 2026 High Yield Corporate Bond ETF,NASDAQ,1,0
+2026-12-17,BSMQ,buang,Invesco BulletShares 2026 Municipal Bond ETF,NASDAQ,1,0
+2026-12-17,CABZ,buang,"Roundhill Robotaxi, Autonomous Vehicles & Technology ETF",Cboe BZX,1,0
+2026-12-17,COSW,buang,Roundhill COST WeeklyPay ETF,Cboe BZX,1,0
+2026-12-17,GLDW,buang,Roundhill Gold WeeklyPay ETF,Cboe BZX,1,0
+2026-12-17,HDLB,buang,"ETRACS Monthly Pay 2xLeveraged US High Dividend Low Volatility ETN Series B due September 30, 2044",NYSE Arca,1,0
+2026-12-17,MAGC,buang,Roundhill China Magnificent Seven ETF,Cboe BZX,1,0
+2026-12-17,NERD,buang,Roundhill Video Games ETF,Cboe BZX,1,0
+2026-12-17,NFLW,buang,Roundhill NFLX WeeklyPay ETF,Cboe BZX,1,0
+2026-12-17,PFFL,buang,"ETRACS 2xMonthly Pay Leveraged Preferred Stock Index ETN due September 25, 2048",NYSE Arca,0,0
+2026-12-17,RVMDW,buang,"Revolution Medicines, Inc. - Warrant",NASDAQ,0,0
+2026-12-17,SMHB,buang,ETRACS Monthly Pay 2x Leveraged Small Cap High Dividend ETN Series B,NYSE Arca,0,0
+2026-12-17,TSYW,buang,Roundhill Treasury Bond WeeklyPay ETF,Cboe BZX,1,0
+2026-12-17,UBEW,buang,Roundhill UBER WeeklyPay ETF,Cboe BZX,1,0
+2026-12-17,UNHW,buang,Roundhill UNH WeeklyPay ETF,Cboe BZX,1,0
+2026-12-17,UX,buang,Roundhill Uranium ETF,Cboe BZX,1,0
+2026-12-17,WEED,buang,Roundhill Cannabis ETF,Cboe BZX,1,0
+2026-12-17,XBOX,buang,Roundhill Ultra Short Duration No Dividend Target ETF,Cboe BZX,1,0
+2026-12-17,CMDY,tukar_nama,iShares Bloomberg Enhanced Roll Yield Commodity Strategy ETF,NYSE Arca,1,0
+2026-12-17,SYY,tukar_nama,Sysco Holdings Corporation Common Stock,NYSE,0,1
