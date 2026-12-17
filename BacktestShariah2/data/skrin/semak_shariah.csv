@@ -32,7 +32,7 @@ AG,tiada_maklumat,,0,0,1,1
 AGCO,tiada_maklumat,,0,0,1,1
 AGI,tiada_maklumat,,0,0,1,1
 AGL,tiada_maklumat,,0,0,1,1
-AGX,tiada_maklumat,,0,0,1,0
+AGX,tiada_maklumat,,0,0,1,1
 AIP,tiada_maklumat,,0,0,1,1
 AIT,tiada_maklumat,,0,0,1,0
 AKA,tiada_maklumat,,0,0,1,0
@@ -147,8 +147,8 @@ BKE,tiada_maklumat,,0,0,1,1
 BKNG,disahkan_etf,SPUS,1,1,1,1
 BKR,sp500_tiada_spus,,0,1,1,1
 BLBD,tiada_maklumat,,0,0,1,1
-BLDR,tiada_maklumat,,0,0,1,0
-BLLN,tiada_maklumat,,0,0,1,0
+BLDR,tiada_maklumat,,0,0,1,1
+BLLN,tiada_maklumat,,0,0,1,1
 BMI,tiada_maklumat,,0,0,1,1
 BMRN,tiada_maklumat,,0,0,1,1
 BNED,tiada_maklumat,,0,0,1,1
@@ -197,7 +197,7 @@ CLMB,tiada_maklumat,,0,0,1,1
 CLS,tiada_maklumat,,0,0,1,1
 CLW,tiada_maklumat,,0,0,1,1
 CMC,tiada_maklumat,,0,0,1,1
-CMDB,tiada_maklumat,,0,0,1,0
+CMDB,tiada_maklumat,,0,0,1,1
 CMI,disahkan_etf,SPUS,1,1,1,1
 CNQ,tiada_maklumat,,0,0,1,1
 CNR,tiada_maklumat,,0,0,1,1
@@ -412,7 +412,7 @@ INFY,tiada_maklumat,,0,0,1,1
 INGM,tiada_maklumat,,0,0,1,1
 INR,tiada_maklumat,,0,0,1,0
 INSW,tiada_maklumat,,0,0,1,1
-INTA,tiada_maklumat,,0,0,1,1
+INTA,tiada_maklumat,,0,0,1,0
 INTC,sp500_tiada_spus,,0,1,1,1
 INTU,sp500_tiada_spus,,0,1,1,1
 INVX,tiada_maklumat,,0,0,1,0
@@ -700,7 +700,7 @@ RYAAY,tiada_maklumat,,0,0,1,1
 RYZ,tiada_maklumat,,0,0,1,1
 S,tiada_maklumat,,0,0,1,1
 SA,tiada_maklumat,,0,0,1,1
-SAIA,tiada_maklumat,,0,0,1,0
+SAIA,tiada_maklumat,,0,0,1,1
 SAIH,tiada_maklumat,,0,0,1,1
 SAIL,tiada_maklumat,,0,0,1,1
 SANM,tiada_maklumat,,0,0,1,1
@@ -749,7 +749,7 @@ SPB,tiada_maklumat,,0,0,1,1
 SPOK,tiada_maklumat,,0,0,1,1
 SPSC,tiada_maklumat,,0,0,1,1
 SPT,tiada_maklumat,,0,0,1,1
-SPXC,tiada_maklumat,,0,0,1,0
+SPXC,tiada_maklumat,,0,0,1,1
 SQM,tiada_maklumat,,0,0,1,1
 SRAD,tiada_maklumat,,0,0,1,1
 SRE,sp500_tiada_spus,,0,1,1,1
@@ -823,7 +823,7 @@ TX,tiada_maklumat,,0,0,1,1
 TXO,tiada_maklumat,,0,0,1,1
 TYL,disahkan_etf,SPTE+SPUS,1,1,1,1
 UBER,disahkan_etf,SPUS,1,1,1,1
-UFPI,tiada_maklumat,,0,0,1,1
+UFPI,tiada_maklumat,,0,0,1,0
 UFPT,tiada_maklumat,,0,0,1,1
 UHS,sp500_tiada_spus,,0,1,1,1
 UI,tiada_maklumat,,0,0,1,1
