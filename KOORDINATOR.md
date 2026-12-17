@@ -1,6 +1,6 @@
 # KOORDINATOR — keadaan repo dalam satu halaman
 
-Dijana `BacktestShariah2/standard/koordinator.py` pada 2026-12-17 11:41 (waktu pelayan). Tiada rangkaian, tiada LLM, tiada penalaan — semuanya dibaca daripada fail keadaan repo. **Jangan ubah manual.**
+Dijana `BacktestShariah2/standard/koordinator.py` pada 2026-12-17 14:14 (waktu pelayan). Tiada rangkaian, tiada LLM, tiada penalaan — semuanya dibaca daripada fail keadaan repo. **Jangan ubah manual.**
 
 ## 0. Salinan kerja
 
@@ -33,8 +33,8 @@ REVERSE menguji **signal dan indikator** untuk ENTRY/HOLD/EXIT. Ia **tidak** men
 |---|---|---|---|---|---|---|
 | RS pasaran | 30 | 2026-11-04 | 2026-12-16 | 0.5 |  | tidak |
 | Gred kumpulan | 58 | 2026-09-25 | 2026-12-16 | 0.9 |  | tidak |
-| SEC EPS/hasil | 4126 | 2009-04-15 | 2026-12-16 | 65.5 | 272443 | ya |
-| SEC earnings 8-K | 5480 | 2004-08-23 | 2026-12-16 | 87.0 | 180468 | ya |
+| SEC EPS/hasil | 4127 | 2009-04-15 | 2026-12-17 | 65.5 | 272445 | ya |
+| SEC earnings 8-K | 5481 | 2004-08-23 | 2026-12-17 | 87.0 | 180469 | ya |
 
 
 Leg **RS/gred**: terbaik **58 / 250** hari dagangan. Peristiwa sah ialah fungsi deterministik stor harga, jadi join peristiwa × data titik-masa boleh dibuat **retrospektif** — yang perlu ditunggu ialah masa, bukan kod.
