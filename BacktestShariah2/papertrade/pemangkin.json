@@ -517,6 +517,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Autodesk (ADSK) Rebuilt Assemble With AI Native Software, Cutting Engineering Effort 46%",
+    "tarikh": "2026-12-17",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/technology/ai/articles/autodesk-adsk-rebuilt-assemble-ai-101317695.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "PD or ADSK: Which Is the Better Value Stock Right Now?",
     "tarikh": "2026-12-09",
     "selepas_tutup": false,
@@ -1599,7 +1607,10 @@
    }
   ],
   "analisis": [],
-  "orang_dalam": {},
+  "orang_dalam": {
+   "bilangan": 1,
+   "tarikh": "2026-12-16"
+  },
   "institusi": null,
   "earnings_lalu_tarikh": "2026-11-04",
   "earnings_lalu_hari": 31,
@@ -2086,11 +2097,11 @@
     "sumber": "yahoo"
    },
    {
-    "tajuk": "Taiwan Semiconductor Manufacturing vs. ASML: Which AI Stock Will Outperform in 2027?",
-    "tarikh": "2026-12-14",
-    "selepas_tutup": true,
-    "hari_lalu": 3,
-    "url": "https://www.fool.com/investing/2026/12/14/taiwan-semiconductor-manufacturing-vs-asml-which-ai-stock-will-outperform-in-2027/?.tsrc=rss",
+    "tajuk": "ASML Shed 30% of Its Value Over Half a Year: These professional Analysts Expect It to Double Quickly",
+    "tarikh": "2026-12-17",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://247wallst.com/investing/2026/12/17/asml-shed-30-of-its-value-over-half-a-year-these-professional-analysts-expect-it-to-double-quickly/?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -2477,14 +2488,6 @@
     "selepas_tutup": true,
     "hari_lalu": 1,
     "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-stock-fair-value-021137749.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus",
-    "tarikh": "2026-12-16",
-    "selepas_tutup": true,
-    "hari_lalu": 1,
-    "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-gain-amid-uptick-in-chipmaker-stocks-meta-ant-nvda-avgo-in-focus/cNdTUWSRac5?.tsrc=rss",
     "sumber": "yahoo"
    },
    {
@@ -4858,14 +4861,6 @@
     "hari_lalu": 2,
     "url": "https://finance.yahoo.com/markets/stocks/articles/csco-overvalued-20-79x-p-173200352.html?.tsrc=rss",
     "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Wall Street Bulls Look Optimistic About Cisco (CSCO): Should You Buy?",
-    "tarikh": "2026-12-15",
-    "selepas_tutup": false,
-    "hari_lalu": 2,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-bulls-look-optimistic-133004327.html?.tsrc=rss",
-    "sumber": "yahoo"
    }
   ],
   "analisis": [],
@@ -4944,14 +4939,6 @@
     "sumber": "yahoo"
    },
    {
-    "tajuk": "Why Is Billionaire Richard Chilton Betting $127 Million on Cintas Corporation (CTAS) Stock?",
-    "tarikh": "2026-12-09",
-    "selepas_tutup": true,
-    "hari_lalu": 8,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/why-billionaire-richard-chilton-betting-225148825.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
     "tajuk": "Cintas (CTAS) Stock May Be Fully Priced As Merger Lawsuit Looms",
     "tarikh": "2026-12-10",
     "selepas_tutup": false,
@@ -5023,7 +5010,16 @@
  "CVE": {
   "dikumpul": "2026-12-17",
   "sumber_pemangkin": "yahoo",
-  "berita": [],
+  "berita": [
+   {
+    "tajuk": "What Does Cenovus Energy (TSX:CVE) COO Succession Mean For Its Operations?",
+    "tarikh": "2026-12-17",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/energy/articles/does-cenovus-energy-tsx-cve-111214459.html?.tsrc=rss",
+    "sumber": "yahoo"
+   }
+  ],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -7392,7 +7388,16 @@
  "GSAT": {
   "dikumpul": "2026-12-17",
   "sumber_pemangkin": "yahoo",
-  "berita": [],
+  "berita": [
+   {
+    "tajuk": "Globalstar (GSAT) Stock Looks Above Fair Value Based On Sales",
+    "tarikh": "2026-12-17",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/globalstar-gsat-stock-looks-above-121008283.html?.tsrc=rss",
+    "sumber": "yahoo"
+   }
+  ],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -7599,6 +7604,14 @@
   "dikumpul": "2026-12-17",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Harmonic (HLIT) Stock May Trade At A 29% Discount To Cash Flow",
+    "tarikh": "2026-12-17",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/harmonic-hlit-stock-may-trade-080927888.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Harmonic (HLIT) Raised Its 2026 Revenue Outlook, Is It Still 35% Undervalued?",
     "tarikh": "2026-12-12",
@@ -9407,14 +9420,6 @@
     "hari_lalu": 1,
     "url": "https://finance.yahoo.com/markets/stocks/articles/lennar-len-q4-earnings-revenues-214001886.html?.tsrc=rss",
     "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Lennar (LEN) Q4 Earnings Preview: What You Should Know Beyond the Headline Estimates",
-    "tarikh": "2026-12-11",
-    "selepas_tutup": false,
-    "hari_lalu": 6,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/lennar-len-q4-earnings-preview-131512655.html?.tsrc=rss",
-    "sumber": "yahoo"
    }
   ],
   "analisis": [],
@@ -9915,6 +9920,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Medtronic (MDT) Completes Contego Acquisition To Expand Carotid Therapy Portfolio",
+    "tarikh": "2026-12-17",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/healthcare/articles/medtronic-mdt-completes-contego-acquisition-100817605.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Medtronic (MDT) Is Rethinking Its China Business",
     "tarikh": "2026-12-13",
     "selepas_tutup": false,
@@ -10389,7 +10402,7 @@
   ],
   "analisis": [],
   "orang_dalam": {
-   "bilangan": 6,
+   "bilangan": 7,
    "tarikh": "2026-12-15"
   },
   "institusi": null,
@@ -10489,16 +10502,7 @@
  "MU": {
   "dikumpul": "2026-12-17",
   "sumber_pemangkin": "yahoo",
-  "berita": [
-   {
-    "tajuk": "Micron Technology (MU) Lands $8.5 Billion Advanced Memory Deal",
-    "tarikh": "2026-12-16",
-    "selepas_tutup": true,
-    "hari_lalu": 1,
-    "url": "https://finance.yahoo.com/technology/articles/micron-technology-mu-lands-8-232236138.html?.tsrc=rss",
-    "sumber": "yahoo"
-   }
-  ],
+  "berita": [],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null
@@ -13068,14 +13072,6 @@
     "hari_lalu": 10,
     "url": "https://finance.yahoo.com/markets/stocks/articles/rubrik-rbrk-shares-lose-momentum-034605399.html?.tsrc=rss",
     "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Should Raised Revenue Outlook Require Action From Rubrik (RBRK) Investors?",
-    "tarikh": "2026-12-06",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/raised-revenue-outlook-require-action-070615879.html?.tsrc=rss",
-    "sumber": "yahoo"
    }
   ],
   "analisis": [],
@@ -13279,7 +13275,24 @@
  "RHI": {
   "dikumpul": "2026-12-17",
   "sumber_pemangkin": "yahoo",
-  "berita": [],
+  "berita": [
+   {
+    "tajuk": "Robert Half (RHI) Draws Fresh Job Market Focus, Is The Stock A Bargain?",
+    "tarikh": "2026-12-17",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/robert-half-rhi-draws-fresh-121130894.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "Robert Half (RHI) Stock Looks About Right Given Its Earnings Outlook",
+    "tarikh": "2026-12-17",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/robert-half-rhi-stock-looks-110952365.html?.tsrc=rss",
+    "sumber": "yahoo"
+   }
+  ],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -13822,6 +13835,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Sanmina (SANM) Stock Still Looks Below Fair Value On Earnings",
+    "tarikh": "2026-12-17",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/sanmina-sanm-stock-still-looks-070816166.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Why Is Sanmina (SANM) Down 0.9% Since Last Earnings Report?",
     "tarikh": "2026-12-09",
     "selepas_tutup": false,
@@ -14115,6 +14136,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "SI-BONE (SIBN) Stock May Look Fully Priced On Surgeon Adoption",
+    "tarikh": "2026-12-17",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/si-bone-sibn-stock-may-061720251.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "How Investors May Respond To SI-BONE (SIBN) Adding Ray Baker To Its Board",
     "tarikh": "2026-12-15",
     "selepas_tutup": true,
@@ -14341,6 +14370,14 @@
   "dikumpul": "2026-12-17",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Prediction: SMCI Could Be a Major Beneficiary of the Next AI Spending Wave",
+    "tarikh": "2026-12-17",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://247wallst.com/investing/2026/12/17/prediction-smci-could-be-a-major-beneficiary-of-the-next-ai-spending-wave/?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Super Micro Computer (SMCI) Unveils High Density All Flash AI Storage Server",
     "tarikh": "2026-12-16",
@@ -15026,7 +15063,16 @@
  "TDC": {
   "dikumpul": "2026-12-17",
   "sumber_pemangkin": "yahoo",
-  "berita": [],
+  "berita": [
+   {
+    "tajuk": "Teradata (TDC) Stock Still Looks Undervalued Despite A 26% Slide",
+    "tarikh": "2026-12-17",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/teradata-tdc-stock-still-looks-071101614.html?.tsrc=rss",
+    "sumber": "yahoo"
+   }
+  ],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -15087,7 +15133,7 @@
   "analisis": [],
   "orang_dalam": {
    "bilangan": 1,
-   "tarikh": "2026-12-14"
+   "tarikh": "2026-12-15"
   },
   "institusi": null,
   "earnings_lalu_tarikh": "2026-11-05",
@@ -15177,6 +15223,14 @@
   "dikumpul": "2026-12-17",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Why Is Teradyne (TER) Robotics Profitability A Bigger AI Growth Signal?",
+    "tarikh": "2026-12-17",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/technology/ai/articles/why-teradyne-ter-robotics-profitability-111641138.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Teradyne (TER) Upgraded to Strong Buy: Here's What You Should Know",
     "tarikh": "2026-12-16",
@@ -15413,6 +15467,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Trimble (TRMB) Soars 7.5%: Is Further Upside Left in the Stock?",
+    "tarikh": "2026-12-17",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/trimble-trmb-soars-7-5-103200194.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Trimble (TRMB) Stock May Still Be Below Fair Value On Cash Flow",
     "tarikh": "2026-12-14",
     "selepas_tutup": true,
@@ -15448,14 +15510,6 @@
     "selepas_tutup": true,
     "hari_lalu": 2,
     "url": "https://finance.yahoo.com/markets/stocks/articles/torm-cpse-trmd-could-21-211250996.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Is TORM (CPSE:TRMD A) Too Expensive For Its Cash Flow?",
-    "tarikh": "2026-12-06",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/torm-cpse-trmd-too-expensive-100739980.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -15553,6 +15607,30 @@
   "dikumpul": "2026-12-17",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Is Toro (TTC) Stock Above Fair Value After Record Results?",
+    "tarikh": "2026-12-17",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/toro-ttc-stock-above-fair-111609240.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "Toro (TTC) Brings Back Lawn Boy With New Mowers In Spring 2027",
+    "tarikh": "2026-12-17",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/toro-ttc-brings-back-lawn-071626520.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "Toro (TTC) Dropped, So What Is Behind Its Latest Move?",
+    "tarikh": "2026-12-17",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/toro-ttc-dropped-behind-latest-061532291.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Toro (TTC) Q4 2026 Earnings Call Transcript",
     "tarikh": "2026-12-16",
@@ -15660,14 +15738,6 @@
     "hari_lalu": 1,
     "url": "https://finance.yahoo.com/markets/stocks/articles/totalenergies-enxtpa-tte-stock-still-090942828.html?.tsrc=rss",
     "sumber": "yahoo"
-   },
-   {
-    "tajuk": "TotalEnergies (ENXTPA:TTE) Lifts Casa Dos Ventos Stake To 49% And Exits Congo Field",
-    "tarikh": "2026-12-14",
-    "selepas_tutup": false,
-    "hari_lalu": 3,
-    "url": "https://finance.yahoo.com/energy/articles/totalenergies-enxtpa-tte-lifts-casa-140758406.html?.tsrc=rss",
-    "sumber": "yahoo"
    }
   ],
   "analisis": [],
@@ -15746,6 +15816,14 @@
   "dikumpul": "2026-12-17",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Take Two Interactive Software (TTWO) Stock May Be Near Fair Value As BioShock Plans Expand",
+    "tarikh": "2026-12-17",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/two-interactive-software-ttwo-stock-090914534.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Take-Two Interactive (TTWO) Stock Dips While Market Gains: Key Facts",
     "tarikh": "2026-12-16",
@@ -15871,14 +15949,6 @@
     "selepas_tutup": false,
     "hari_lalu": 2,
     "url": "https://www.barchart.com/story/news/9296211/uber-technologies-shows-unusual-put-options-activity-is-uber-too-cheap-here?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Investors Heavily Search Uber Technologies, Inc. (UBER): Here is What You Need to Know",
-    "tarikh": "2026-12-15",
-    "selepas_tutup": false,
-    "hari_lalu": 2,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-uber-technologies-130010124.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -16192,7 +16262,16 @@
  "VERX": {
   "dikumpul": "2026-12-17",
   "sumber_pemangkin": "yahoo",
-  "berita": [],
+  "berita": [
+   {
+    "tajuk": "Vertex (VERX) Stock Looks About Right As Shares Stay Down 34%",
+    "tarikh": "2026-12-17",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/vertex-verx-stock-looks-shares-090933386.html?.tsrc=rss",
+    "sumber": "yahoo"
+   }
+  ],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null,
@@ -16367,14 +16446,6 @@
     "selepas_tutup": false,
     "hari_lalu": 3,
     "url": "https://finance.yahoo.com/markets/stocks/articles/vertiv-vrt-earnings-power-beats-163003620.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Vertiv (VRT) Raised Its Dividend By 60%. Here's What a $10,000 Investment Now Earns Annually.",
-    "tarikh": "2026-12-14",
-    "selepas_tutup": false,
-    "hari_lalu": 3,
-    "url": "https://www.fool.com/investing/2026/12/14/vertiv-vrt-raised-its-dividend-by-60-here-s-what-a-usd10-000-investment-now-earns-annually/?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -16915,14 +16986,6 @@
     "selepas_tutup": true,
     "hari_lalu": 2,
     "url": "https://finance.yahoo.com/markets/stocks/articles/worthington-enterprises-wor-surpasses-q2-212001059.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Worthington Enterprises (WOR) Earnings Expected to Grow: Should You Buy?",
-    "tarikh": "2026-12-08",
-    "selepas_tutup": false,
-    "hari_lalu": 9,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/worthington-enterprises-wor-earnings-expected-140003198.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
