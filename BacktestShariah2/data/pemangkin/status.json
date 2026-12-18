@@ -1,17 +1,21 @@
 {
- "dijana": "2026-12-17 12:32 UTC",
- "tarikh": "2026-12-17",
+ "dijana": "2026-12-18 11:25 UTC",
+ "tarikh": "2026-12-18",
  "lengkap": true,
- "ticker": 448,
- "yahoo_dikumpul": 448,
- "yahoo_baru": 448,
+ "ticker": 499,
+ "yahoo_dikumpul": 499,
+ "yahoo_baru": 499,
  "yahoo_ralat": 0,
  "yahoo_belum": 0,
- "yahoo_berita": 263,
+ "yahoo_berita": 305,
  "yahoo_analisis": 0,
- "yahoo_orang_dalam": 26,
- "nasdaq_tarikh": "2026-12-17",
- "nasdaq_saham": 873,
- "nasdaq_hari_ralat": 0,
- "contoh_ralat": []
+ "yahoo_orang_dalam": 31,
+ "nasdaq_tarikh": "2026-12-18",
+ "nasdaq_saham": 0,
+ "nasdaq_hari_ralat": 95,
+ "contoh_ralat": [
+  "2026-09-14: ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time",
+  "2026-09-15: ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time",
+  "2026-09-16: ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time"
+ ]
 }
