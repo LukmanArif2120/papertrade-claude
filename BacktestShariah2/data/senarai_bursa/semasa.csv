@@ -748,7 +748,7 @@ ARCL,ARC Group Acquisition I Corp - Class A Ordinary Shares,NASDAQ,0,1,2026-10-2
 ARCLR,ARC Group Acquisition I Corp - Right,NASDAQ,0,0,2026-10-27
 ARCLU,ARC Group Acquisition I Corp - Unit,NASDAQ,0,0,2026-10-27
 ARCLW,ARC Group Acquisition I Corp - Warrants,NASDAQ,0,0,2026-10-27
-ARCM,Arrow Reserve Capital Management ETF,Cboe BZX,1,0,2026-10-27
+ARCM,Arrow Reserve Capital Management ETF,F,1,0,2026-10-27
 ARCO,Arcos Dorados Holdings Inc. Class A Shares,NYSE,0,1,2026-10-27
 ARCP,Aristotle Core Plus Income ETF,NYSE Arca,1,0,2026-10-27
 ARCT,Arcturus Therapeutics Holdings Inc. - Common Stock,NASDAQ,0,1,2026-10-27
@@ -1046,7 +1046,6 @@ AXTU,T-REX 2X Long AXTI Daily Target ETF,Cboe BZX,1,0,2026-10-27
 AXTX,Tradr 2X Long AXTI Daily ETF,Cboe BZX,1,0,2026-10-27
 AYA,Aya Gold & Silver Inc. - Common Shares,NASDAQ,0,1,2026-10-27
 AYI,Acuity Inc. Common Stock,NYSE,0,1,2026-10-27
-AYTU,"Aytu BioPharma, Inc.  - Common Stock",NASDAQ,0,1,2026-10-27
 AZ,A2Z Cust2Mate Solutions Corp. - Common Shares,NASDAQ,0,1,2026-10-27
 AZI,Autozi Internet Technology (Global) Ltd. - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 AZIO,"Azio AI Holdings, Inc. - Common stock",NASDAQ,0,1,2026-10-27
@@ -1227,8 +1226,6 @@ BDC,Belden Inc Common Stock,NYSE,0,1,2026-10-27
 BDCI,BTC Development Corp. - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 BDCIU,BTC Development Corp. - Unit,NASDAQ,0,0,2026-10-27
 BDCIW,BTC Development Corp. - Warrant,NASDAQ,0,0,2026-10-27
-BDCX,"ETRACS Quarterly Pay 1.5x Leveraged MarketVector BDC Liquid Index ETN due June 10, 2050",NYSE Arca,1,0,2026-10-27
-BDCZ,"ETRACS MarketVector Business Development Companies Liquid Index ETN due April 26, 2041",NYSE Arca,0,0,2026-10-27
 BDEC,Innovator U.S. Equity Buffer ETF - December,Cboe BZX,1,0,2026-10-27
 BDGS,Bridges Capital Tactical ETF,NASDAQ,1,0,2026-10-27
 BDIV,AAM Brentview Dividend Growth ETF,NYSE Arca,1,0,2026-10-27
@@ -1670,7 +1667,7 @@ BRRK,Bluerock Acquisition Corp. II - Class A Ordinary Shares,NASDAQ,0,0,2026-11-
 BRRKU,Bluerock Acquisition Corp. II - Units,NASDAQ,0,0,2026-10-27
 BRRKW,Bluerock Acquisition Corp. II - Warrants,NASDAQ,0,0,2026-11-17
 BRRR,Coinshares Bitcoin ETF,NASDAQ,1,0,2026-10-27
-BRSL,"Brightstar Lottery PLC Trading under the Legal Name to begin at the market open on July 21, 2025. Ordinary Shares",NYSE,0,1,2026-10-27
+BRSL,Brightstar Lottery PLC ,NYSE,0,1,2026-10-27
 BRSM,MFS Blended Research Small-Mid Cap ETF,NYSE Arca,1,0,2026-10-27
 BRSP,"BrightSpire Capital, Inc. Class A Common Stock",NYSE,0,1,2026-10-27
 BRSV,EA Bridgeway Select Small-Cap Value ETF,Cboe BZX,1,0,2026-10-27
@@ -2091,7 +2088,6 @@ CECO,CECO Environmental Corp. Common Stock,F,0,1,2026-10-27
 CEE,"The Central and Eastern Europe Fund, Inc. (The) Common Stock",NYSE,0,0,2026-10-27
 CEF,Sprott Physical Gold and Silver Trust Units,NYSE Arca,1,0,2026-10-27
 CEFA,Global X S&P Catholic Values Developed ex-U.S. ETF,NASDAQ,1,0,2026-10-27
-CEFD,ETRACS Monthly Pay 1.5X Leveraged Closed-End Fund Index ETN,NYSE Arca,1,0,2026-10-27
 CEFS,Saba Opportunistically Hedged Closed-End Funds ETF,Cboe BZX,1,0,2026-10-27
 CEFZ,RiverNorth Active Income ETF,Cboe BZX,1,0,2026-10-27
 CEG,Constellation Energy Corporation - Common Stock When-Issued,NASDAQ,0,1,2026-10-27
@@ -5718,7 +5714,6 @@ IEX,IDEX Corporation Common Stock,NYSE,0,1,2026-10-27
 IEZ,iShares U.S. Oil Equipment & Services ETF,NYSE Arca,1,0,2026-10-27
 IFBD,"Infobird Co., Ltd - Ordinary Shares",NASDAQ,0,1,2026-10-27
 IFEB,Innovator International Developed Power Buffer ETF  February,NYSE Arca,1,0,2026-10-27
-IFED,ETRACS IFED Invest with the Fed TR Index ETN,NYSE Arca,1,0,2026-10-27
 IFF,"International Flavors & Fragrances, Inc. Common Stock",NYSE,0,1,2026-10-27
 IFGL,iShares International Developed Real Estate ETF,NASDAQ,1,0,2026-10-27
 IFLN,Invesco Bloomberg Enhanced Fallen Angels ETF,NYSE Arca,1,0,2026-10-27
@@ -5996,7 +5991,6 @@ IRAB,Iris Acquisition Corp II Class A Ordinary Shares,NYSE,0,0,2026-10-27
 IRAB.U,"Iris Acquisition Corp II Units, each consisting of one Class A Ordinary Share and one-half of one redeemable Warrant",NYSE,0,0,2026-10-27
 IRAB.W,"Iris Acquisition Corp II Redeemable Warrants, each whole warrant exercisable for one Class A Ordinary Share at an exercise price of $11.50 per share",NYSE,0,0,2026-10-27
 IRD,"Opus Genetics, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
-IRDM,Iridium Communications Inc - Common Stock,NASDAQ,0,1,2026-10-27
 IRE,Defiance Daily Target 2X Long IREN ETF,NYSE Arca,1,0,2026-10-27
 IREC,Corgi IREN 2x Daily ETF,Cboe BZX,1,0,2026-10-27
 IREG,Leverage Shares 2X Long IREN Daily ETF,NASDAQ,1,0,2026-10-27
@@ -6216,7 +6210,7 @@ JEF,Jefferies Financial Group Inc. Common Stock,NYSE,0,1,2026-10-27
 JELD,"JELD-WEN Holding, Inc. Common Stock",NYSE,0,1,2026-10-27
 JELH,Janus Henderson Equity Linked High Income ETF,Cboe BZX,1,0,2026-10-27
 JELM,Janus Henderson Equity Linked Moderate Income ETF,Cboe BZX,1,0,2026-10-27
-JEM,707 Cayman Holdings Limited - Ordinary Shares,NASDAQ,0,1,2026-10-27
+JEM,707 Cayman Holdings Limited - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 JEMA,JPMorgan ActiveBuilders Emerging Markets Equity ETF,NASDAQ,1,0,2026-10-27
 JEMB,Janus Henderson Emerging Markets Debt Hard Currency ETF,NYSE Arca,1,0,2026-10-27
 JEMP,JOHCM Emerging Markets ETF,NYSE,1,0,2026-12-17
@@ -6686,7 +6680,7 @@ LCFYW,Locafy Limited - Warrant,NASDAQ,0,0,2026-10-27
 LCID,"Lucid Group, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 LCII,LCI Industries,NYSE,0,1,2026-10-27
 LCIV,Logan Capital International ETF,NYSE,1,0,2026-10-27
-LCLG,Logan Capital Large Cap Growth ETF,NYSE Arca,1,0,2026-10-27
+LCLG,Logan Capital Large Cap Growth ETF,NYSE,1,0,2026-10-27
 LCLN,"Lincoln International, Inc. Class A Common Stock",NYSE,0,1,2026-10-27
 LCNB,LCNB Corporation - Common Stock,NASDAQ,0,1,2026-10-27
 LCO,LOGIQ Contrarian Opportunities ETF,NYSE Arca,1,0,2026-10-27
@@ -7357,7 +7351,6 @@ MLPA,Global X MLP ETF,NYSE Arca,1,0,2026-10-27
 MLPB,"ETRACS Alerian MLP Infrastructure Index ETN Series B due April 2, 2040",NYSE Arca,0,0,2026-10-27
 MLPD,Global X MLP & Energy Infrastructure Covered Call ETF,NYSE Arca,1,0,2026-10-27
 MLPI,NEOS MLP & Energy Infrastructure High Income ETF,Cboe BZX,1,0,2026-10-27
-MLPR,ETRACS Quarterly Pay 1.5X Leveraged Alerian MLP Index ETN,NYSE Arca,1,0,2026-10-27
 MLPX,Global X MLP & Energy Infrastructure ETF,NYSE Arca,1,0,2026-10-27
 MLR,"Miller Industries, Inc. Common Stock",NYSE,0,1,2026-10-27
 MLRG,iShares MSCI USA ETF,NYSE Arca,1,0,2026-10-27
@@ -7647,7 +7640,6 @@ MVIS,"MicroVision, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 MVLL,GraniteShares 2x Long MRVL Daily ETF,NASDAQ,1,0,2026-10-27
 MVPA,Miller Value Partners Appreciation ETF,NYSE,1,0,2026-10-27
 MVPL,Miller Value Partners Leverage ETF,NYSE Arca,1,0,2026-10-27
-MVRL,ETRACS Monthly Pay 1.5X Leveraged Mortgage REIT ETN,NYSE Arca,1,0,2026-10-27
 MVST,"Microvast Holdings, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 MVV,ProShares Ultra MidCap400,NYSE Arca,1,0,2026-10-27
 MWA,MUELLER WATER PRODUCTS Common Stock,NYSE,0,1,2026-10-27
@@ -8467,7 +8459,7 @@ ORKT,Orangekloud Technology Inc. - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 ORLY,"O'Reilly Automotive, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 ORMP,Oramed Pharmaceuticals Inc. - Common Stock,NASDAQ,0,1,2026-10-27
 ORN,"Orion Group Holdings, Inc. Common",NYSE,0,1,2026-10-27
-ORO,Arrow Valtoro ETF,Cboe BZX,1,0,2026-10-27
+ORO,Arrow Valtoro ETF,F,1,0,2026-10-27
 ORR,Militia Long/Short Equity ETF,NASDAQ,1,0,2026-10-27
 ORRF,"Orrstown Financial Services, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 OSBC,"Old Second Bancorp, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
@@ -9884,7 +9876,6 @@ RVSN,Rail Vision Ltd. - Ordinary Shares,NASDAQ,0,1,2026-10-27
 RVSNW,Rail Vision Ltd. - Warrant,NASDAQ,0,0,2026-10-27
 RVT,"Royce Small-Cap Trust, Inc. Common Stock",NYSE,0,1,2026-10-27
 RVTY,"Revvity, Inc. Common Stock",NYSE,0,1,2026-10-27
-RW,Rainwater Equity ETF,NYSE Arca,1,0,2026-10-27
 RWAY,Runway Growth Finance Corp. - Common Stock,NASDAQ,0,1,2026-10-27
 RWAYI,Runway Growth Finance Corp. - 7.25% Notes due 2031,NASDAQ,0,0,2026-10-27
 RWAYL,Runway Growth Finance Corp. - 7.50% Notes due 2027,NASDAQ,0,0,2026-10-27
@@ -11400,7 +11391,6 @@ TRGS,TRG Latin America Acquisitions Corp. - Class A Ordinary Shares,NASDAQ,0,1,2
 TRGSR,TRG Latin America Acquisitions Corp. - Rights,NASDAQ,0,0,2026-10-27
 TRGSU,TRG Latin America Acquisitions Corp. - Units,NASDAQ,0,0,2026-10-27
 TRI,Thomson Reuters Corp - Common Shares,NASDAQ,0,1,2026-10-27
-TRIB,Trinity Biotech plc - American Depositary Shares,NASDAQ,0,1,2026-10-27
 TRIL,VegaShares Trillions ETF,Cboe BZX,1,0,2026-10-27
 TRIN,Trinity Capital Inc. Common Stock,NYSE,0,1,2026-10-27
 TRIO,MC Trio Equity Buffered ETF,Cboe BZX,1,0,2026-10-27
@@ -11637,7 +11627,6 @@ UCBG,State Street SPDR UC Investments 90/10 Endowment Strategy Index ETF,NYSE Ar
 UCC,ProShares Ultra Consumer Discretionary,NYSE Arca,1,0,2026-10-27
 UCFI,CN Healthy Food Tech Group Corp. - Common Stock,NASDAQ,0,1,2026-10-27
 UCFIW,CN Healthy Food Tech Group Corp. - Warrant,NASDAQ,0,0,2026-10-27
-UCIB,"ETRACS UBS Bloomberg Constant Maturity Commodity Index (CMCI) Total Return ETN Series B due April 5, 2038",NYSE Arca,0,0,2026-10-27
 UCL,uCloudlink Group Inc. - American Depositary Shares,NASDAQ,0,1,2026-10-27
 UCO,ProShares Ultra Bloomberg Crude Oil,NYSE Arca,1,0,2026-10-27
 UCON,First Trust Smith Unconstrained Bond ETF,NYSE Arca,1,0,2026-10-27
