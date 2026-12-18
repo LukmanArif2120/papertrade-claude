@@ -200,6 +200,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Apple (AAPL) Stock Could Be 36% Overvalued Despite A Fresh Chip Deal",
+    "tarikh": "2026-12-18",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-stock-could-36-121211614.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "How Investors Are Reacting To Apple (AAPL) $8.5 Billion Chip Partnership",
     "tarikh": "2026-12-17",
     "selepas_tutup": true,
@@ -1980,6 +1988,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "ASML Holding vs. Dell Technologies: Which AI-Driven Company Is Seeing Stronger Revenue Trends?",
+    "tarikh": "2026-12-18",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://www.fool.com/coverage/charts/2026/12/18/asml-holding-vs-dell-technologies-which-ai-driven-company-is-seeing-stronger-revenue-trends/?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "ASML Holding (ASML) Knows What It Will Ship in 2028. That Is Why It Does Not Need to Borrow",
     "tarikh": "2026-12-17",
     "selepas_tutup": true,
@@ -2025,14 +2041,6 @@
     "selepas_tutup": false,
     "hari_lalu": 1,
     "url": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-n-v-asml-130005659.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Nvidia's secret weapon, ASML, is suddenly in trouble",
-    "tarikh": "2026-12-16",
-    "selepas_tutup": true,
-    "hari_lalu": 2,
-    "url": "https://www.thestreet.com/investing/stocks/nvidias-secret-weapon-asml-is-suddenly-in-trouble?.tsrc=rss",
     "sumber": "yahoo"
    },
    {
@@ -3719,14 +3727,6 @@
     "sumber": "yahoo"
    },
    {
-    "tajuk": "What Makes CHRD Stock an Attractive Investment Opportunity Right Now?",
-    "tarikh": "2026-12-07",
-    "selepas_tutup": false,
-    "hari_lalu": 11,
-    "url": "https://finance.yahoo.com/energy/articles/makes-chrd-stock-attractive-investment-122900711.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
     "tajuk": "Chord Energy (CHRD) Stock Gets Fair Value Trim As Analysts Weigh Cost Pressures",
     "tarikh": "2026-12-13",
     "selepas_tutup": false,
@@ -4352,7 +4352,16 @@
  "CSCO": {
   "dikumpul": "2026-12-18",
   "sumber_pemangkin": "yahoo",
-  "berita": [],
+  "berita": [
+   {
+    "tajuk": "Strength Seen in Cisco (CSCO): Can Its 4.2% Jump Turn into More Strength?",
+    "tarikh": "2026-12-18",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/strength-seen-cisco-csco-4-113100503.html?.tsrc=rss",
+    "sumber": "yahoo"
+   }
+  ],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null
@@ -4514,6 +4523,14 @@
     "selepas_tutup": false,
     "hari_lalu": 2,
     "url": "https://finance.yahoo.com/healthcare/articles/cvs-health-cvs-could-37-100641320.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "CVS Health (CVS) Co Led $70 Million Series B In AI Care Funding",
+    "tarikh": "2026-12-18",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/healthcare/articles/cvs-health-cvs-co-led-110959326.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -4727,11 +4744,11 @@
     "sumber": "yahoo"
    },
    {
-    "tajuk": "Dell Technologies (DELL), Why Is Fresh Attention Building Now?",
-    "tarikh": "2026-12-16",
-    "selepas_tutup": false,
-    "hari_lalu": 2,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/dell-technologies-dell-why-fresh-191259988.html?.tsrc=rss",
+    "tajuk": "Micron ‘Needed A Much Bigger Number, Buyback’, Jim Cramer Says As MU Stock Slides After Q1 Report And Drags NVDA, SNDK, DELL",
+    "tarikh": "2026-12-17",
+    "selepas_tutup": true,
+    "hari_lalu": 1,
+    "url": "https://stocktwits.com/news-articles/markets/equity/micron-needed-a-much-bigger-number-buyback-jim-cramer-says-as-mu-stock-slides-after-q1-report-and-drags-nvda-sndk-dell/cNddeGGRaPP?.tsrc=rss",
     "sumber": "yahoo"
    },
    {
@@ -6086,6 +6103,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Is Fastly (FSLY) Priced For Too Much Future Cash Flow?",
+    "tarikh": "2026-12-18",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/fastly-fsly-priced-too-much-110843792.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Fastly (FSLY) On Talent Hiring Moves And An Undervalued Narrative",
     "tarikh": "2026-12-11",
     "selepas_tutup": false,
@@ -6643,6 +6668,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "What Does GSK (LSE:GSK) Gain From Its Clement Therapeutics Acquisition?",
+    "tarikh": "2026-12-18",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/healthcare/articles/does-gsk-lse-gsk-gain-110913204.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Is GSK (LSE:GSK) A Bargain As It Launches A New Shingles Trial?",
     "tarikh": "2026-12-14",
     "selepas_tutup": false,
@@ -7132,6 +7165,14 @@
   "dikumpul": "2026-12-18",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Strength Seen in Ichor Holdings (ICHR): Can Its 11.3% Jump Turn into More Strength?",
+    "tarikh": "2026-12-18",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/strength-seen-ichor-holdings-ichr-112500278.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Ichor Holdings (ICHR) Stock Fair Value Falls As Analysts Trim Sector Multiples",
     "tarikh": "2026-12-17",
@@ -8275,14 +8316,6 @@
     "selepas_tutup": false,
     "hari_lalu": 1,
     "url": "https://finance.yahoo.com/markets/stocks/articles/lennar-len-could-8-undervalued-151247829.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Lennar (LEN) Stock Gets Fair Value Trim As Analysts Cut Growth Outlook",
-    "tarikh": "2026-12-17",
-    "selepas_tutup": false,
-    "hari_lalu": 1,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/lennar-len-stock-gets-fair-141039280.html?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -9592,14 +9625,6 @@
     "sumber": "yahoo"
    },
    {
-    "tajuk": "Compared to Estimates, Nike (NKE) Q2 Earnings: A Look at Key Metrics",
-    "tarikh": "2026-12-17",
-    "selepas_tutup": true,
-    "hari_lalu": 1,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/compared-estimates-nike-nke-q2-220002368.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
     "tajuk": "Nike (NKE) Q2 2027 Earnings Call: Revenue Down 11%",
     "tarikh": "2026-12-17",
     "selepas_tutup": true,
@@ -9790,6 +9815,22 @@
   "dikumpul": "2026-12-18",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Novo Nordisk (NVO) Faces A Valuation Test, Is It Still 48% Below Fair Value?",
+    "tarikh": "2026-12-18",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/novo-nordisk-nvo-faces-valuation-121134281.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
+    "tajuk": "Novo Nordisk (NVO) Stock May Be Below Fair Value On Earnings Power",
+    "tarikh": "2026-12-18",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/novo-nordisk-nvo-stock-may-111009462.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "Novo Nordisk (NVO) Advances But Underperforms Market: Key Facts",
     "tarikh": "2026-12-17",
@@ -10479,11 +10520,11 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
-    "tajuk": "Palo Alto Networks (PANW) Gained on Customer Consolidation onto Unified Cybersecurity Platform",
-    "tarikh": "2026-12-16",
+    "tajuk": "Cybersecurity, AI Natives And Vertical Software Could Emerge As 2027 Winners, Says Wells Fargo — CRWD, PANW, ZS Targets Raised",
+    "tarikh": "2026-12-18",
     "selepas_tutup": false,
-    "hari_lalu": 2,
-    "url": "https://finance.yahoo.com/technology/articles/palo-alto-networks-panw-gained-141713774.html?.tsrc=rss",
+    "hari_lalu": 0,
+    "url": "https://stocktwits.com/news-articles/markets/equity/cybersecurity-ai-natives-and-vertical-software-could-emerge-as-2027-winners-says-wells-fargo-crwd-panw-zs-targets-raised/cNddVOfRa5R?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -11161,6 +11202,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Quanta Services (PWR) Could Be 5% Above Fair Value As Momentum Returns",
+    "tarikh": "2026-12-18",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/quanta-services-pwr-could-5-121048896.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Brokers Suggest Investing in Quanta Services (PWR): Read This Before Placing a Bet",
     "tarikh": "2026-12-17",
     "selepas_tutup": false,
@@ -11234,6 +11283,14 @@
   "dikumpul": "2026-12-18",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Qiagen (QGEN) Stock May Be Undervalued As Gene Expression Demand Grows",
+    "tarikh": "2026-12-18",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/qiagen-qgen-stock-may-undervalued-121312334.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "DNA/RNA Extraction Kit Market Forecast to Grow from $1.89 Billion (2026) to $2.68 Billion by 2031, Profiling Qiagen, Thermo Fisher Scientific, Roche & 15 Other Key Players",
     "tarikh": "2026-12-16",
@@ -12577,14 +12634,6 @@
     "selepas_tutup": true,
     "hari_lalu": 1,
     "url": "https://finance.yahoo.com/markets/stocks/articles/driving-sandisk-sndk-higher-renewed-221153229.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Why Goldman Sachs Remains Bullish on SanDisk Corporation (SNDK)",
-    "tarikh": "2026-12-17",
-    "selepas_tutup": false,
-    "hari_lalu": 1,
-    "url": "https://finance.yahoo.com/technology/ai/articles/why-goldman-sachs-remains-bullish-172311493.html?.tsrc=rss",
     "sumber": "yahoo"
    },
    {

@@ -35,10 +35,10 @@
  },
  "malam": {
   "sesi": "2026-12-17",
-  "masa": "2026-12-18 17:53 MYT",
+  "masa": "2026-12-18 19:32 MYT",
   "ralat_kaedah": [],
   "kaedah_tanpa_modul": [],
-  "masa_kaedah_s": 537,
+  "masa_kaedah_s": 533,
   "keluar_baru": {
    "M": {},
    "C": {
@@ -193,10 +193,10 @@
  },
  "gred": {
   "tarikh": "2026-12-18",
-  "masa": "2026-12-18 18:05 MYT",
+  "masa": "2026-12-18 19:44 MYT",
   "pemangkin": {
-   "D": 877,
-   "–": 449,
+   "D": 889,
+   "–": 437,
    "C": 14,
    "B": 10
   }
