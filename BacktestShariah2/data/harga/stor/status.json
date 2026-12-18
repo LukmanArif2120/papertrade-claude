@@ -1,8 +1,8 @@
 {
- "dikemaskini": "2026-12-18 05:42 UTC",
+ "dikemaskini": "2026-12-18 09:52 UTC",
  "bar_terakhir": 20261217,
  "laras": {
-  "DDS": 1.074284,
+  "DDS": 1.037142,
   "SUPN": 0.866171,
   "VTS": 1.035033
  },
@@ -30,13 +30,11 @@
    "SUPN": "tidak konsisten: nisbah segar/stor 1.0706, serak 8.42% > 2%"
   }
  },
- "log_laras": 0,
- "faktor_dividen": [
-  "NRP 2026-12-17 D=2.34 P=115.2 (2.0%)"
- ],
+ "log_laras": 1,
+ "faktor_dividen": [],
  "faktor_calon": [],
  "moomoo": {
-  "ditampal": 4,
+  "ditampal": 20,
   "langkau_skala": [
    "SENEA 20261105: buka_moomoo 147.32 lawan stor 29.464",
    "SENEA 20261110: buka_moomoo 169.78 lawan stor 33.956",
