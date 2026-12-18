@@ -1,6 +1,6 @@
 # Papertrade Top 100 setup "Setiap minggu" (maya; BUKAN keputusan wang sebenar)
 
-> **Status keputusan (kad skor, harga 2026-12-16):** TERBUKTI 0 · CALON 0 · BELUM CUKUP 120 · GAGAL 109 · NEGATIF 0. Rejim QQQ OFF sejak 2026-10-16. Hanya **TERBUKTI** layak untuk wang sebenar (`laporan/KAD_SKOR.md`); nombor dalam laporan ini BUKAN keputusan dan tidak boleh dibaca sebagai pangkat untuk wang sebenar.
+> **Status keputusan (kad skor, harga 2026-12-16):** TERBUKTI 0 · CALON 0 · BELUM CUKUP 124 · GAGAL 105 · NEGATIF 0. Rejim QQQ OFF sejak 2026-10-16. Hanya **TERBUKTI** layak untuk wang sebenar (`laporan/KAD_SKOR.md`); nombor dalam laporan ini BUKAN keputusan dan tidak boleh dibaca sebagai pangkat untuk wang sebenar.
 
 Dijana `kajian/carian_setup/cs_hadapan25.py`; harga hingga 20261217. Peraturan: `kajian/SPEC_CARIAN_SETUP.md pindaan 4 Dis 2026 (al)`. Tiada order. **Jangan sunting.**
 
@@ -290,4 +290,4 @@ Dijana `kajian/carian_setup/cs_hadapan25.py`; harga hingga 20261217. Peraturan: 
 - Tangkap = naik ≥ 5 % minggu pertama DAN naik lagi hingga minggu ke-4 tanpa jatuh 8 %. Naik / Jatuh ≥ 5 % = pada tutup sesi ke-5.
 - Cara B (cara markah Top 100) = pegang sekurang-kurangnya 20 sesi, kemudian jual selepas tutup di bawah purata 20 hari (paling lama 126 sesi). Cara 50 = yang sama dengan purata 50 hari, tiada had masa. Stop loss 4×ATR14 dari harga beli pada kedua-duanya; tiada jualan pada hari beli; kos 0.5 %. Satu belian setiap (setup, saham) sehingga dijual.
 - Dagangan yang belum ditutup dinilai pada harga tutup terkini; cara yang sama bagi saham rawak.
-- Isyarat ditulis sekali pada hari itu (`isyarat.csv`, tidak pernah dikira semula). Alam: semua saham alam backtest (3,260 saham; 2,000 paling cair setiap bulan), BUKAN senarai Shariah sahaja; saham layak hari ini: 1998; harga diperoleh bagi 3219 daripada 3260 saham.
+- Isyarat ditulis sekali pada hari itu (`isyarat.csv`, tidak pernah dikira semula). Alam: semua saham alam backtest (3,260 saham; 2,000 paling cair setiap bulan), BUKAN senarai Shariah sahaja; saham layak hari ini: 1998; harga diperoleh bagi 3220 daripada 3260 saham.
