@@ -1,6 +1,6 @@
 {
- "dikemaskini": "2026-12-17 08:59 UTC",
- "bar_terakhir": 20261216,
+ "dikemaskini": "2026-12-18 05:42 UTC",
+ "bar_terakhir": 20261217,
  "laras": {
   "DDS": 1.074284,
   "SUPN": 0.866171,
@@ -11,15 +11,15 @@
  ],
  "harga_A.csv": {
   "ticker_dikemaskini": 426,
-  "bar_terakhir": 20261216
+  "bar_terakhir": 20261217
  },
  "harga_B.csv": {
   "ticker_dikemaskini": 497,
-  "bar_terakhir": 20261216
+  "bar_terakhir": 20261217
  },
  "harga_idx.csv": {
   "ticker_dikemaskini": 2,
-  "bar_terakhir": 20261216
+  "bar_terakhir": 20261217
  },
  "kuarantin": {
   "baru": [],
@@ -31,10 +31,12 @@
   }
  },
  "log_laras": 0,
- "faktor_dividen": [],
+ "faktor_dividen": [
+  "NRP 2026-12-17 D=2.34 P=115.2 (2.0%)"
+ ],
  "faktor_calon": [],
  "moomoo": {
-  "ditampal": 5,
+  "ditampal": 4,
   "langkau_skala": [
    "SENEA 20261105: buka_moomoo 147.32 lawan stor 29.464",
    "SENEA 20261110: buka_moomoo 169.78 lawan stor 33.956",
