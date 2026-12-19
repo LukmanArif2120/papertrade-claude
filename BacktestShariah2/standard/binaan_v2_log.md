@@ -444,3 +444,6 @@
 
 ## Analisis mingguan 2026-12-12 (Sabtu)
 - `WFO/kod/analisis_sebenar.py`: 230 kaedah; AMARAN 41, SELARI 110, data belum cukup 79. Kaedah AMARAN (terburuk dahulu, ikut t): M50, M123, M127, M122, M148, M76, M77, M92, M102, M57, M66, M14, M155, M13, M116, M19, M08, M119, M11, M128, M161, M03, M90, M106, M99, M160, M02, M70, M89, M153, M156, M124, M139, M150, M74, M15, M20, M18, M159, M115, M28. Terburuk: M50 (matang 57, purata -4.39%, t -9.68), M123 (158, -1.88%, t -8.77), M127 (67, -2.22%, t -8.43). M50 dan M123 sudah dihentikan daripada belian baharu (5 Dis 2026). db `analisis/sebenar` dikemas kini. Tiada order. Tiada wang sebenar.
+
+## Analisis mingguan 2026-12-19 (Sabtu)
+- `WFO/kod/analisis_sebenar.py`: 230 kaedah; AMARAN 54, SELARI 114, data belum cukup 62. Kaedah AMARAN (terburuk dahulu, ikut t): M95, M127, M123, M06, M148, M66, M36, M11, M102, M155, M92, M119, M14, M57, M50, M76, M77, M116, M122, M31, M55, M161, M158, M02, M128, M13, M90, M115, M153, M19, M139, M99, M20, M08, M124, M160, M21, M12, M74, M15, M150, M70, M03, M106, M89, M159, M156, M32, M47, M111, M46, M73, M28, M154. Terburuk: M95 (matang 37, purata -5.36%, t -10.52), M127 (82, -2.10%, t -8.77), M123 (181, -1.78%, t -8.21). M50, M123, M127 sudah dihentikan daripada belian baharu. db `analisis/sebenar` dikemas kini. Tiada order. Tiada wang sebenar.
