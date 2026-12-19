@@ -1,8 +1,7 @@
 {
- "dikemaskini": "2026-12-18 11:32 UTC",
- "bar_terakhir": 20261217,
+ "dikemaskini": "2026-12-19 07:01 UTC",
+ "bar_terakhir": 20261218,
  "laras": {
-  "DDS": 1.037142,
   "NRP": 1.020733,
   "SUPN": 0.866171,
   "VTS": 1.035034
@@ -11,16 +10,16 @@
   "SUPN"
  ],
  "harga_A.csv": {
-  "ticker_dikemaskini": 425,
-  "bar_terakhir": 20261217
+  "ticker_dikemaskini": 426,
+  "bar_terakhir": 20261218
  },
  "harga_B.csv": {
   "ticker_dikemaskini": 497,
-  "bar_terakhir": 20261217
+  "bar_terakhir": 20261218
  },
  "harga_idx.csv": {
   "ticker_dikemaskini": 2,
-  "bar_terakhir": 20261217
+  "bar_terakhir": 20261218
  },
  "kuarantin": {
   "baru": [],
@@ -32,7 +31,9 @@
   }
  },
  "log_laras": 0,
- "faktor_dividen": [],
+ "faktor_dividen": [
+  "MWH 2026-12-18 D=1.03 P=29.55 (3.5%)"
+ ],
  "faktor_calon": [],
  "moomoo": {
   "ditampal": 7,

@@ -1,7 +1,7 @@
 {
  "mula": "2026-10-15",
  "lorong2": "chandelier_tutup_4xATR14",
- "tidak_layak": "tidak_layak v3 (22 Okt 2026): tidak cair 3/2/100k, delist 10 sesi, kelas berganda; delist ikut direktori Nasdaq v1 (7 Nov 2026); ambil_alih v1 (21 Okt 2026); senarai 99919983; kelas 430e7d7f; peristiwa v1 (22 Okt 2026); faktor 83b18825",
+ "tidak_layak": "tidak_layak v3 (22 Okt 2026): tidak cair 3/2/100k, delist 10 sesi, kelas berganda; delist ikut direktori Nasdaq v1 (7 Nov 2026); ambil_alih v1 (21 Okt 2026); senarai 99919983; kelas 430e7d7f; peristiwa v1 (22 Okt 2026); faktor 9b818a36",
  "tidak_layak_peraturan": "tidak_layak v3 (22 Okt 2026): tidak cair 3/2/100k, delist 10 sesi, kelas berganda; ambil_alih v1 (21 Okt 2026); kelas 430e7d7f; peristiwa v1 (22 Okt 2026)",
  "keluar": "laluan penuh + dagangan sendiri v1 (22 Okt 2026)",
  "bina_semula": [
@@ -114,8 +114,8 @@
    "sesi_terakhir_lama": "2026-12-03"
   }
  ],
- "sesi_terakhir": "2026-12-17",
- "kemaskini": "2026-12-18 20:28 MYT",
+ "sesi_terakhir": "2026-12-18",
+ "kemaskini": "2026-12-19 15:08 MYT",
  "bil_kaedah": 232,
  "larian": [
   {
@@ -859,6 +859,19 @@
     "N36X14 NRP: laras x0.9797"
    ],
    "masa_s": 388
+  },
+  {
+   "sesi": "2026-12-18",
+   "beli": 3059,
+   "tutup": 432,
+   "langkau": 56,
+   "isyarat": 12377,
+   "terbuka": 69494,
+   "tunggu": 3835,
+   "kaedah_isyarat": 198,
+   "ralat": [],
+   "nota": [],
+   "masa_s": 401
   }
  ]
 }
