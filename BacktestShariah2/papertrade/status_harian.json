@@ -1,27 +1,35 @@
 {
  "beli": {
-  "tarikh": "2026-12-18",
-  "masa": "2026-12-18 23:05 MYT",
-  "isyarat": "2026-12-17",
-  "calon": 1350,
-  "direkod": 1341,
-  "dilangkau": 9,
+  "tarikh": "2026-12-21",
+  "masa": "2026-12-22 00:19 MYT",
+  "isyarat": "2026-12-18",
+  "calon": 1306,
+  "direkod": 1298,
+  "dilangkau": 8,
   "langkau": [
-   "SAIL M08: buka 25.74 > buka_maks 25.09",
-   "PDEX M08: buka 73.00 > buka_maks 70.58",
-   "ANL M08: buka 10.86 > buka_maks 10.67",
-   "ANF M13: buka 180.59 <= henti 184.35",
-   "AEO M13: buka 19.81 <= henti 20.15",
-   "QGEN M13: buka 48.50 <= henti 50.35",
-   "APPN M35: buka 54.65 <= henti 55.48",
-   "NKE M136: isyarat batal pada buka (peraturan kaedah)",
-   "BKNG M136: isyarat batal pada buka (peraturan kaedah)"
+   "ATEN M06: buka 45.20 > buka_maks 43.11",
+   "RBRK M06: buka 134.00 > buka_maks 128.78",
+   "ICCC M08: buka 13.26 > buka_maks 13.16",
+   "WDAY M13: buka 166.20 <= henti 171.21",
+   "CLMB M41: isyarat batal pada buka (peraturan kaedah)",
+   "OSPN M41: isyarat batal pada buka (peraturan kaedah)",
+   "ICHR M139: isyarat batal pada buka (peraturan kaedah)",
+   "ALLE M153: isyarat batal pada buka (peraturan kaedah)"
   ],
-  "saham_unik": 405,
-  "sumber_buka": "buka sementara yfinance 10:05 NY",
-  "fail": "claude_427.csv",
-  "belian_semula": 417,
-  "buka_lewat": []
+  "saham_unik": 410,
+  "sumber_buka": "buka sementara yfinance 11:19 NY",
+  "fail": "claude_438.csv",
+  "belian_semula": 405,
+  "buka_lewat": [
+   "HQI N09X36",
+   "HQI N24X16",
+   "HQI N24X17",
+   "HQI N24X36",
+   "HQI N43X36",
+   "HQI N56X17",
+   "HQI N57X16",
+   "HQI N57X36"
+  ]
  },
  "malam": {
   "sesi": "2026-12-18",
