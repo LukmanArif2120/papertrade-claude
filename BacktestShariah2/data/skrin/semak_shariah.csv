@@ -173,7 +173,7 @@ CARR,disahkan_etf,SPUS,1,1,1,1
 CAT,sp500_tiada_spus,,0,1,1,1
 CBT,tiada_maklumat,,0,0,1,1
 CCJ,tiada_maklumat,,0,0,1,1
-CCS,tiada_maklumat,,0,0,1,0
+CCS,tiada_maklumat,,0,0,1,1
 CDE,tiada_maklumat,,0,0,1,1
 CDNS,disahkan_etf,SPTE+SPUS,1,1,1,1
 CECO,tiada_maklumat,,0,0,1,1
@@ -351,13 +351,13 @@ GLOB,tiada_maklumat,,0,0,1,1
 GLUE,tiada_maklumat,,0,0,1,1
 GLW,disahkan_etf,SPTE+SPUS,1,1,1,1
 GMED,tiada_maklumat,,0,0,1,1
-GNK,tiada_maklumat,,0,0,1,0
+GNK,tiada_maklumat,,0,0,1,1
 GNRC,disahkan_etf,SPUS,1,1,1,1
 GNTX,tiada_maklumat,,0,0,1,1
 GPOR,tiada_maklumat,,0,0,1,0
 GPRE,tiada_maklumat,,0,0,1,1
 GRAL,tiada_maklumat,,0,0,1,1
-GRBK,tiada_maklumat,,0,0,1,0
+GRBK,tiada_maklumat,,0,0,1,1
 GRDN,tiada_maklumat,,0,0,1,1
 GRMN,disahkan_etf,SPUS,1,1,1,1
 GSAT,tiada_maklumat,,0,0,1,1
@@ -415,7 +415,7 @@ INSW,tiada_maklumat,,0,0,1,1
 INTA,tiada_maklumat,,0,0,1,0
 INTC,sp500_tiada_spus,,0,1,1,1
 INTU,sp500_tiada_spus,,0,1,1,1
-INVX,tiada_maklumat,,0,0,1,0
+INVX,tiada_maklumat,,0,0,1,1
 IOSP,tiada_maklumat,,0,0,1,1
 IOVA,tiada_maklumat,,0,0,1,0
 IPAR,tiada_maklumat,,0,0,1,1
@@ -531,7 +531,7 @@ MSM,tiada_maklumat,,0,0,1,1
 MSTR,tiada_maklumat,,0,0,1,1
 MT,tiada_maklumat,,0,0,1,1
 MTDR,tiada_maklumat,,0,0,1,1
-MTH,tiada_maklumat,,0,0,1,0
+MTH,tiada_maklumat,,0,0,1,1
 MTRN,tiada_maklumat,,0,0,1,1
 MTUS,tiada_maklumat,,0,0,1,0
 MTW,tiada_maklumat,,0,0,1,1
@@ -573,7 +573,7 @@ NTCT,tiada_maklumat,,0,0,1,1
 NTR,tiada_maklumat,,0,0,1,1
 NUE,disahkan_etf,SPUS,1,1,1,1
 NVDA,disahkan_etf,SPTE+SPUS,1,1,1,1
-NVEC,tiada_maklumat,,0,0,1,0
+NVEC,tiada_maklumat,,0,0,1,1
 NVO,tiada_maklumat,,0,0,1,1
 NVRI,tiada_maklumat,,0,0,1,1
 NVS,tiada_maklumat,,0,0,1,1
@@ -817,7 +817,7 @@ TTE,tiada_maklumat,,0,0,1,1
 TTEK,tiada_maklumat,,0,0,1,1
 TTMI,tiada_maklumat,,0,0,1,1
 TTWO,sp500_tiada_spus,,0,1,1,1
-TWIN,tiada_maklumat,,0,0,1,0
+TWIN,tiada_maklumat,,0,0,1,1
 TWLO,disahkan_etf,SPTE+SPUS,1,1,1,1
 TX,tiada_maklumat,,0,0,1,1
 TXO,tiada_maklumat,,0,0,1,1
@@ -887,7 +887,7 @@ WPP,tiada_maklumat,,0,0,1,1
 WRBY,tiada_maklumat,,0,0,1,1
 WS,tiada_maklumat,,0,0,1,1
 WSM,disahkan_etf,SPUS,1,1,1,1
-WSO,tiada_maklumat,,0,0,1,0
+WSO,tiada_maklumat,,0,0,1,1
 WST,disahkan_etf,SPUS,1,1,1,1
 WTS,tiada_maklumat,,0,0,1,1
 WTTR,tiada_maklumat,,0,0,1,1
@@ -906,7 +906,7 @@ YORW,tiada_maklumat,,0,0,1,1
 YOU,tiada_maklumat,,0,0,1,1
 YPF,tiada_maklumat,,0,0,1,1
 ZBH,sp500_tiada_spus,,0,1,1,1
-ZBIO,tiada_maklumat,,0,0,1,0
+ZBIO,tiada_maklumat,,0,0,1,1
 ZBRA,disahkan_etf,SPTE+SPUS,1,1,1,1
 ZETA,tiada_maklumat,,0,0,1,1
 ZGN,tiada_maklumat,,0,0,1,1
