@@ -1,9 +1,9 @@
 {
- "dijana": "2026-12-22 02:53 UTC",
+ "dijana": "2026-12-22 22:22 UTC",
  "sumber": "https://scanner.tradingview.com/america/scan",
  "tv": {
-  "baris": 4076,
-  "jumlah_padan": 4076,
+  "baris": 4063,
+  "jumlah_padan": 4063,
   "harga_min": 5.0,
   "medan_tiada_data": [
    "is_shariah_compliant"
@@ -11,7 +11,7 @@
   "is_shariah_compliant": {
    "benar": 0,
    "salah": 0,
-   "tiada": 4076
+   "tiada": 4063
   }
  },
  "etf": {
@@ -19,7 +19,7 @@
    "pegangan": 217
   },
   "SPTE": {
-   "pegangan": 107
+   "pegangan": 108
   }
  },
  "sp500": {
@@ -37,10 +37,10 @@
  },
  "semak_shariah": {
   "disahkan_etf": 141,
-  "tiada_maklumat": 725,
-  "sp500_tiada_spus": 52,
+  "tiada_maklumat": 726,
+  "sp500_tiada_spus": 51,
   "univ_moomoo": 912,
-  "papertrade": 845,
+  "papertrade": 851,
   "papertrade_sp500_tiada_spus": [
    "ADP",
    "AEP",
@@ -75,11 +75,11 @@
    "KEYS",
    "LEN",
    "MLM",
-   "MOS",
    "NWSA",
    "OMC",
    "PAYX",
    "PFE",
+   "PH",
    "PSX",
    "SMCI",
    "SNA",
