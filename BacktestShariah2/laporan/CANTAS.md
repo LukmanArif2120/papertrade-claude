@@ -1,6 +1,6 @@
 # CANTAS — calon berhenti direkod (label maklumat bulanan; bukan tindakan)
 
-Dijana 2026-12-22 07:04 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga 2026-12-21. Pradaftar `standard/SPEC_CANTAS.md`. **Tiada Lejar atau kad skor diubah**; cantas sebenar = keputusan pengguna dalam `koordinator/keputusan.csv`.
+Dijana 2026-12-22 11:51 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga 2026-12-21. Pradaftar `standard/SPEC_CANTAS.md`. **Tiada Lejar atau kad skor diubah**; cantas sebenar = keputusan pengguna dalam `koordinator/keputusan.csv`.
 
 > **Status keputusan (kad skor, harga 2026-12-21):** TERBUKTI 0 · CALON 0 · BELUM CUKUP 129 · GAGAL 100 · NEGATIF 0. Rejim QQQ OFF sejak 2026-10-16. Hanya **TERBUKTI** layak untuk wang sebenar (`laporan/KAD_SKOR.md`); nombor dalam laporan ini BUKAN keputusan dan tidak boleh dibaca sebagai pangkat untuk wang sebenar.
 
@@ -11,7 +11,7 @@ Dijana 2026-12-22 07:04 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga
 | C1 | 13 |
 | C2 | 100 |
 | C3 | 0 |
-| C4 | 97 |
+| C4 | 100 |
 | C5 | 0 |
 
 | Kaedah | Status kad | Peraturan | Sebab | Bulan berturut |
@@ -38,16 +38,16 @@ Dijana 2026-12-22 07:04 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga
 | `M148` Natural Number Method | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M150` Trend Bar Failure (Brooks) | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M153` Range Leader | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
-| `M155` Market Cycle Strategy | GAGAL | C2 | pantau BERSARA | 1 |
+| `M155` Market Cycle Strategy | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M160` Measured Move Up | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
-| `M161` EMA 10/21 + Supertrend (10,3) | GAGAL | C2 | pantau BERSARA | 1 |
+| `M161` EMA 10/21 + Supertrend (10,3) | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M47` Holy Grail Raschke | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M50` Elder Triple Screen | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M57` Landry Trend Knockout (TKO) | GAGAL | C1, C2, C4 | henti hari-0 22% daripada 282 posisi; pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M66` IBD Undur Pertama ke Purata 50 | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M74` Lulus Baharu Trend Template Mi | BELUM CUKUP | C1 | henti hari-0 20% daripada 157 posisi | 1 |
 | `M92` CCI-50 | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
-| `M99` Three Line Break | GAGAL | C2 | pantau BERSARA | 1 |
+| `M99` Three Line Break | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N06X36` Golden cross MA50/MA200 → kelu | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N07X16` Tiga MA tersusun → keluar bila | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N07X36` Tiga MA tersusun → keluar sele | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
