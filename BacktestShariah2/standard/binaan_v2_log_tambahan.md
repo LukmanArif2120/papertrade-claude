@@ -945,3 +945,11 @@ Audit akhir (semua tab, 1900px dan 1600px, mod Padat): **tiada kegagalan berat**
 - Direkod 1298 (410 saham; belian semula 405; fail claude_438.csv); dilangkau 8. Harga: buka sementara yfinance 11:19 NY.
 - Dilangkau: ATEN M06: buka 45.20 > buka_maks 43.11; RBRK M06: buka 134.00 > buka_maks 128.78; ICCC M08: buka 13.26 > buka_maks 13.16; WDAY M13: buka 166.20 <= henti 171.21; CLMB M41: isyarat batal pada buka (peraturan kaedah); OSPN M41: isyarat batal pada buka (peraturan kaedah); ICHR M139: isyarat batal pada buka (peraturan kaedah); ALLE M153: isyarat batal pada buka (peraturan kaedah).
 - Tiada order. Tiada wang sebenar.
+
+## 2026-12-22 14:23 MYT — GitHub Actions: kemas kini + imbas (sesi AS 2026-12-21)
+- Keluar baharu 584 (C {'isyarat': 475, 'masa': 26, 'henti': 62, 'sasaran': 21}, M {}); menunggu buka sesi seterusnya: 474.
+- Harga beli sementara dibetulkan kepada buka rasmi bar harian: 329 (beza > 0.5%: 47). Tidak dibeli baharu: tiada.
+- Senarai beli 1185 baris (416 saham, 170 kaedah; 100 daripada watchlist; belian semula 428). Ditolak: {'dipegang': 3907, 'tidak_cair': 222, 'had': 5029, 'kelas_berganda': 62, 'ambil_alih': 281, 'henti_beli': 21}.
+- Watchlist 567 (baharu 271, dibuang 153, ke senarai beli 100). Isyarat direkod: 10707 (data/isyarat/2026-12-21_malam.csv.gz).
+- Ralat kaedah: tiada. Nota: M SNDK M81: buka stor 208.69 lawan harga_beli 1643.505 (> 15%; split/data tidak sepadan) — tidak dinilai; C SENEB M11: buka stor 36.43 lawan harga_beli 184.38 (> 15%; split/data tidak sepadan) — tidak dinilai; C SENEA M99: buka stor 37.14 lawan harga_beli 185.68 (> 15%; split/data tidak sepadan) — tidak dinilai; C SNDK M73: buka stor 164.21 lawan harga_beli 1313.65 (> 15%; split/data tidak sepadan) — tidak dinilai; C SENEA M89: buka stor 36.85 lawan harga_beli 184.25 (> 15%; split/data tidak sepadan) — tidak dinilai; C SNDK M76: buka stor 178.42 lawan harga_beli 1427.38 (> 15%; split/data tidak sepadan) — tidak dinilai; C SNDK M81: buka stor 178.42 lawan harga_beli 1427.38 (> 15%; split/data tidak sepadan) — tidak dinilai; C SNDK M13: buka stor 169.57 lawan harga_beli 1356.6 (> 15%; split/data tidak sepadan) — tidak dinilai.
+- Tiada order. Tiada wang sebenar.

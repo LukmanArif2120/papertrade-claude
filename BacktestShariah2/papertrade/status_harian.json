@@ -32,35 +32,35 @@
   ]
  },
  "malam": {
-  "sesi": "2026-12-18",
-  "masa": "2026-12-19 14:23 MYT",
+  "sesi": "2026-12-21",
+  "masa": "2026-12-22 14:23 MYT",
   "ralat_kaedah": [],
   "kaedah_tanpa_modul": [],
-  "masa_kaedah_s": 530,
+  "masa_kaedah_s": 522,
   "keluar_baru": {
    "M": {},
    "C": {
-    "isyarat": 512,
-    "henti": 27,
-    "masa": 18,
-    "sasaran": 26
+    "isyarat": 475,
+    "masa": 26,
+    "henti": 62,
+    "sasaran": 21
    }
   },
   "keluar_baru_jumlah": {
    "M": 0,
-   "C": 583
+   "C": 584
   },
-  "menunggu": 475,
+  "menunggu": 474,
   "keluar_keluarga": {
-   "M": 189,
+   "M": 190,
    "N": 394
   },
   "menunggu_keluarga": {
-   "M": 81,
-   "N": 394
+   "M": 93,
+   "N": 381
   },
-  "harga_beli_dibetulkan": 296,
-  "harga_beli_beza_besar": 66,
+  "harga_beli_dibetulkan": 329,
+  "harga_beli_beza_besar": 47,
   "tidak_dibeli": [],
   "nota": [
    "M SNDK M81: buka stor 208.69 lawan harga_beli 1643.505 (> 15%; split/data tidak sepadan) — tidak dinilai",
@@ -86,7 +86,7 @@
     "ditutup": 0,
     "saham": [],
     "ditahan_tersenarai": [
-     "SUPN (29 sesi tanpa bar; masih tersenarai (asas 2026-10-27))"
+     "SUPN (30 sesi tanpa bar; masih tersenarai (asas 2026-10-27))"
     ]
    },
    "tidak_cair": {
@@ -98,7 +98,7 @@
     "saham": []
    },
    "faktor": {
-    "dilaras": 11,
+    "dilaras": 0,
     "semak": [],
     "dibuka_semula": []
    },
@@ -108,27 +108,27 @@
    }
   },
   "dagangan_betul": 0,
-  "senarai_beli": 1306,
-  "saham_unik": 410,
+  "senarai_beli": 1185,
+  "saham_unik": 416,
   "senarai_keluarga": {
-   "M": 595,
-   "N": 711
+   "M": 532,
+   "N": 653
   },
   "kaedah_keluarga": {
-   "N": 85,
-   "M": 95
+   "M": 88,
+   "N": 82
   },
-  "kaedah": 180,
-  "belian_semula": 407,
-  "dari_watchlist": 157,
-  "isyarat": 12377,
+  "kaedah": 170,
+  "belian_semula": 428,
+  "dari_watchlist": 100,
+  "isyarat": 10707,
   "ditolak": {
-   "dipegang": 4245,
-   "had": 6170,
-   "tidak_cair": 303,
-   "ambil_alih": 264,
-   "kelas_berganda": 47,
-   "henti_beli": 42
+   "dipegang": 3907,
+   "tidak_cair": 222,
+   "had": 5029,
+   "kelas_berganda": 62,
+   "ambil_alih": 281,
+   "henti_beli": 21
   },
   "tidak_layak": {
    "AA": "ambil alih",
@@ -173,21 +173,21 @@
    "WLYB": "tidak cair",
    "ZS": "ambil alih"
   },
-  "watchlist": 549,
-  "watchlist_baharu": 264,
-  "watchlist_dibuang": 131,
-  "watchlist_ke_senarai": 157,
-  "minggu_akhir": true,
-  "fail_isyarat": "data/isyarat/2026-12-18_malam.csv.gz"
+  "watchlist": 567,
+  "watchlist_baharu": 271,
+  "watchlist_dibuang": 153,
+  "watchlist_ke_senarai": 100,
+  "minggu_akhir": false,
+  "fail_isyarat": "data/isyarat/2026-12-21_malam.csv.gz"
  },
  "gred": {
-  "tarikh": "2026-12-19",
-  "masa": "2026-12-19 14:34 MYT",
+  "tarikh": "2026-12-22",
+  "masa": "2026-12-22 14:34 MYT",
   "pemangkin": {
-   "D": 857,
-   "–": 430,
-   "B": 15,
-   "C": 4
+   "D": 671,
+   "–": 504,
+   "B": 8,
+   "C": 2
   }
  }
 }
