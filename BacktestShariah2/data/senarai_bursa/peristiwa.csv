@@ -13582,3 +13582,9 @@ tarikh,simbol,peristiwa,nama,bursa,etf,biasa
 2026-12-22,NIVFW,tukar_nama,NewGen Global Limited - Warrants,NASDAQ,0,0
 2026-12-22,SEPQ,tukar_nama,Shelton Tactical Growth & Income ETF,NYSE Arca,1,0
 2026-12-22,SRV,tukar_nama,NXG Cushing Energy Infrastructure Fund Common Shares of Beneficial Interest,NYSE,0,0
+2026-12-22,AATD,tambah,"Serapha Bio, Inc. - Common Stock",NASDAQ,0,1
+2026-12-22,ENGY,tambah,"Expion Energy, Inc. - Common Stock",NASDAQ,0,1
+2026-12-22,ADSEW,buang,ADS-TEC ENERGY PLC - Warrant,NASDAQ,0,0
+2026-12-22,BOLD,buang,"Serapha Bio, Inc. - Common Stock",NASDAQ,0,1
+2026-12-22,CRIS,buang,"Curis, Inc. - Common Stock",NASDAQ,0,1
+2026-12-22,XPON,buang,"Expion Energy, Inc. - Common Stock",NASDAQ,0,1

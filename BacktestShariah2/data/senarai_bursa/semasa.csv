@@ -49,6 +49,7 @@ AAPY,Kurv Yield Premium Strategy Apple (AAPL) ETF,Cboe BZX,1,0,2026-10-27
 AARD,"Aardvark Therapeutics, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 AASE,Agassi Sports Entertainment Corp. - Common stock,NASDAQ,0,1,2026-12-15
 AAT,"American Assets Trust, Inc. Common Stock",NYSE,0,1,2026-10-27
+AATD,"Serapha Bio, Inc. - Common Stock",NASDAQ,0,1,2026-12-22
 AAUA,Alpha Architect US Equity 3 ETF,Cboe BZX,1,0,2026-10-27
 AAUB,Alpha Architect US Equity 4 ETF,NASDAQ,1,0,2026-10-27
 AAUC,Allied Gold Corporation Common Shares,NYSE,0,1,2026-10-27
@@ -214,7 +215,6 @@ ADPT,Adaptive Biotechnologies Corporation - Common Stock,NASDAQ,0,1,2026-10-27
 ADPV,Adaptiv Select ETF,NYSE Arca,1,0,2026-10-27
 ADRX,"ADARx Pharmaceuticals, Inc. - Common stock",NASDAQ,0,1,2026-10-27
 ADSE,ADS-TEC ENERGY PLC - Ordinary Shares,NASDAQ,0,1,2026-10-27
-ADSEW,ADS-TEC ENERGY PLC - Warrant,NASDAQ,0,0,2026-10-27
 ADSK,"Autodesk, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 ADT,ADT Inc. Common Stock,NYSE,0,1,2026-10-27
 ADTN,"ADTRAN Holdings, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
@@ -1587,7 +1587,6 @@ BOF,BranchOut Food Inc. - Common Stock,NASDAQ,0,1,2026-10-27
 BOH,Bank of Hawaii Corporation Common Stock,NYSE,0,1,2026-10-27
 BOIL,ProShares Ultra Bloomberg Natural Gas,NYSE Arca,1,0,2026-10-27
 BOKF,BOK Financial Corporation - Common Stock,NASDAQ,0,1,2026-10-27
-BOLD,"Serapha Bio, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 BOLT,"Bolt Biotherapeutics, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 BON,Bon Natural Life Limited - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 BOND,PIMCO Active Bond Exchange-Traded Fund Exchange-Traded Fund,NYSE,1,0,2026-10-27
@@ -2596,7 +2595,6 @@ CRGY,Crescent Energy Company Class A Common Stock,NYSE,0,1,2026-10-27
 CRH,CRH PLC Ordinary Shares,NYSE,0,1,2026-10-27
 CRI,"Carter's, Inc. Common Stock",NYSE,0,1,2026-10-27
 CRIB,Russell Investments Global Real Estate ETF,NYSE Arca,1,0,2026-10-27
-CRIS,"Curis, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 CRK,"Comstock Resources, Inc. Common Stock",NYSE,0,1,2026-10-27
 CRL,"Charles River Laboratories International, Inc. Common Stock",NYSE,0,1,2026-10-27
 CRM,"Salesforce, Inc. Common Stock",NYSE,0,1,2026-10-27
@@ -3596,6 +3594,7 @@ ENFR,Alerian Energy Infrastructure ETF,NYSE Arca,1,0,2026-10-27
 ENGN,enGene Therapeutics Inc. - Common Stock,NASDAQ,0,1,2026-10-27
 ENGNW,enGene Therapeutics Inc. - Warrants,NASDAQ,0,0,2026-10-27
 ENGS,Energys Group Limited - Ordinary Shares,NASDAQ,0,1,2026-10-27
+ENGY,"Expion Energy, Inc. - Common Stock",NASDAQ,0,1,2026-12-22
 ENHA,Enhanced Group Inc. Class A Common Stock,NYSE,0,1,2026-10-27
 ENHE,iShares Enhanced Emerging Markets Active ETF,NASDAQ,1,0,2026-10-27
 ENHI,iShares Enhanced International Active ETF,NASDAQ,1,0,2026-10-27
@@ -12631,7 +12630,6 @@ XPL,Solitario Resources Corp. Common Stock,NYSE American,0,1,2026-10-27
 XPND,First Trust Expanded Technology ETF,NYSE Arca,1,0,2026-10-27
 XPO,"XPO, Inc. Common Stock",NYSE,0,1,2026-10-27
 XPOF,"Xponential Fitness, Inc. Class A Common Stock",NYSE,0,1,2026-10-27
-XPON,"Expion Energy, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 XPP,ProShares Ultra FTSE China 50,NYSE Arca,1,0,2026-10-27
 XPRO,Expro Ltd Ordinary Shares,NYSE,0,1,2026-10-27
 XPU,KICK CPU Index ETF,NASDAQ,1,0,2026-12-03
