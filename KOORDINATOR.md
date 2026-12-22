@@ -1,6 +1,6 @@
 # KOORDINATOR — keadaan repo dalam satu halaman
 
-Dijana `BacktestShariah2/standard/koordinator.py` pada 2026-12-22 07:57 (waktu pelayan). Tiada rangkaian, tiada LLM, tiada penalaan — semuanya dibaca daripada fail keadaan repo. **Jangan ubah manual.**
+Dijana `BacktestShariah2/standard/koordinator.py` pada 2026-12-22 09:15 (waktu pelayan). Tiada rangkaian, tiada LLM, tiada penalaan — semuanya dibaca daripada fail keadaan repo. **Jangan ubah manual.**
 
 ## 0. Salinan kerja
 
@@ -52,12 +52,12 @@ Jejak berasingan daripada §2. Semua di bawah ini dipacu oleh isyarat kaedah **M
 
 | Lorong | Ekuiti | Dipegang | Keluar | Sesi terakhir |
 |---|---|---|---|---|
-| RS_10 | 0.989653 | 10 | 11 | 2026-12-18 |
-| RAWAK_10 | 0.937269 | 10 | 11 | 2026-12-18 |
-| GABUNGAN_10 | 0.942336 | 3 | 49 | 2026-12-18 |
-| TOP1_10 | 1.03267 | 8 | 60 | 2026-12-18 |
-| RAWAK_KAEDAH_10 | 0.947858 | 10 | 12 | 2026-12-18 |
-| RISIKO_10 | 1.001356 | 10 | 11 | 2026-12-18 |
+| RS_10 | 0.99606 | 10 | 11 | 2026-12-21 |
+| RAWAK_10 | 0.936619 | 10 | 11 | 2026-12-21 |
+| GABUNGAN_10 | 0.946787 | 3 | 49 | 2026-12-21 |
+| TOP1_10 | 1.036068 | 8 | 60 | 2026-12-21 |
+| RAWAK_KAEDAH_10 | 0.95731 | 10 | 12 | 2026-12-21 |
+| RISIKO_10 | 1.006904 | 10 | 11 | 2026-12-21 |
 
 
 `RISIKO_10` (sejak 28 Okt 2026) dipasangkan dengan `RS_10`: susunan calon sama, hanya saiz berbeza. **MDD-nya mesti dibaca bersama lajur `tunai`** — pendedahannya lebih rendah, jadi sebahagian kelebihan MDD datang daripada pendedahan, bukan saiz. Ia menguji saiz atas **isyarat Mxx** dan bukan ujian ke hadapan dapatan REVERSE fasa 1b (`REVERSE/SPEC_FASA2.md` §9.2).
@@ -67,10 +67,10 @@ Jejak berasingan daripada §2. Semua di bawah ini dipacu oleh isyarat kaedah **M
 
 | Status pantau | Bilangan |
 |---|---|
-| AMARAN | 6 |
-| BELUM CUKUP | 70 |
-| BERSARA | 99 |
-| OK | 57 |
+| AMARAN | 5 |
+| BELUM CUKUP | 64 |
+| BERSARA | 100 |
+| OK | 63 |
 
 
 ## 4. Kesegaran data
@@ -79,9 +79,9 @@ Jejak berasingan daripada §2. Semua di bawah ini dipacu oleh isyarat kaedah **M
 |---|---|---|---|
 | Stor harga | 20261221 | 1 | OK |
 | Trend D10H2-r2 | 20261221 | 1 | OK |
-| Lejar Penuh | 2026-12-18 | 4 | **LEWAT 4 hari** |
-| portfolio_slot | 2026-12-18 | 4 | **LEWAT 4 hari** |
-| Papan Penganalisis | 2026-12-19 | 3 | OK |
+| Lejar Penuh | 2026-12-21 | 1 | OK |
+| portfolio_slot | 2026-12-21 | 1 | OK |
+| Papan Penganalisis | 2026-12-22 | 0 | OK |
 | RS pasaran | 2026-12-21 | 1 | OK |
 | Gred kumpulan | 2026-12-21 | 1 | OK |
 | SEC fundamental | fail diubah | 0 | OK |
