@@ -958,3 +958,8 @@ Audit akhir (semua tab, 1900px dan 1600px, mod Padat): **tiada kegagalan berat**
 - Direkod 1170 (411 saham; belian semula 424; fail claude_448.csv); dilangkau 15. Harga: buka sementara yfinance 09:59 NY.
 - Dilangkau: RBRK M06: buka 138.00 > buka_maks 137.95; CIEN M14: buka 276.50 <= henti 288.53; BE M14: buka 201.42 <= henti 202.25; PWR M25: buka 644.85 <= henti 646.58; MKTW M35: buka 19.80 <= henti 19.85; EXTR M70: buka 32.34 <= henti 32.88; MWH M70: buka 28.09 <= henti 28.63; GNRC M70: buka 222.06 <= henti 226.06; JBL M70: buka 303.00 <= henti 308.00; KEYS M70: buka 319.14 <= henti 326.51; SNX M70: buka 237.75 <= henti 241.51; ADI M139: isyarat batal pada buka (peraturan kaedah); AVT M139: isyarat batal pada buka (peraturan kaedah); NBIX M153: isyarat batal pada buka (peraturan kaedah); AVGO M153: isyarat batal pada buka (peraturan kaedah).
 - Tiada order. Tiada wang sebenar.
+
+## 2026-12-24 04:10 MYT — GitHub Actions: beli maya 2026-12-23 (isyarat -)
+- tak beli: senarai_beli belum dikemas kini bagi isyarat 2026-12-22 (tarikh_isyarat dalam fail: ['2026-12-21'])
+- Dilangkau: tiada.
+- Tiada order. Tiada wang sebenar.
