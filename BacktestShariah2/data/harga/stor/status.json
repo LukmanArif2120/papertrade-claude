@@ -1,29 +1,35 @@
 {
- "dikemaskini": "2026-12-22 06:22 UTC",
- "bar_terakhir": 20261221,
+ "dikemaskini": "2026-12-23 06:21 UTC",
+ "bar_terakhir": 20261222,
  "laras": {
   "MWH": 1.036115,
   "NRP": 1.020733,
-  "SUPN": 0.866171,
-  "VTS": 1.035032
+  "STRS": 0.973502,
+  "SUPN": 0.866171
  },
  "perlu_sejarah": [
   "SUPN"
  ],
  "harga_A.csv": {
   "ticker_dikemaskini": 426,
-  "bar_terakhir": 20261221
+  "bar_terakhir": 20261222
  },
  "harga_B.csv": {
   "ticker_dikemaskini": 497,
-  "bar_terakhir": 20261221
+  "bar_terakhir": 20261222
  },
  "harga_idx.csv": {
   "ticker_dikemaskini": 2,
-  "bar_terakhir": 20261221
+  "bar_terakhir": 20261222
  },
  "kuarantin": {
-  "baru": [],
+  "baru": [
+   [
+    "STRS",
+    "2026-12-21",
+    "anomali nisbah_laras: nisbah 0.973502, serak 0.0000, 1 bar bertindih (bar baharu 20261221..20261221); bar stor tidak ditimpa"
+   ]
+  ],
   "dilepaskan": [],
   "kekal_beku": {
    "VAL": "sejarah segar bertindih 0 bar < 20 sebelum 2026-11-30",
@@ -31,11 +37,11 @@
    "SUPN": "tidak konsisten: nisbah segar/stor 1.0706, serak 8.42% > 2%"
   }
  },
- "log_laras": 0,
+ "log_laras": 2,
  "faktor_dividen": [],
  "faktor_calon": [],
  "moomoo": {
-  "ditampal": 11,
+  "ditampal": 8,
   "langkau_skala": [
    "SENEA 20261105: buka_moomoo 147.32 lawan stor 29.464",
    "SENEA 20261110: buka_moomoo 169.78 lawan stor 33.956",
