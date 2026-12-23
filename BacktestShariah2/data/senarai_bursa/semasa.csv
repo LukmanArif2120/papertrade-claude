@@ -2299,7 +2299,6 @@ CLF,Cleveland-Cliffs Inc. Common Stock,NYSE,0,1,2026-10-27
 CLFD,"Clearfield, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 CLH,"Clean Harbors, Inc. Common Stock",NYSE,0,1,2026-10-27
 CLIK,Click Holdings Limited - Ordinary Share,NASDAQ,0,1,2026-10-27
-CLIM,Climate Global - Climate Resilient REIT Index ETF,NYSE Arca,1,0,2026-10-27
 CLIP,Global X 1-3 Month T-Bill ETF,NYSE Arca,1,0,2026-10-27
 CLIR,ClearSign Technologies Corporation - Common Stock,NASDAQ,0,1,2026-10-27
 CLLS,Cellectis S.A. - American Depositary Shares,NASDAQ,0,1,2026-10-27
@@ -2662,7 +2661,6 @@ CSR,D/B/A Centerspace Common Stock,NYSE,0,1,2026-10-27
 CSRA,Cohen & Steers Real Assets Active ETF,NYSE Arca,1,0,2026-10-27
 CSRE,Cohen & Steers Real Estate Active ETF,NYSE Arca,1,0,2026-10-27
 CSSD,Cohen & Steers Short Duration Preferred and Income Active ETF,NYSE Arca,1,0,2026-10-27
-CSTE,Caesarstone Ltd. - Ordinary Shares,NASDAQ,0,1,2026-10-27
 CSTK,Invesco Comstock Contrarian Equity ETF,Cboe BZX,1,0,2026-10-27
 CSTL,"Castle Biosciences, Inc. - Common stock",NASDAQ,0,1,2026-10-27
 CSTM,Constellium SE Ordinary Shares (France),NYSE,0,1,2026-10-27
@@ -3367,7 +3365,6 @@ EC,Ecopetrol S.A. American Depositary Shares,NYSE,0,1,2026-10-27
 ECAT,BlackRock ESG Capital Allocation Term Trust Common Shares of Beneficial Interest,NYSE,0,0,2026-10-27
 ECBK,"ECB Bancorp, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 ECC,Eagle Point Credit Company Common Share of Beneficial Interest,NYSE,0,0,2026-10-27
-ECCC,Eagle Point Credit Company 6.50% Series C Term Preferred Stock due 2031,NYSE,0,0,2026-10-27
 ECCU,Eagle Point Credit Company 7.75% Notes due 2030,NYSE,0,0,2026-10-27
 ECCV,Eagle Point Credit Company 5.375% Notes due 2029,NYSE,0,0,2026-10-27
 ECF,Ellsworth Growth and Income Fund Ltd.,NYSE American,0,0,2026-10-27
@@ -8818,7 +8815,7 @@ PHIO,Phio Pharmaceuticals Corp. - Common Stock,NASDAQ,0,1,2026-10-27
 PHK,Pimco High Income Fund,NYSE,0,0,2026-10-27
 PHM,"PulteGroup, Inc. Common Stock",NYSE,0,1,2026-10-27
 PHO,Invesco Water Resources ETF,NASDAQ,1,0,2026-10-27
-PHOE,Phoenix Asia Holdings Limited - Ordinary Shares,NASDAQ,0,1,2026-10-27
+PHOE,Phoenix Asia Holdings Limited - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 PHOS,First Phosphate Corp. - American Depositary Shares,NASDAQ,0,1,2026-10-27
 PHOX,Aura AI Photonics ETF,NYSE Arca,1,0,2026-10-27
 PHR,"Phreesia, Inc. Common Stock",NYSE,0,1,2026-10-27
@@ -8983,6 +8980,7 @@ POLA,"Polar Power, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 POLE,Andretti Acquisition Corp. II - Class A Ordinary Shares,NASDAQ,0,0,2026-10-27
 POLEU,Andretti Acquisition Corp. II - Unit,NASDAQ,0,0,2026-10-27
 POLEW,Andretti Acquisition Corp. II - Warrant,NASDAQ,0,0,2026-10-27
+POLS,Quantify Quiver Political Capital ETF,NYSE Arca,1,0,2026-12-23
 POM,POMDOCTOR LIMITED - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 POMG,PRIMECAP Odyssey Discovery ETF,NYSE Arca,1,0,2026-10-27
 PONO,"Pono Capital Four, Inc. - Class A Ordinary Shares",NASDAQ,0,1,2026-10-27
@@ -10291,7 +10289,7 @@ SIJ,ProShares UltraShort Industrials,NYSE Arca,1,0,2026-10-27
 SIL,Global X Silver Miners ETF,NYSE Arca,1,0,2026-10-27
 SILC,Silicom Ltd - Ordinary Shares,NASDAQ,0,1,2026-10-27
 SILJ,Amplify Junior Silver Miners ETF,NYSE Arca,1,0,2026-10-27
-SILO,"Silo Pharma, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
+SILO,"Silo Innovations, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 SIM,"Grupo Simec, S.A.B. de C.V. American Depositary Shares",NYSE American,0,1,2026-10-27
 SIMA,SIM Acquisition Corp. I - Class A Ordinary Shares,NASDAQ,0,0,2026-10-27
 SIMAU,SIM Acquisition Corp. I - Unit,NASDAQ,0,0,2026-10-27
@@ -10689,12 +10687,14 @@ SPXV,ProShares S&P 500 Ex-Health Care ETF,NYSE Arca,1,0,2026-10-27
 SPXX,Nuveen S&P 500 Dynamic Overwrite Fund,NYSE,0,0,2026-10-27
 SPY,State Street SPDR S&P 500 ETF Trust,NYSE Arca,1,0,2026-10-27
 SPYA,Twin Oak Endure ETF,Cboe BZX,1,0,2026-10-27
+SPYB,State Street S&P 500 Laddered 10% Buffer ETF,NYSE Arca,1,0,2026-12-23
 SPYC,Simplify US Equity PLUS Convexity ETF,NYSE Arca,1,0,2026-10-27
 SPYD,State Street SPDR Portfolio S&P 500 High Dividend ETF,NYSE Arca,1,0,2026-10-27
 SPYG,State Street SPDR Portfolio S&P 500 Growth ETF,NYSE Arca,1,0,2026-10-27
 SPYH,NEOS S&P 500 Hedged Equity Income ETF,Cboe BZX,1,0,2026-10-27
 SPYI,NEOS S&P 500 High Income ETF,Cboe BZX,1,0,2026-10-27
 SPYM,State Street SPDR Portfolio S&P 500 ETF,NYSE Arca,1,0,2026-10-27
+SPYP,State Street US Equity Premium Yield ETF,NYSE Arca,1,0,2026-12-23
 SPYQ,Tradr 2X Long SPY Quarterly ETF,NASDAQ,1,0,2026-10-27
 SPYT,Defiance S&P 500 Target Income ETF,NYSE Arca,1,0,2026-10-27
 SPYU,"MAX S&P 500 4X Leveraged ETNs due October 30, 2043",NYSE Arca,1,0,2026-10-27
@@ -11273,12 +11273,14 @@ TMFX,Motley Fool Next Index ETF,Cboe BZX,1,0,2026-10-27
 TMGN,TappAlpha Cboe Magnificent 10 Growth & Daily Income ETF,Cboe BZX,1,0,2026-10-27
 TMH,Toyota Motor Corporation ADRhedged,NYSE Arca,1,0,2026-10-27
 TMID,T. Rowe Price Mid Cap Equity Research ETF,NASDAQ,1,0,2026-10-27
+TMKR,TIME Korea Active ETF,NYSE Arca,1,0,2026-12-23
 TMLP,Tortoise MLP ETF,NYSE Arca,1,0,2026-10-27
 TMNL,T. Rowe Price Long Municipal Income ETF,NASDAQ,1,0,2026-10-27
 TMNS,T. Rowe Price Short Municipal Income ETF,NASDAQ,1,0,2026-10-27
 TMO,Thermo Fisher Scientific Inc Common Stock,NYSE,0,1,2026-10-27
 TMP,Tompkins Financial Corporation Common Stock,NYSE American,0,1,2026-10-27
 TMQ,Trilogy Metals Inc. Common Stock,NYSE American,0,1,2026-10-27
+TMQQ,TIME Nasdaq Active ETF,NYSE Arca,1,0,2026-12-23
 TMS,Teamshares Inc. - Common Stock,NASDAQ,0,1,2026-10-27
 TMSD,Thornburg Short Municipal Income ETF,NYSE Arca,1,0,2026-12-22
 TMSF,T. Rowe Price Multi-Sector Income ETF,NASDAQ,1,0,2026-10-27

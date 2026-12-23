@@ -13589,3 +13589,13 @@ tarikh,simbol,peristiwa,nama,bursa,etf,biasa
 2026-12-22,CRIS,buang,"Curis, Inc. - Common Stock",NASDAQ,0,1
 2026-12-22,XPON,buang,"Expion Energy, Inc. - Common Stock",NASDAQ,0,1
 2026-12-23,EGGZ,tambah,NestYield Active Treasury Income ETF,NASDAQ,1,0
+2026-12-23,POLS,tambah,Quantify Quiver Political Capital ETF,NYSE Arca,1,0
+2026-12-23,SPYB,tambah,State Street S&P 500 Laddered 10% Buffer ETF,NYSE Arca,1,0
+2026-12-23,SPYP,tambah,State Street US Equity Premium Yield ETF,NYSE Arca,1,0
+2026-12-23,TMKR,tambah,TIME Korea Active ETF,NYSE Arca,1,0
+2026-12-23,TMQQ,tambah,TIME Nasdaq Active ETF,NYSE Arca,1,0
+2026-12-23,CLIM,buang,Climate Global - Climate Resilient REIT Index ETF,NYSE Arca,1,0
+2026-12-23,CSTE,buang,Caesarstone Ltd. - Ordinary Shares,NASDAQ,0,1
+2026-12-23,ECCC,buang,Eagle Point Credit Company 6.50% Series C Term Preferred Stock due 2031,NYSE,0,0
+2026-12-23,PHOE,tukar_nama,Phoenix Asia Holdings Limited - Class A Ordinary Shares,NASDAQ,0,1
+2026-12-23,SILO,tukar_nama,"Silo Innovations, Inc. - Common Stock",NASDAQ,0,1
