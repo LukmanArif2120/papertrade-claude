@@ -1,6 +1,6 @@
 # CANTAS — calon berhenti direkod (label maklumat bulanan; bukan tindakan)
 
-Dijana 2026-12-23 10:29 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga 2026-12-21. Pradaftar `standard/SPEC_CANTAS.md`. **Tiada Lejar atau kad skor diubah**; cantas sebenar = keputusan pengguna dalam `koordinator/keputusan.csv`.
+Dijana 2026-12-23 13:55 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga 2026-12-21. Pradaftar `standard/SPEC_CANTAS.md`. **Tiada Lejar atau kad skor diubah**; cantas sebenar = keputusan pengguna dalam `koordinator/keputusan.csv`.
 
 > **Status keputusan (kad skor, harga 2026-12-21):** TERBUKTI 0 · CALON 0 · BELUM CUKUP 126 · GAGAL 103 · NEGATIF 0. Rejim QQQ OFF sejak 2026-10-16. Hanya **TERBUKTI** layak untuk wang sebenar (`laporan/KAD_SKOR.md`); nombor dalam laporan ini BUKAN keputusan dan tidak boleh dibaca sebagai pangkat untuk wang sebenar.
 
@@ -11,7 +11,7 @@ Dijana 2026-12-23 10:29 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga
 | C1 | 13 |
 | C2 | 103 |
 | C3 | 0 |
-| C4 | 99 |
+| C4 | 103 |
 | C5 | 0 |
 
 | Kaedah | Status kad | Peraturan | Sebab | Bulan berturut |
@@ -33,9 +33,9 @@ Dijana 2026-12-23 10:29 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga
 | `M70` Pecahan Hari Dalam | GAGAL | C1, C2, C4 | henti hari-0 49% daripada 702 posisi; pantau BERSARA; GAGAL 2 larian berturut | 2 |
 | `M76` Undercut & Rally pada Low Pent | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 2 |
 | `M02` MACD + SMA200 | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
-| `M03` BB Break + Divergence RSI | GAGAL | C2 | pantau BERSARA | 1 |
+| `M03` BB Break + Divergence RSI | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M106` DMI Wilder | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
-| `M116` 2/20 EMA Breakout (Landry) | GAGAL | C2 | pantau BERSARA | 1 |
+| `M116` 2/20 EMA Breakout (Landry) | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M13` Garis Trend Action/Safety Line | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M148` Natural Number Method | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M150` Trend Bar Failure (Brooks) | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
@@ -61,7 +61,7 @@ Dijana 2026-12-23 10:29 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga
 | `N119X15` 3 tutup turun berturut → ekori | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N16X13` RSI2<10 tanpa penapis → keluar | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N16X15` RSI2<10 tanpa penapis → ekori  | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
-| `N19X13` Bawah jalur BB + RSI<30 → kelu | GAGAL | C2 | pantau BERSARA | 1 |
+| `N19X13` Bawah jalur BB + RSI<30 → kelu | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N201X36` MA20 silang MA50 atas MA50 x X | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N202X36` RSI2<10 dalam trend naik x X36 | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N203X36` Gap 2% lalu MA20 silang MA50 x | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
@@ -94,7 +94,7 @@ Dijana 2026-12-23 10:29 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga
 | `N40X36` OBV tinggi baharu + MA50 → kel | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N41X16` CMF20>0 + tutup>EMA20 → keluar | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N41X36` CMF20>0 + tutup>EMA20 → keluar | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
-| `N42X15` Lonjakan volum 2x → ekori Chan | GAGAL | C2 | pantau BERSARA | 1 |
+| `N42X15` Lonjakan volum 2x → ekori Chan | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N42X16` Lonjakan volum 2x → keluar bil | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N42X36` Lonjakan volum 2x → keluar sel | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N43X36` Undur EMA8 + penapis MA50 → ke | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
