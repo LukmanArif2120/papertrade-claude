@@ -387,7 +387,7 @@ AIMD,"Ainos, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 AIMDW,"Ainos, Inc. - warrants",NASDAQ,0,0,2026-10-27
 AIMG,Defiance AI Magnificent 10 ETF,NASDAQ,1,0,2026-10-27
 AIMS,Acuitas Small Cap Active ETF,NASDAQ,1,0,2026-10-27
-AIN,Albany International Corporation Common Stock,NYSE,0,1,2026-10-27
+AIN,"Albany Innovative Materials, Inc. Class A Common Stock",NYSE,0,1,2026-10-27
 AINF,Defiance Inference AI Chip ETF,NASDAQ,1,0,2026-10-27
 AINP,Allspring Income Plus ETF,NYSE Arca,1,0,2026-10-27
 AINT,FINQ DOLLAR NEUTRAL U.S. Large Cap AI-Managed Equity ETF,NYSE Arca,1,0,2026-10-27
@@ -549,7 +549,6 @@ AMIB,Direxion AMZN Defined Income Boost ETF,Cboe BZX,1,0,2026-12-16
 AMID,Argent Mid Cap ETF,NASDAQ,1,0,2026-10-27
 AMIX,"Autonomix Medical, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 AMJB,Alerian MLP Index ETN,NYSE Arca,1,0,2026-10-27
-AMKL,Defiance Daily Target 2X Long AMKR ETF,Cboe BZX,1,0,2026-10-27
 AMKR,"Amkor Technology, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 AMKX,Corgi AMKR 2x Daily ETF,Cboe BZX,1,0,2026-10-27
 AMLP,Alerian MLP ETF,NYSE Arca,1,0,2026-10-27
@@ -562,7 +561,6 @@ AMP,"Ameriprise Financial, Inc. Common Stock",NYSE,0,1,2026-10-27
 AMPG,"Amplitech Group, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 AMPH,"Amphastar Pharmaceuticals, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 AMPL,"Amplitude, Inc. - Class A Common Stock",NASDAQ,0,1,2026-10-27
-AMPU,Defiance Daily Target 2X Long AMPX ETF,Cboe BZX,1,0,2026-10-27
 AMPX,"Amprius Technologies, Inc. Common Stock",NYSE,0,1,2026-10-27
 AMPX.W,"Amprius Technologies, Inc. Warrants to purchase one share of Common Stock at an exercise price of $11.50 per share",NYSE,0,0,2026-10-27
 AMPY,Amplify Energy Corp. Common Stock,NYSE,0,1,2026-10-27
@@ -871,7 +869,6 @@ ASTM,Allspring Strategic Municipal Bond Fund ETF,NASDAQ,1,0,2026-10-27
 ASTS,"AST SpaceMobile, Inc. - Class A Common Stock",NASDAQ,0,1,2026-10-27
 ASTT,Corgi ASTS 2x Daily ETF,Cboe BZX,1,0,2026-10-27
 ASTX,Tradr 2X Long ASTS Daily ETF,Cboe BZX,1,0,2026-10-27
-ASTY,Defiance Daily Target 2X Long ASTS ETF,Cboe BZX,1,0,2026-10-27
 ASUR,Asure Software Inc - Common Stock,NASDAQ,0,1,2026-10-27
 ASX,"ASE Technology Holding Co., Ltd. American Depositary Shares (each representing Two Common Shares) ",NYSE,0,1,2026-10-27
 ASYS,"Amtech Systems, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
@@ -1179,9 +1176,6 @@ BCAX,Bicara Therapeutics Inc. - Common Stock,NASDAQ,0,1,2026-10-27
 BCBP,"BCB Bancorp, Inc. (NJ) - Common Stock",NASDAQ,0,1,2026-10-27
 BCC,"Boise Cascade, L.L.C. Common Stock",NYSE,0,1,2026-10-27
 BCCC,Global X Bitcoin Covered Call ETF,Cboe BZX,1,0,2026-10-27
-BCCQ,Bleichroeder Acquisition Corp. III - Class A Ordinary Shares,NASDAQ,0,0,2026-10-27
-BCCQU,Bleichroeder Acquisition Corp. III - Units,NASDAQ,0,0,2026-10-27
-BCCQW,Bleichroeder Acquisition Corp. III - Warrant,NASDAQ,0,0,2026-10-27
 BCD,abrdn Bloomberg All Commodity Longer Dated Strategy K-1 Free ETF,NYSE Arca,1,0,2026-10-27
 BCDA,"BioCardia, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 BCDF,Horizon Kinetics Blockchain Development ETF,NYSE Arca,1,0,2026-10-27
@@ -1271,8 +1265,7 @@ BEN,"Franklin Templeton, Inc. Common Stock",NYSE,0,1,2026-10-27
 BENF,Beneficient - Class A Common Stock,NASDAQ,0,1,2026-10-27
 BENFW,Beneficient - Warrant,NASDAQ,0,0,2026-10-27
 BENJ,Horizon Landmark ETF,NYSE Arca,1,0,2026-10-27
-BEP,Brookfield Renewable Partners L.P. Limited Partnership Units,NYSE,0,0,2026-10-27
-BEPC,Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares,NYSE,0,1,2026-10-27
+BEP,Brookfield Renewable Partners Inc. Class A Subordinate Voting Shares,NYSE,0,1,2026-10-27
 BEPH,Brookfield BRP Holdings (Canada) Inc. 4.625% Perpetual Subordinated Notes,NYSE,0,0,2026-10-27
 BEPI,Brookfield BRP Holdings (Canada) Inc. 4.875% Perpetual Subordinated Notes,NYSE,0,0,2026-10-27
 BEPJ,Brookfield BRP Holdings (Canada) Inc. 7.250% Perpetual Subordinated Notes,NYSE,0,0,2026-10-27
@@ -1621,7 +1614,6 @@ BPYPO,"Brookfield Property Partners L.P. - 6.375% Class A Cumulative Redeemable 
 BPYPP,Brookfield Property Partners L.P. - 6.50% Class A Cumulative Redeemable Perpetual Preferred Units,NASDAQ,0,0,2026-10-27
 BQ,Boqii Holding Limited Class A Ordinary Shares,NYSE American,0,1,2026-10-27
 BR,"Broadridge Financial Solutions, Inc. Common Stock",NYSE,0,1,2026-10-27
-BRAG,Bragg Gaming Group Inc. - Common Shares,NASDAQ,0,1,2026-10-27
 BRAI,Braiin Limited - Common Stock,NASDAQ,0,1,2026-10-27
 BRAZ,Global X Brazil Active ETF,NYSE Arca,1,0,2026-10-27
 BRBI,BRBI BR Partners S.A. - ADSs,NASDAQ,0,1,2026-10-27
@@ -1881,7 +1873,6 @@ CAAA,First Trust AAA CMBS ETF,NYSE Arca,1,0,2026-10-27
 CAAP,Corporacion America Airports SA Common Shares,NYSE,0,1,2026-10-27
 CAAS,"China Automotive Systems, Inc. - Ordinary Share",NASDAQ,0,1,2026-10-27
 CABA,"Cabaletta Bio, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
-CABO,"Cable One, Inc. Common Stock",NYSE,0,1,2026-10-27
 CABR,"Caring Brands, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 CAC,Camden National Corporation - Common Stock,NASDAQ,0,1,2026-10-27
 CACC,Credit Acceptance Corporation - Common Stock,NASDAQ,0,1,2026-10-27
@@ -5960,6 +5951,9 @@ IPVVW,"InterPrivate Investment Partners V, Inc. - Warrants",NASDAQ,0,0,2026-10-2
 IPW,iPower Inc. - Common Stock,NASDAQ,0,1,2026-10-27
 IPWR,Ideal Power Inc. - Common Stock,NASDAQ,0,1,2026-10-27
 IPX,IperionX Limited - American Depositary Share,NASDAQ,0,1,2026-10-27
+IPXX,Inflection Point Mach X Bleichroeder Corp - Class A Ordinary Shares,NASDAQ,0,1,2026-12-24
+IPXXU,Inflection Point Mach X Bleichroeder Corp - Units,NASDAQ,0,0,2026-12-24
+IPXXW,Inflection Point Mach X Bleichroeder Corp - Warrant,NASDAQ,0,0,2026-12-24
 IQ,"iQIYI, Inc. - American Depositary Shares",NASDAQ,0,1,2026-10-27
 IQDF,Northern Trust International Quality Dividend ETF,NYSE Arca,1,0,2026-10-27
 IQDG,WisdomTree International Quality Dividend Growth Fund,Cboe BZX,1,0,2026-10-27
@@ -6980,7 +6974,6 @@ LVLN,State Street SPDR S&P Leveraged Loan ETF,NYSE Arca,1,0,2026-10-27
 LVLU,"Lulu's Fashion Lounge Holdings, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 LVO,"LiveOne, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 LVS,Las Vegas Sands Corp. Common Stock,NYSE,0,1,2026-10-27
-LVWR,"LiveWire Group, Inc. Common Stock",NYSE,0,1,2026-10-27
 LW,"Lamb Weston Holdings, Inc. Common Stock ",NYSE,0,1,2026-10-27
 LWAC,LightWave Acquisition Corp. - Class A Ordinary Shares,NASDAQ,0,0,2026-10-27
 LWACU,LightWave Acquisition Corp. - Units,NASDAQ,0,0,2026-10-27
@@ -8227,6 +8220,7 @@ OAIM,OneAscent International Equity ETF,NYSE Arca,1,0,2026-10-27
 OAIW,OpenAI Lab Ecosystem ETF,NYSE Arca,1,0,2026-10-27
 OAKB,Oakmark Bond Fund: ETF Class Shares,NYSE Arca,1,0,2026-12-03
 OAKG,Oakmark Global Large Cap ETF,NYSE Arca,1,0,2026-10-27
+OAKH,Oak Hill Bio Inc. - Common Stock,NASDAQ,0,1,2026-12-24
 OAKI,Oakmark International Large Cap ETF,NYSE Arca,1,0,2026-10-27
 OAKL,Oakmark U.S. Concentrated ETF,NYSE Arca,1,0,2026-10-27
 OAKM,Oakmark U.S. Large Cap ETF,NYSE Arca,1,0,2026-10-27
@@ -8473,7 +8467,6 @@ OSPR,Osprey Acquisition Corp. III - Class A Ordinary Shares,NASDAQ,0,0,2026-10-2
 OSPRU,Osprey Acquisition Corp. III - Units,NASDAQ,0,0,2026-10-27
 OSPRW,Osprey Acquisition Corp. III - Warrants,NASDAQ,0,0,2026-10-27
 OSS,"One Stop Systems, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
-OSSL,Defiance Daily Target 2X Long OSS ETF,Cboe BZX,1,0,2026-10-27
 OST,"Ostin Technology Group Co., Ltd. - Class A Ordinary Shares",NASDAQ,0,1,2026-10-27
 OSTX,OS Therapies Incorporated Common Stock,NYSE American,0,1,2026-10-27
 OSUR,"OraSure Technologies, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
@@ -9457,7 +9450,6 @@ RAAY,Reckoner Yield Enhanced AAA CLO Annual ETF,NYSE Arca,1,0,2026-10-27
 RAC,Rithm Acquisition Corp. Class A Ordinary Shares,NYSE,0,0,2026-10-27
 RAC.U,Rithm Acquisition Corp. Units (each consists of one Class A Ordinary Share and one-third of one redeemable Warrant),NYSE,0,0,2026-10-27
 RAC.W,"Rithm Acquisition Corp. Redeemable warrants, each whole warrant exercisable for one Class A ordinary share at an exercise price of $11.50",NYSE,0,0,2026-10-27
-RACC,Research Alliance Corporation III - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 RACD,Research Alliance Corporation IV - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 RACE,Ferrari N.V. Common Shares,NYSE,0,1,2026-10-27
 RACK,VanEck Data Center Supply Chain ETF,Cboe BZX,1,0,2026-10-27
@@ -11935,7 +11927,6 @@ VEGI,iShares MSCI Agriculture Producers ETF,NYSE Arca,1,0,2026-10-27
 VEGN,US Vegan Climate ETF,Cboe BZX,1,0,2026-10-27
 VEGX,International Vegan Climate ETF,Cboe BZX,1,0,2026-10-27
 VEL,"Velocity Financial, Inc. Common Stock",NYSE,0,1,2026-10-27
-VELL,Defiance Daily Target 2X Long VELO ETF,Cboe BZX,1,0,2026-10-27
 VELO,"Velo3D, Inc. - Common stock",NASDAQ,0,1,2026-10-27
 VEM,Virtus Emerging Markets Dividend ETF,NYSE Arca,1,0,2026-10-27
 VEMB,Vanguard Emerging Markets Bond Active ETF,Cboe BZX,1,0,2026-11-12
@@ -12453,7 +12444,6 @@ WXET,Teucrium 2x Daily Wheat ETF,NYSE Arca,1,0,2026-10-27
 WXM,WF International Limited - Ordinary Shares,NASDAQ,0,1,2026-10-27
 WY,Weyerhaeuser Company Common Stock,NYSE,0,1,2026-10-27
 WYFI,"WhiteFiber, Inc. - Ordinary Shares",NASDAQ,0,1,2026-10-27
-WYFL,Defiance Daily Target 2X Long WYFI ETF,Cboe BZX,1,0,2026-10-27
 WYHG,Wing Yip Food Holdings Group Limited - American Depositary Shares,NASDAQ,0,1,2026-10-27
 WYNN,"Wynn Resorts, Limited - Common Stock",NASDAQ,0,1,2026-10-27
 WYY,WidePoint Corporation Common Stock,NYSE American,0,1,2026-10-27
