@@ -971,3 +971,8 @@ Audit akhir (semua tab, 1900px dan 1600px, mod Padat): **tiada kegagalan berat**
 - Watchlist 584 (baharu 267, dibuang 131, ke senarai beli 114). Isyarat direkod: 10832 (data/isyarat/2026-12-23_malam.csv.gz).
 - Ralat kaedah: tiada. Nota: M SNDK M81: buka stor 208.69 lawan harga_beli 1643.505 (> 15%; split/data tidak sepadan) — tidak dinilai; C SENEB M11: buka stor 36.43 lawan harga_beli 184.38 (> 15%; split/data tidak sepadan) — tidak dinilai; C SENEA M99: buka stor 37.14 lawan harga_beli 185.68 (> 15%; split/data tidak sepadan) — tidak dinilai; C SNDK M73: buka stor 164.21 lawan harga_beli 1313.65 (> 15%; split/data tidak sepadan) — tidak dinilai; C SENEA M89: buka stor 36.85 lawan harga_beli 184.25 (> 15%; split/data tidak sepadan) — tidak dinilai; C SNDK M76: buka stor 178.42 lawan harga_beli 1427.38 (> 15%; split/data tidak sepadan) — tidak dinilai; C SNDK M81: buka stor 178.42 lawan harga_beli 1427.38 (> 15%; split/data tidak sepadan) — tidak dinilai; C SHEL M82: tiada bar 2026-12-23 (harga terkini 2026-12-22).
 - Tiada order. Tiada wang sebenar.
+
+## 2026-12-24 23:02 MYT — GitHub Actions: beli maya 2026-12-24 (isyarat 2026-12-23)
+- Direkod 1113 (398 saham; belian semula 426; fail claude_462.csv); dilangkau 4. Harga: buka sementara yfinance 10:02 NY.
+- Dilangkau: ANF M13: buka 191.52 <= henti 195.39; LNTH M13: buka 102.41 <= henti 103.57; EYE M153: isyarat batal pada buka (peraturan kaedah); MHK M153: isyarat batal pada buka (peraturan kaedah).
+- Tiada order. Tiada wang sebenar.

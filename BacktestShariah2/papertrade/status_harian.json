@@ -1,37 +1,25 @@
 {
  "beli": {
-  "tarikh": "2026-12-23",
-  "masa": "2026-12-24 16:20 MYT",
-  "isyarat": "2026-12-22",
-  "calon": 1051,
-  "direkod": 1042,
-  "dilangkau": 9,
+  "tarikh": "2026-12-24",
+  "masa": "2026-12-24 23:02 MYT",
+  "isyarat": "2026-12-23",
+  "calon": 1117,
+  "direkod": 1113,
+  "dilangkau": 4,
   "langkau": [
-   "HUBG M03: buka 16.89 <= henti 19.12",
-   "QGEN M13: buka 48.65 <= henti 48.86",
-   "NEO M70: buka 18.73 <= henti 18.77",
-   "DXC M74: buka 14.62 <= henti 14.73",
-   "HUBG M136: buka 16.89 <= henti 18.49",
-   "NOV M139: isyarat batal pada buka (peraturan kaedah)",
-   "EW M153: isyarat batal pada buka (peraturan kaedah)",
-   "TRMD M153: isyarat batal pada buka (peraturan kaedah)",
-   "TS M153: isyarat batal pada buka (peraturan kaedah)"
+   "ANF M13: buka 191.52 <= henti 195.39",
+   "LNTH M13: buka 102.41 <= henti 103.57",
+   "EYE M153: isyarat batal pada buka (peraturan kaedah)",
+   "MHK M153: isyarat batal pada buka (peraturan kaedah)"
   ],
-  "saham_unik": 354,
-  "sumber_buka": "kejar: buka sebenar 2026-12-23 (terkini.csv)",
-  "fail": "claude_458.csv",
-  "belian_semula": 412,
+  "saham_unik": 398,
+  "sumber_buka": "buka sementara yfinance 10:02 NY",
+  "fail": "claude_462.csv",
+  "belian_semula": 426,
   "buka_lewat": [
-   "SHEL M13",
-   "SHEL M33",
-   "SHEL M105",
-   "SHEL M122",
-   "SHEL N24X16",
-   "SHEL N24X36",
-   "SHEL N54X16",
-   "SHEL N54X36",
-   "SHEL N56X16",
-   "SHEL N56X36"
+   "BEPC M27",
+   "VSECU M158",
+   "SAIH N24X36"
   ]
  },
  "malam": {
