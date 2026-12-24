@@ -1,6 +1,6 @@
 {
  "terkini": {
-  "dijana": "2026-12-23 22:22 UTC",
+  "dijana": "2026-12-24 00:57 UTC",
   "sesi": 20261223,
   "bil_ticker": 925,
   "bil_universe": 932,
@@ -14,6 +14,7 @@
    "RAMP"
   ],
   "tiada_bar_sesi": [
+   "ADMA",
    "AEO",
    "AIT",
    "AKA",
@@ -78,8 +79,8 @@
    "WLYB",
    "WTTR"
   ],
-  "bil_tiada_bar_sesi": 63,
-  "dividen_baharu": 0
+  "bil_tiada_bar_sesi": 64,
+  "dividen_baharu": 2
  },
  "sejarah": {
   "dijana": "2026-12-23 22:22 UTC",
