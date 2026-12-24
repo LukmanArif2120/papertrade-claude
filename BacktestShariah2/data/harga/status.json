@@ -1,6 +1,6 @@
 {
  "terkini": {
-  "dijana": "2026-12-24 10:41 UTC",
+  "dijana": "2026-12-24 12:35 UTC",
   "sesi": 20261223,
   "bil_ticker": 925,
   "bil_universe": 932,
@@ -23,15 +23,13 @@
   "dividen_baharu": 0
  },
  "sejarah": {
-  "dijana": "2026-12-24 10:42 UTC",
-  "bil_ticker": 2,
+  "dijana": "2026-12-24 12:35 UTC",
+  "bil_ticker": 1,
   "diminta": [
-   "PHOE",
    "SUPN"
   ],
   "tiada_data": [],
   "kuarantin": [
-   "PHOE",
    "SUPN"
   ]
  }
