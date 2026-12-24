@@ -2,14 +2,14 @@
 
 Dibina semula daripada Lejar Penuh oleh `standard/portfolio_slot.py`; kajian `kajian/KAJIAN_PORTFOLIO.md`. Tiada order, tiada wang sebenar. Jangan ubah secara manual.
 
-> **Status keputusan (kad skor, harga 2026-12-21):** TERBUKTI 0 · CALON 0 · BELUM CUKUP 126 · GAGAL 103 · NEGATIF 0. Rejim QQQ OFF sejak 2026-10-16. Hanya **TERBUKTI** layak untuk wang sebenar (`laporan/KAD_SKOR.md`); nombor dalam laporan ini BUKAN keputusan dan tidak boleh dibaca sebagai pangkat untuk wang sebenar.
+> **Status keputusan (kad skor, harga 2026-12-22):** TERBUKTI 0 · CALON 0 · BELUM CUKUP 126 · GAGAL 103 · NEGATIF 0. Rejim QQQ OFF sejak 2026-10-16. Hanya **TERBUKTI** layak untuk wang sebenar (`laporan/KAD_SKOR.md`); nombor dalam laporan ini BUKAN keputusan dan tidak boleh dibaca sebagai pangkat untuk wang sebenar.
 
 Tempoh: 2026-10-16 hingga 2026-12-23 (48 sesi). SPY dalam tempoh sama: -5.02% (rujukan sahaja; penanda aras yang sah ialah SPUS: `laporan/BANDING_SPUS.md`).
 
 | Portfolio | Pulangan % | MDD % | Posisi dipegang | Dagangan keluar | Kadar menang % | Purata untung keluar % |
 |---|---|---|---|---|---|---|
 | RS_10 — RS pasaran tertinggi | -2.33 | -8.62 | 10 | 11 | 9 | -11.79 |
-| RAWAK_10 — Rawak (kawalan) | -6.64 | -14.39 | 10 | 11 | 0 | -17.01 |
+| RAWAK_10 — Rawak (kawalan) | -6.60 | -14.39 | 10 | 11 | 0 | -17.01 |
 | GABUNGAN_10 — Gabungan kaedah beku | -5.41 | -9.59 | 3 | 49 | 14 | -1.74 |
 | TOP1_10 — Kaedah #1 sahaja | +4.33 | -7.29 | 8 | 60 | 0 | -1.87 |
 | RAWAK_KAEDAH_10 — Kaedah rawak (kawalan gabungan) | -4.35 | -16.96 | 10 | 12 | 8 | -12.70 |
@@ -35,7 +35,7 @@ Tempoh: 2026-10-16 hingga 2026-12-23 (48 sesi). SPY dalam tempoh sama: -5.02% (r
 | Saham | Kaedah | RS | Beli | Harga beli | Terkini | Untung % |
 |---|---|---|---|---|---|---|
 | BRZE | M82 |  | 2026-10-16 | 30.65 | 46.60 | +52.04 |
-| RXO | M153 |  | 2026-10-16 | 29.09 | 29.64 | +1.89 |
+| RXO | M153 |  | 2026-10-16 | 29.09 | 29.75 | +2.27 |
 | EXTR | M105 |  | 2026-10-29 | 24.58 | 33.20 | +35.07 |
 | GMED | M158 |  | 2026-11-06 | 74.10 | 80.48 | +8.61 |
 | TGLS | M148 |  | 2026-11-06 | 44.33 | 55.28 | +24.70 |
@@ -112,15 +112,15 @@ RISIKO_10 dipasangkan dengan RS_10: susunan calon SAMA, hanya saiz berbeza (risi
 
 ### Jalur kawalan rawak (20 cabutan, sesi 2026-12-23)
 
-Jalur: min 0.8951 | p10 0.9256 | median 0.9704 | p90 1.0496 | maks 1.1446
+Jalur: min 0.8951 | p10 0.9259 | median 0.9704 | p90 1.0496 | maks 1.1446
 
 | Lorong | Ekuiti | Persentil dalam jalur | Di luar jalur? |
 |---|---|---|---|
 | GABUNGAN_10 | 0.9459 | 20 | tidak |
-| RAWAK_10 | 0.9336 | 20 | tidak |
+| RAWAK_10 | 0.9340 | 15 | tidak |
 | RAWAK_KAEDAH_10 | 0.9565 | 25 | tidak |
 | RISIKO_10 | 1.0027 | 75 | tidak |
-| RS_10 | 0.9767 | 60 | tidak |
+| RS_10 | 0.9767 | 55 | tidak |
 | TOP1_10 | 1.0433 | 85 | tidak |
 
 **Cara membaca:** lorong yang berada DALAM jalur tidak dapat dibezakan daripada pemilihan rawak — jurangnya hingar, bukan dapatan. Hanya lorong di luar jalur (dan kekal di luar apabila jalur memanjang) bermakna apa-apa. Pada 10 slot hingar pemilihan besar: `REVERSE/KEPEKATAN_BENIH.md` mengukur SD 4.15 mata setahun pada 8 slot, jadi ambang 95% ialah ~9.7 mata antara dua lorong dan ~7.0 mata lawan median jalur. (Angka 17.3 yang pernah disebut ialah JULAT 20 cabutan, bukan ambang: julat berkembang dengan bilangan cabutan.)

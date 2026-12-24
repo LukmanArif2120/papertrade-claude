@@ -1,7 +1,7 @@
 {
  "mula": "2026-10-15",
  "lorong2": "chandelier_tutup_4xATR14",
- "tidak_layak": "tidak_layak v3 (22 Okt 2026): tidak cair 3/2/100k, delist 10 sesi, kelas berganda; delist ikut direktori Nasdaq v1 (7 Nov 2026); ambil_alih v1 (21 Okt 2026); senarai 99919983; kelas 430e7d7f; peristiwa v1 (22 Okt 2026); faktor 9b818a36",
+ "tidak_layak": "tidak_layak v3 (22 Okt 2026): tidak cair 3/2/100k, delist 10 sesi, kelas berganda; delist ikut direktori Nasdaq v1 (7 Nov 2026); ambil_alih v1 (21 Okt 2026); senarai 99919983; kelas 430e7d7f; peristiwa v1 (22 Okt 2026); faktor 824ebe4b",
  "tidak_layak_peraturan": "tidak_layak v3 (22 Okt 2026): tidak cair 3/2/100k, delist 10 sesi, kelas berganda; ambil_alih v1 (21 Okt 2026); kelas 430e7d7f; peristiwa v1 (22 Okt 2026)",
  "keluar": "laluan penuh + dagangan sendiri v1 (22 Okt 2026)",
  "bina_semula": [
@@ -114,8 +114,8 @@
    "sesi_terakhir_lama": "2026-12-03"
   }
  ],
- "sesi_terakhir": "2026-12-22",
- "kemaskini": "2026-12-24 16:24 MYT",
+ "sesi_terakhir": "2026-12-23",
+ "kemaskini": "2026-12-24 20:42 MYT",
  "bil_kaedah": 232,
  "larian": [
   {
@@ -908,6 +908,54 @@
    "ralat": [],
    "nota": [],
    "masa_s": 488
+  },
+  {
+   "sesi": "2026-12-23",
+   "beli": 1679,
+   "tutup": 338,
+   "langkau": 25,
+   "isyarat": 10907,
+   "terbuka": 75823,
+   "tunggu": 2301,
+   "kaedah_isyarat": 189,
+   "ralat": [],
+   "nota": [
+    "M03 PBR: laras x0.9747",
+    "M13 PBR: laras x0.9747",
+    "M19 PBR: laras x0.9747",
+    "M19 PBR: laras x0.9747",
+    "M81 PBR: laras x0.9747",
+    "M123 PBR: laras x0.9747",
+    "M136 PBR: laras x0.9747",
+    "M147 PBR: laras x0.9747",
+    "M153 PBR: laras x0.9747",
+    "M155 PBR: laras x0.9747",
+    "M159 PBR: laras x0.9747",
+    "N08X16 PBR: laras x0.9747",
+    "N08X36 PBR: laras x0.9747",
+    "N24X17 PBR: laras x0.9747",
+    "N25X17 PBR: laras x0.9747",
+    "N28X14 PBR: laras x0.9747",
+    "N28X16 PBR: laras x0.9747",
+    "N28X16 PBR: laras x0.9747",
+    "N28X17 PBR: laras x0.9747",
+    "N28X36 PBR: laras x0.9747",
+    "N28X36 PBR: laras x0.9747",
+    "N53X17 PBR: laras x0.9747",
+    "N56X17 PBR: laras x0.9747",
+    "N74X16 PBR: laras x0.9747",
+    "N74X16 PBR: laras x0.9747",
+    "N74X16 PBR: laras x0.9747",
+    "N74X16 PBR: laras x0.9747",
+    "N75X13 PBR: laras x0.9747",
+    "N75X14 PBR: laras x0.9747",
+    "N75X15 PBR: laras x0.9747",
+    "N75X17 PBR: laras x0.9747",
+    "N113X16 PBR: laras x0.9747",
+    "N113X36 PBR: laras x0.9747",
+    "N119X15 PBR: laras x0.9747"
+   ],
+   "masa_s": 344
   }
  ]
 }
