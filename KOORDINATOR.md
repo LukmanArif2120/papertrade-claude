@@ -1,6 +1,6 @@
 # KOORDINATOR — keadaan repo dalam satu halaman
 
-Dijana `BacktestShariah2/standard/koordinator.py` pada 2026-12-24 09:53 (waktu pelayan). Tiada rangkaian, tiada LLM, tiada penalaan — semuanya dibaca daripada fail keadaan repo. **Jangan ubah manual.**
+Dijana `BacktestShariah2/standard/koordinator.py` pada 2026-12-24 10:46 (waktu pelayan). Tiada rangkaian, tiada LLM, tiada penalaan — semuanya dibaca daripada fail keadaan repo. **Jangan ubah manual.**
 
 ## 0. Salinan kerja
 
@@ -32,12 +32,12 @@ REVERSE menguji **signal dan indikator** untuk ENTRY/HOLD/EXIT. Ia **tidak** men
 | Sumber | Hari dagangan | Mula | Akhir | Suku (anggaran) | Baris | Cukup? |
 |---|---|---|---|---|---|---|
 | RS pasaran | 30 | 2026-11-11 | 2026-12-23 | 0.5 |  | tidak |
-| Gred kumpulan | 61 | 2026-09-25 | 2026-12-21 | 1.0 |  | tidak |
+| Gred kumpulan | 62 | 2026-09-25 | 2026-12-23 | 1.0 |  | tidak |
 | SEC EPS/hasil | 4131 | 2009-04-15 | 2026-12-23 | 65.6 | 272495 | ya |
 | SEC earnings 8-K | 5485 | 2004-08-23 | 2026-12-23 | 87.1 | 180497 | ya |
 
 
-Leg **RS/gred**: terbaik **61 / 250** hari dagangan. Peristiwa sah ialah fungsi deterministik stor harga, jadi join peristiwa × data titik-masa boleh dibuat **retrospektif** — yang perlu ditunggu ialah masa, bukan kod.
+Leg **RS/gred**: terbaik **62 / 250** hari dagangan. Peristiwa sah ialah fungsi deterministik stor harga, jadi join peristiwa × data titik-masa boleh dibuat **retrospektif** — yang perlu ditunggu ialah masa, bukan kod.
 
 
 Leg **SEC** tidak menunggu: nilai pertama difail = titik-masa retrospektif sejak 2009 (`SPEC_FASA2.md` §4.1). Halangannya **liputan ticker**: 2848 daripada 3302 ticker universe ada data EPS/hasil, 0 belum diisi. Universe REVERSE kira-kira 2,300 setahun.
@@ -52,12 +52,12 @@ Jejak berasingan daripada §2. Semua di bawah ini dipacu oleh isyarat kaedah **M
 
 | Lorong | Ekuiti | Dipegang | Keluar | Sesi terakhir |
 |---|---|---|---|---|
-| RS_10 | 0.982977 | 10 | 11 | 2026-12-22 |
-| RAWAK_10 | 0.930623 | 10 | 11 | 2026-12-22 |
-| GABUNGAN_10 | 0.940345 | 3 | 49 | 2026-12-22 |
-| TOP1_10 | 1.038532 | 8 | 60 | 2026-12-22 |
-| RAWAK_KAEDAH_10 | 0.956255 | 10 | 12 | 2026-12-22 |
-| RISIKO_10 | 1.003783 | 10 | 11 | 2026-12-22 |
+| RS_10 | 0.976656 | 10 | 11 | 2026-12-23 |
+| RAWAK_10 | 0.933639 | 10 | 11 | 2026-12-23 |
+| GABUNGAN_10 | 0.945863 | 3 | 49 | 2026-12-23 |
+| TOP1_10 | 1.043297 | 8 | 60 | 2026-12-23 |
+| RAWAK_KAEDAH_10 | 0.956519 | 10 | 12 | 2026-12-23 |
+| RISIKO_10 | 1.002658 | 10 | 11 | 2026-12-23 |
 
 
 `RISIKO_10` (sejak 28 Okt 2026) dipasangkan dengan `RS_10`: susunan calon sama, hanya saiz berbeza. **MDD-nya mesti dibaca bersama lajur `tunai`** — pendedahannya lebih rendah, jadi sebahagian kelebihan MDD datang daripada pendedahan, bukan saiz. Ia menguji saiz atas **isyarat Mxx** dan bukan ujian ke hadapan dapatan REVERSE fasa 1b (`REVERSE/SPEC_FASA2.md` §9.2).
@@ -79,11 +79,11 @@ Jejak berasingan daripada §2. Semua di bawah ini dipacu oleh isyarat kaedah **M
 |---|---|---|---|
 | Stor harga | 20261223 | 1 | OK |
 | Trend D10H2-r2 | 20261223 | 1 | OK |
-| Lejar Penuh | 2026-12-21 | 3 | OK |
-| portfolio_slot | 2026-12-22 | 2 | OK |
+| Lejar Penuh | 2026-12-22 | 2 | OK |
+| portfolio_slot | 2026-12-23 | 1 | OK |
 | Papan Penganalisis | 2026-12-24 | 0 | OK |
 | RS pasaran | 2026-12-23 | 1 | OK |
-| Gred kumpulan | 2026-12-21 | 3 | OK |
+| Gred kumpulan | 2026-12-23 | 1 | OK |
 | SEC fundamental | fail diubah | 0 | OK |
 | Senarai bursa | fail diubah | 0 | OK |
 | Senarai Shariah (skrin Moomoo manual) | 2026-10-26 | 59 | **LEWAT 59 hari** (had 35 hari) |
