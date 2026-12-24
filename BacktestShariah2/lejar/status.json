@@ -114,8 +114,8 @@
    "sesi_terakhir_lama": "2026-12-03"
   }
  ],
- "sesi_terakhir": "2026-12-21",
- "kemaskini": "2026-12-22 15:01 MYT",
+ "sesi_terakhir": "2026-12-22",
+ "kemaskini": "2026-12-24 16:24 MYT",
  "bil_kaedah": 232,
  "larian": [
   {
@@ -895,6 +895,19 @@
     "M161 MWH: laras x0.9651"
    ],
    "masa_s": 386
+  },
+  {
+   "sesi": "2026-12-22",
+   "beli": 2404,
+   "tutup": 946,
+   "langkau": 60,
+   "isyarat": 9712,
+   "terbuka": 74482,
+   "tunggu": 1704,
+   "kaedah_isyarat": 173,
+   "ralat": [],
+   "nota": [],
+   "masa_s": 488
   }
  ]
 }

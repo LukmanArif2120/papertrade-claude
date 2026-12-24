@@ -57,3 +57,4 @@ masa,ticker,nisbah,bar,serak,keputusan,sumber
 2026-12-19 09:28 UTC,MWH,0.965144,215,0.0,faktor,dividen_khas 2026-12-18 (yfinance dividen)
 2026-12-23 06:21 UTC,STRS,0.973502,1,0.0,anomali,yfinance
 2026-12-23 06:21 UTC,STRS,1.0,0,0.0,kuarantin,"mula 2026-12-21: anomali nisbah_laras: nisbah 0.973502, serak 0.0000, 1 bar bertindih (bar baharu 20261221..20261221); bar stor tidak ditimpa"
+2026-12-24 08:16 UTC,PHOE,1.0,0,0.0,kuarantin,mula 2026-12-10: direktori Nasdaq tukar_nama 2026-12-23 dalam tetingkap bar baharu 20261210..20261223; bar stor tidak ditimpa
