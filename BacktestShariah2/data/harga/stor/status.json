@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-24 08:16 UTC",
+ "dikemaskini": "2026-12-24 08:13 UTC",
  "bar_terakhir": 20261223,
  "laras": {
   "MWH": 1.036115,
@@ -39,9 +39,11 @@
   }
  },
  "log_laras": 1,
- "faktor_dividen": [],
+ "faktor_dividen": [
+  "PBR 2026-12-23 D=0.42 P=16.58 (2.5%)"
+ ],
  "faktor_calon": [
-  "HUBG 2026-12-23 -0.1874"
+  "HUBG 2026-12-23 -0.1777"
  ],
  "moomoo": {
   "ditampal": 5,

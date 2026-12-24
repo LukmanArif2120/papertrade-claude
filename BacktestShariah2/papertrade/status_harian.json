@@ -1,40 +1,69 @@
 {
  "beli": {
   "tarikh": "2026-12-23",
-  "masa": "2026-12-24 04:10 MYT",
-  "direkod": 0,
-  "nota": "tak beli: senarai_beli belum dikemas kini bagi isyarat 2026-12-22 (tarikh_isyarat dalam fail: ['2026-12-21'])"
+  "masa": "2026-12-24 16:20 MYT",
+  "isyarat": "2026-12-22",
+  "calon": 1051,
+  "direkod": 1042,
+  "dilangkau": 9,
+  "langkau": [
+   "HUBG M03: buka 16.89 <= henti 19.12",
+   "QGEN M13: buka 48.65 <= henti 48.86",
+   "NEO M70: buka 18.73 <= henti 18.77",
+   "DXC M74: buka 14.62 <= henti 14.73",
+   "HUBG M136: buka 16.89 <= henti 18.49",
+   "NOV M139: isyarat batal pada buka (peraturan kaedah)",
+   "EW M153: isyarat batal pada buka (peraturan kaedah)",
+   "TRMD M153: isyarat batal pada buka (peraturan kaedah)",
+   "TS M153: isyarat batal pada buka (peraturan kaedah)"
+  ],
+  "saham_unik": 354,
+  "sumber_buka": "kejar: buka sebenar 2026-12-23 (terkini.csv)",
+  "fail": "claude_458.csv",
+  "belian_semula": 412,
+  "buka_lewat": [
+   "SHEL M13",
+   "SHEL M33",
+   "SHEL M105",
+   "SHEL M122",
+   "SHEL N24X16",
+   "SHEL N24X36",
+   "SHEL N54X16",
+   "SHEL N54X36",
+   "SHEL N56X16",
+   "SHEL N56X36"
+  ]
  },
  "malam": {
-  "sesi": "2026-12-21",
-  "masa": "2026-12-22 14:23 MYT",
+  "sesi": "2026-12-23",
+  "masa": "2026-12-24 16:20 MYT",
   "ralat_kaedah": [],
   "kaedah_tanpa_modul": [],
-  "masa_kaedah_s": 522,
+  "masa_kaedah_s": 364,
   "keluar_baru": {
    "M": {},
    "C": {
-    "isyarat": 475,
-    "masa": 26,
-    "henti": 62,
-    "sasaran": 21
+    "isyarat": 499,
+    "sasaran": 8,
+    "masa": 33,
+    "henti": 41
    }
   },
   "keluar_baru_jumlah": {
    "M": 0,
-   "C": 584
+   "C": 581
   },
-  "menunggu": 474,
+  "menunggu": 475,
   "keluar_keluarga": {
-   "M": 190,
-   "N": 394
+   "M": 213,
+   "N": 368
   },
   "menunggu_keluarga": {
-   "M": 93,
-   "N": 381
+   "M": 68,
+   "N": 407
   },
-  "harga_beli_dibetulkan": 329,
-  "harga_beli_beza_besar": 47,
+  "harga_beli_dibetulkan": 0,
+  "harga_beli_beza_besar": 0,
   "tidak_dibeli": [],
   "nota": [
    "M SNDK M81: buka stor 208.69 lawan harga_beli 1643.505 (> 15%; split/data tidak sepadan) — tidak dinilai",
@@ -44,11 +73,39 @@
    "C SENEA M89: buka stor 36.85 lawan harga_beli 184.25 (> 15%; split/data tidak sepadan) — tidak dinilai",
    "C SNDK M76: buka stor 178.42 lawan harga_beli 1427.38 (> 15%; split/data tidak sepadan) — tidak dinilai",
    "C SNDK M81: buka stor 178.42 lawan harga_beli 1427.38 (> 15%; split/data tidak sepadan) — tidak dinilai",
+   "C SHEL M82: tiada bar 2026-12-23 (harga terkini 2026-12-22)",
    "C SNDK M13: buka stor 169.57 lawan harga_beli 1356.6 (> 15%; split/data tidak sepadan) — tidak dinilai",
    "C SNDK M19: buka stor 169.57 lawan harga_beli 1356.6 (> 15%; split/data tidak sepadan) — tidak dinilai",
    "C SNDK M73: buka stor 169.57 lawan harga_beli 1356.6 (> 15%; split/data tidak sepadan) — tidak dinilai",
    "C SNDK M99: buka stor 172.69 lawan harga_beli 1381.49 (> 15%; split/data tidak sepadan) — tidak dinilai",
-   "C SUPN M106: buka stor 26.99 lawan harga_beli 42.07 (> 15%; split/data tidak sepadan) — tidak dinilai"
+   "C SUPN M106: buka stor 26.99 lawan harga_beli 42.07 (> 15%; split/data tidak sepadan) — tidak dinilai",
+   "C STRS N19X13: tiada bar 2026-12-23 (harga terkini 2026-12-21)",
+   "C SHEL N25X17: tiada bar 2026-12-23 (harga terkini 2026-12-22)",
+   "C SHEL N28X17: tiada bar 2026-12-23 (harga terkini 2026-12-22)",
+   "C STRS M136: tiada bar 2026-12-23 (harga terkini 2026-12-21)",
+   "C SHEL N55X13: tiada bar 2026-12-23 (harga terkini 2026-12-22)",
+   "C WLY N55X13: tiada bar 2026-12-23 (harga terkini 2026-12-22)",
+   "C SHEL N16X13: tiada bar 2026-12-23 (harga terkini 2026-12-22)",
+   "C SHEL N16X15: tiada bar 2026-12-23 (harga terkini 2026-12-22)",
+   "C SHEL N73X13: tiada bar 2026-12-23 (harga terkini 2026-12-22)",
+   "C SHEL N119X13: tiada bar 2026-12-23 (harga terkini 2026-12-22)",
+   "C SHEL N119X15: tiada bar 2026-12-23 (harga terkini 2026-12-22)",
+   "C SHEL N75X13: tiada bar 2026-12-23 (harga terkini 2026-12-22)",
+   "C SHEL N75X15: tiada bar 2026-12-23 (harga terkini 2026-12-22)",
+   "C SHEL N75X17: tiada bar 2026-12-23 (harga terkini 2026-12-22)",
+   "C HUBB N55X13: tiada bar 2026-12-23 (harga terkini 2026-12-22)",
+   "C HUBB M155: tiada bar 2026-12-23 (harga terkini 2026-12-22)",
+   "C WLY N73X13: tiada bar 2026-12-23 (harga terkini 2026-12-22)",
+   "C STRS N16X13: tiada bar 2026-12-23 (harga terkini 2026-12-21)",
+   "C STRS N16X15: tiada bar 2026-12-23 (harga terkini 2026-12-21)",
+   "C STRS N119X13: tiada bar 2026-12-23 (harga terkini 2026-12-21)",
+   "C STRS N119X15: tiada bar 2026-12-23 (harga terkini 2026-12-21)",
+   "C SHEL M136: tiada bar 2026-12-23 (harga terkini 2026-12-22)",
+   "C SHEL M02: tiada bar 2026-12-23 (harga terkini 2026-12-22)",
+   "C SHEL N24X17: tiada bar 2026-12-23 (harga terkini 2026-12-22)",
+   "C SHEL N53X17: tiada bar 2026-12-23 (harga terkini 2026-12-22)",
+   "C SHEL N56X17: tiada bar 2026-12-23 (harga terkini 2026-12-22)",
+   "C WLY N75X13: tiada bar 2026-12-23 (harga terkini 2026-12-22)"
   ],
   "tidak_layak_posisi": {
    "ambil_alih": {
@@ -60,7 +117,7 @@
     "ditutup": 0,
     "saham": [],
     "ditahan_tersenarai": [
-     "SUPN (30 sesi tanpa bar; masih tersenarai (asas 2026-10-27))"
+     "SUPN (32 sesi tanpa bar; masih tersenarai (asas 2026-10-27))"
     ]
    },
    "tidak_cair": {
@@ -72,8 +129,23 @@
     "saham": []
    },
    "faktor": {
-    "dilaras": 0,
-    "semak": [],
+    "dilaras": 17,
+    "semak": [
+     [
+      "claude_457.csv",
+      "PBR",
+      "N113X16",
+      "2026-12-22",
+      "2026-12-23"
+     ],
+     [
+      "claude_457.csv",
+      "PBR",
+      "N113X36",
+      "2026-12-22",
+      "2026-12-23"
+     ]
+    ],
     "dibuka_semula": []
    },
    "pecahan": {
@@ -82,27 +154,28 @@
    }
   },
   "dagangan_betul": 0,
-  "senarai_beli": 1185,
-  "saham_unik": 416,
+  "senarai_beli": 1117,
+  "saham_unik": 399,
   "senarai_keluarga": {
-   "M": 532,
-   "N": 653
+   "M": 480,
+   "N": 637
   },
   "kaedah_keluarga": {
-   "M": 88,
-   "N": 82
+   "N": 84,
+   "M": 87
   },
-  "kaedah": 170,
+  "kaedah": 171,
   "belian_semula": 428,
-  "dari_watchlist": 100,
-  "isyarat": 10707,
+  "dari_watchlist": 114,
+  "isyarat": 10832,
   "ditolak": {
-   "dipegang": 3907,
-   "tidak_cair": 222,
-   "had": 5029,
-   "kelas_berganda": 62,
-   "ambil_alih": 281,
-   "henti_beli": 21
+   "tidak_cair": 185,
+   "dipegang": 4052,
+   "had": 5106,
+   "ambil_alih": 264,
+   "kelas_berganda": 36,
+   "henti_beli": 50,
+   "mingguan": 22
   },
   "tidak_layak": {
    "AA": "ambil alih",
@@ -137,31 +210,30 @@
    "RRC": "ambil alih",
    "RUSHB": "kelas berganda",
    "RXO": "ambil alih",
-   "SAIH": "tidak cair",
    "SENEB": "tidak cair",
    "SLAB": "ambil alih",
    "SLP": "ambil alih",
    "STRR": "tidak cair",
    "STRS": "tidak cair",
+   "TANH": "tidak cair",
    "TECH": "ambil alih",
    "WLYB": "tidak cair",
    "ZS": "ambil alih"
   },
-  "watchlist": 567,
-  "watchlist_baharu": 271,
-  "watchlist_dibuang": 153,
-  "watchlist_ke_senarai": 100,
+  "watchlist": 584,
+  "watchlist_baharu": 267,
+  "watchlist_dibuang": 131,
+  "watchlist_ke_senarai": 114,
   "minggu_akhir": false,
-  "fail_isyarat": "data/isyarat/2026-12-21_malam.csv.gz"
+  "fail_isyarat": "data/isyarat/2026-12-23_malam.csv.gz"
  },
  "gred": {
-  "tarikh": "2026-12-22",
-  "masa": "2026-12-22 14:34 MYT",
+  "tarikh": "2026-12-24",
+  "masa": "2026-12-24 16:28 MYT",
   "pemangkin": {
-   "D": 671,
-   "–": 504,
-   "B": 8,
-   "C": 2
+   "D": 713,
+   "–": 394,
+   "B": 10
   }
  }
 }

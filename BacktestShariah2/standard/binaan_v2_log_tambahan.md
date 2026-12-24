@@ -963,3 +963,11 @@ Audit akhir (semua tab, 1900px dan 1600px, mod Padat): **tiada kegagalan berat**
 - tak beli: senarai_beli belum dikemas kini bagi isyarat 2026-12-22 (tarikh_isyarat dalam fail: ['2026-12-21'])
 - Dilangkau: tiada.
 - Tiada order. Tiada wang sebenar.
+
+## 2026-12-24 16:20 MYT — GitHub Actions: kemas kini + imbas (sesi AS 2026-12-23)
+- Keluar baharu 581 (C {'isyarat': 499, 'sasaran': 8, 'masa': 33, 'henti': 41}, M {}); menunggu buka sesi seterusnya: 475.
+- Harga beli sementara dibetulkan kepada buka rasmi bar harian: 0 (beza > 0.5%: 0). Tidak dibeli baharu: tiada.
+- Senarai beli 1117 baris (399 saham, 171 kaedah; 114 daripada watchlist; belian semula 428). Ditolak: {'tidak_cair': 185, 'dipegang': 4052, 'had': 5106, 'ambil_alih': 264, 'kelas_berganda': 36, 'henti_beli': 50, 'mingguan': 22}.
+- Watchlist 584 (baharu 267, dibuang 131, ke senarai beli 114). Isyarat direkod: 10832 (data/isyarat/2026-12-23_malam.csv.gz).
+- Ralat kaedah: tiada. Nota: M SNDK M81: buka stor 208.69 lawan harga_beli 1643.505 (> 15%; split/data tidak sepadan) — tidak dinilai; C SENEB M11: buka stor 36.43 lawan harga_beli 184.38 (> 15%; split/data tidak sepadan) — tidak dinilai; C SENEA M99: buka stor 37.14 lawan harga_beli 185.68 (> 15%; split/data tidak sepadan) — tidak dinilai; C SNDK M73: buka stor 164.21 lawan harga_beli 1313.65 (> 15%; split/data tidak sepadan) — tidak dinilai; C SENEA M89: buka stor 36.85 lawan harga_beli 184.25 (> 15%; split/data tidak sepadan) — tidak dinilai; C SNDK M76: buka stor 178.42 lawan harga_beli 1427.38 (> 15%; split/data tidak sepadan) — tidak dinilai; C SNDK M81: buka stor 178.42 lawan harga_beli 1427.38 (> 15%; split/data tidak sepadan) — tidak dinilai; C SHEL M82: tiada bar 2026-12-23 (harga terkini 2026-12-22).
+- Tiada order. Tiada wang sebenar.
