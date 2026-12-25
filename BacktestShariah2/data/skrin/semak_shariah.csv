@@ -47,7 +47,7 @@ ALKT,tiada_maklumat,,0,0,1,1
 ALLE,disahkan_etf,SPUS,1,1,1,1
 ALNY,tiada_maklumat,,0,0,1,1
 ALRM,tiada_maklumat,,0,0,1,1
-ALV,tiada_maklumat,,0,0,1,0
+ALV,tiada_maklumat,,0,0,1,1
 AMAT,disahkan_etf,SPTE+SPUS,1,1,1,1
 AMBA,tiada_maklumat,,0,0,1,1
 AMBQ,tiada_maklumat,,0,0,1,1
@@ -197,7 +197,7 @@ CLMB,tiada_maklumat,,0,0,1,1
 CLS,tiada_maklumat,,0,0,1,1
 CLW,tiada_maklumat,,0,0,1,1
 CMC,tiada_maklumat,,0,0,1,1
-CMDB,tiada_maklumat,,0,0,1,1
+CMDB,tiada_maklumat,,0,0,1,0
 CMI,disahkan_etf,SPUS,1,1,1,1
 CNQ,tiada_maklumat,,0,0,1,1
 CNR,tiada_maklumat,,0,0,1,1
@@ -234,7 +234,7 @@ CYD,tiada_maklumat,,0,0,1,0
 DAC,tiada_maklumat,,0,0,1,1
 DAKT,tiada_maklumat,,0,0,1,1
 DASH,disahkan_etf,SPUS,1,1,1,1
-DBD,tiada_maklumat,,0,0,1,0
+DBD,tiada_maklumat,,0,0,1,1
 DCI,tiada_maklumat,,0,0,1,1
 DD,disahkan_etf,SPUS,1,1,1,1
 DDS,tiada_maklumat,,0,0,1,1
@@ -277,7 +277,7 @@ EML,tiada_maklumat,,0,0,1,1
 EMR,disahkan_etf,SPUS,1,1,1,1
 ENS,tiada_maklumat,,0,0,1,1
 EOG,disahkan_etf,SPUS,1,1,1,1
-EPAC,tiada_maklumat,,0,0,1,0
+EPAC,tiada_maklumat,,0,0,1,1
 EPAM,tiada_maklumat,,0,0,1,1
 EQNR,tiada_maklumat,,0,0,1,1
 EQT,sp500_tiada_spus,,0,1,1,1
@@ -724,7 +724,7 @@ SHOP,tiada_maklumat,,0,0,1,1
 SIBN,tiada_maklumat,,0,0,1,1
 SIG,tiada_maklumat,,0,0,1,1
 SILC,tiada_maklumat,,0,0,1,1
-SIMO,tiada_maklumat,,0,0,1,1
+SIMO,tiada_maklumat,,0,0,1,0
 SITE,tiada_maklumat,,0,0,1,1
 SKHY,tiada_maklumat,,0,0,1,1
 SKY,tiada_maklumat,,0,0,1,1
@@ -823,7 +823,7 @@ TX,tiada_maklumat,,0,0,1,1
 TXO,tiada_maklumat,,0,0,1,1
 TYL,disahkan_etf,SPTE+SPUS,1,1,1,1
 UBER,disahkan_etf,SPUS,1,1,1,1
-UFPI,tiada_maklumat,,0,0,1,0
+UFPI,tiada_maklumat,,0,0,1,1
 UFPT,tiada_maklumat,,0,0,1,1
 UHS,sp500_tiada_spus,,0,1,1,1
 UI,tiada_maklumat,,0,0,1,1
@@ -915,5 +915,5 @@ ZM,tiada_maklumat,,0,0,1,1
 ZS,tiada_maklumat,,0,0,1,1
 ZTO,tiada_maklumat,,0,0,1,1
 ZUMZ,tiada_maklumat,,0,0,1,1
-ZWS,tiada_maklumat,,0,0,1,1
+ZWS,tiada_maklumat,,0,0,1,0
 ZYME,tiada_maklumat,,0,0,1,1

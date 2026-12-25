@@ -1,9 +1,9 @@
 {
- "dijana": "2026-12-25 01:53 UTC",
+ "dijana": "2026-12-25 22:21 UTC",
  "sumber": "https://scanner.tradingview.com/america/scan",
  "tv": {
-  "baris": 4072,
-  "jumlah_padan": 4072,
+  "baris": 4071,
+  "jumlah_padan": 4071,
   "harga_min": 5.0,
   "medan_tiada_data": [
    "is_shariah_compliant"
@@ -11,7 +11,7 @@
   "is_shariah_compliant": {
    "benar": 0,
    "salah": 0,
-   "tiada": 4072
+   "tiada": 4071
   }
  },
  "etf": {
@@ -19,7 +19,7 @@
    "pegangan": 217
   },
   "SPTE": {
-   "pegangan": 107
+   "pegangan": 108
   }
  },
  "sp500": {
@@ -40,7 +40,7 @@
   "tiada_maklumat": 726,
   "sp500_tiada_spus": 51,
   "univ_moomoo": 912,
-  "papertrade": 853,
+  "papertrade": 854,
   "papertrade_sp500_tiada_spus": [
    "ADP",
    "AEP",
