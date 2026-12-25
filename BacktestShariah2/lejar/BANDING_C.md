@@ -1,11 +1,11 @@
 # Banding Papertrade C dengan Lejar Penuh (fasa 1)
 
-Dijana oleh `standard/lejar.py banding`. Lejar bermula 2026-10-15; sesi terakhir 2026-12-23. Kunci: kaedah + saham + tarikh_isyarat. Beza dijangka: sumber harga (C: Moomoo; lejar: yfinance), had 10 sekaedah dan keutamaan 431 dalam C (lejar membeli semua isyarat).
+Dijana oleh `standard/lejar.py banding`. Lejar bermula 2026-10-15; sesi terakhir 2026-12-24. Kunci: kaedah + saham + tarikh_isyarat. Beza dijangka: sumber harga (C: Moomoo; lejar: yfinance), had 10 sekaedah dan keutamaan 431 dalam C (lejar membeli semua isyarat).
 
-- Posisi C (isyarat >= 2026-10-15): 50151; ada dalam lejar: 32847; tiada: 17304 {'isyarat ada, dipegang lejar': 16355, 'tiada isyarat dalam lejar': 149, 'isyarat batal pada buka (peraturan kaedah)': 9, 'isyarat ada, belum diproses': 784, 'saham tidak cair': 7}
-- Posisi lejar: 126442 (C hanya 50151; lejar 2.5×)
-- Harga beli berbeza > 0.5%: 228 daripada 32847
-- Status keluar sama: 32823 daripada 32847; berbeza: 24
+- Posisi C (isyarat >= 2026-10-15): 50150; ada dalam lejar: 33611; tiada: 16539 {'isyarat ada, dipegang lejar': 16355, 'tiada isyarat dalam lejar': 149, 'isyarat batal pada buka (peraturan kaedah)': 9, 'isyarat ada, belum diproses': 18, 'saham tidak cair': 8}
+- Posisi lejar: 128693 (C hanya 50150; lejar 2.6×)
+- Harga beli berbeza > 0.5%: 218 daripada 33611
+- Status keluar sama: 33589 daripada 33611; berbeza: 22
 
 ## Harga beli berbeza > 0.5%
 
@@ -81,7 +81,6 @@ Dijana oleh `standard/lejar.py banding`. Lejar bermula 2026-10-15; sesi terakhir
 - M92 TS 2026-11-05: C keluar 2026-11-18 / lejar keluar 2026-11-17 isyarat keluar
 - M49 TS 2026-11-06: C keluar 2026-11-18 / lejar keluar 2026-11-10 henti
 - M124 TS 2026-11-09: C keluar 2026-11-20 / lejar keluar 2026-11-23 isyarat keluar
-- M82 INGM 2026-11-11: C keluar 2026-12-04 / lejar keluar 2026-12-03 isyarat keluar
 - N50X17 JBSS 2026-11-16: C keluar 2026-11-25 / lejar keluar 2026-12-08 isyarat keluar
 - M106 JBSS 2026-11-17: C keluar 2026-11-27 / lejar keluar 2026-12-17 isyarat keluar
 - M19 PBR 2026-11-27: C terbuka / lejar keluar 2026-12-15 henti
@@ -90,7 +89,6 @@ Dijana oleh `standard/lejar.py banding`. Lejar bermula 2026-10-15; sesi terakhir
 - M92 INSW 2026-12-07: C keluar 2026-12-14 / lejar keluar 2026-12-11 henti
 - M111 INSW 2026-12-07: C keluar 2026-12-15 / lejar keluar 2026-12-11 henti
 - M136 PBR 2026-12-07: C terbuka / lejar keluar 2026-12-15 henti
-- N36X14 SHEL 2026-12-08: C terbuka / lejar keluar 2026-12-23 isyarat keluar
 - M12 NRP 2026-12-14: C keluar 2026-12-17 / lejar keluar 2026-12-16 henti
 - M82 SSL 2026-10-23: C keluar 2026-12-08 / lejar keluar 2026-12-07 isyarat keluar
 - M13 SBH 2026-10-15: C keluar 2026-10-19 / lejar keluar 2026-10-20 henti

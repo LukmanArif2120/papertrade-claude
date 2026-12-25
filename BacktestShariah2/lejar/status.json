@@ -114,8 +114,8 @@
    "sesi_terakhir_lama": "2026-12-03"
   }
  ],
- "sesi_terakhir": "2026-12-23",
- "kemaskini": "2026-12-24 20:42 MYT",
+ "sesi_terakhir": "2026-12-24",
+ "kemaskini": "2026-12-25 17:45 MYT",
  "bil_kaedah": 232,
  "larian": [
   {
@@ -956,6 +956,19 @@
     "N119X15 PBR: laras x0.9747"
    ],
    "masa_s": 344
+  },
+  {
+   "sesi": "2026-12-24",
+   "beli": 2251,
+   "tutup": 470,
+   "langkau": 49,
+   "isyarat": 10983,
+   "terbuka": 77604,
+   "tunggu": 2343,
+   "kaedah_isyarat": 161,
+   "ralat": [],
+   "nota": [],
+   "masa_s": 596
   }
  ]
 }
