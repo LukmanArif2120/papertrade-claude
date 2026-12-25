@@ -1,6 +1,6 @@
 # CANTAS — calon berhenti direkod (label maklumat bulanan; bukan tindakan)
 
-Dijana 2026-12-25 13:55 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga 2026-12-24. Pradaftar `standard/SPEC_CANTAS.md`. **Tiada Lejar atau kad skor diubah**; cantas sebenar = keputusan pengguna dalam `koordinator/keputusan.csv`.
+Dijana 2026-12-25 17:18 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga 2026-12-24. Pradaftar `standard/SPEC_CANTAS.md`. **Tiada Lejar atau kad skor diubah**; cantas sebenar = keputusan pengguna dalam `koordinator/keputusan.csv`.
 
 > **Status keputusan (kad skor, harga 2026-12-24):** TERBUKTI 0 · CALON 0 · BELUM CUKUP 125 · GAGAL 104 · NEGATIF 0. Rejim QQQ ON sejak 2026-12-24. Hanya **TERBUKTI** layak untuk wang sebenar (`laporan/KAD_SKOR.md`); nombor dalam laporan ini BUKAN keputusan dan tidak boleh dibaca sebagai pangkat untuk wang sebenar.
 
