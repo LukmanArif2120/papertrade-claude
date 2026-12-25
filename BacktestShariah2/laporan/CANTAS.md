@@ -1,6 +1,6 @@
 # CANTAS — calon berhenti direkod (label maklumat bulanan; bukan tindakan)
 
-Dijana 2026-12-25 09:51 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga 2026-12-24. Pradaftar `standard/SPEC_CANTAS.md`. **Tiada Lejar atau kad skor diubah**; cantas sebenar = keputusan pengguna dalam `koordinator/keputusan.csv`.
+Dijana 2026-12-25 10:57 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga 2026-12-24. Pradaftar `standard/SPEC_CANTAS.md`. **Tiada Lejar atau kad skor diubah**; cantas sebenar = keputusan pengguna dalam `koordinator/keputusan.csv`.
 
 > **Status keputusan (kad skor, harga 2026-12-24):** TERBUKTI 0 · CALON 0 · BELUM CUKUP 125 · GAGAL 104 · NEGATIF 0. Rejim QQQ ON sejak 2026-12-24. Hanya **TERBUKTI** layak untuk wang sebenar (`laporan/KAD_SKOR.md`); nombor dalam laporan ini BUKAN keputusan dan tidak boleh dibaca sebagai pangkat untuk wang sebenar.
 
@@ -11,7 +11,7 @@ Dijana 2026-12-25 09:51 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga
 | C1 | 13 |
 | C2 | 104 |
 | C3 | 0 |
-| C4 | 101 |
+| C4 | 104 |
 | C5 | 0 |
 
 | Kaedah | Status kad | Peraturan | Sebab | Bulan berturut |
@@ -19,7 +19,7 @@ Dijana 2026-12-25 09:51 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga
 | `M08` SMA20 + SMA200 | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 2 |
 | `M102` Stockbee SLTB | GAGAL | C1, C2, C4 | henti hari-0 29% daripada 644 posisi; pantau BERSARA; GAGAL 2 larian berturut | 2 |
 | `M123` CCI Correction (Lambert, Chart | GAGAL | C1, C2, C4 | henti hari-0 29% daripada 399 posisi; pantau BERSARA; GAGAL 2 larian berturut | 2 |
-| `M127` Slingshot Bullish | GAGAL | C1, C2 | henti hari-0 23% daripada 132 posisi; pantau BERSARA | 2 |
+| `M127` Slingshot Bullish | GAGAL | C1, C2, C4 | henti hari-0 23% daripada 132 posisi; pantau BERSARA; GAGAL 2 larian berturut | 2 |
 | `M14` Walking with the Whales | GAGAL | C1, C2, C4 | henti hari-0 21% daripada 1610 posisi; pantau BERSARA; GAGAL 2 larian berturut | 2 |
 | `M159` Heikin-Ashi Trend | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 2 |
 | `M18` EMA9/21 Pullback | GAGAL | C1, C2, C4 | henti hari-0 22% daripada 790 posisi; pantau BERSARA; GAGAL 2 larian berturut | 2 |
@@ -35,14 +35,14 @@ Dijana 2026-12-25 09:51 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga
 | `M02` MACD + SMA200 | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M106` DMI Wilder | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M116` 2/20 EMA Breakout (Landry) | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
-| `M12` Parabolic SAR | GAGAL | C2 | pantau BERSARA | 1 |
+| `M12` Parabolic SAR | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M13` Garis Trend Action/Safety Line | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M139` 均线首次粘合向上发散 (MA berhimpun kali  | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M148` Natural Number Method | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M150` Trend Bar Failure (Brooks) | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M153` Range Leader | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M155` Market Cycle Strategy | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
-| `M156` Single Penetration (DiNapoli) | GAGAL | C2 | pantau BERSARA | 1 |
+| `M156` Single Penetration (DiNapoli) | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M160` Measured Move Up | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M161` EMA 10/21 + Supertrend (10,3) | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M28` VWAP Separator + Kiss Pivot | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
