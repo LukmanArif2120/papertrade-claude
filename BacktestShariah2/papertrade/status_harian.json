@@ -1,26 +1,9 @@
 {
  "beli": {
-  "tarikh": "2026-12-24",
-  "masa": "2026-12-24 23:02 MYT",
-  "isyarat": "2026-12-23",
-  "calon": 1117,
-  "direkod": 1113,
-  "dilangkau": 4,
-  "langkau": [
-   "ANF M13: buka 191.52 <= henti 195.39",
-   "LNTH M13: buka 102.41 <= henti 103.57",
-   "EYE M153: isyarat batal pada buka (peraturan kaedah)",
-   "MHK M153: isyarat batal pada buka (peraturan kaedah)"
-  ],
-  "saham_unik": 398,
-  "sumber_buka": "buka sementara yfinance 10:02 NY",
-  "fail": "claude_462.csv",
-  "belian_semula": 426,
-  "buka_lewat": [
-   "BEPC M27",
-   "VSECU M158",
-   "SAIH N24X36"
-  ]
+  "tarikh": "2026-12-25",
+  "masa": "2026-12-25 22:46 MYT",
+  "direkod": 0,
+  "nota": "pasaran AS tutup (cuti/hujung minggu): tak beli"
  },
  "malam": {
   "sesi": "2026-12-24",
