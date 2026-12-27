@@ -4,8 +4,8 @@
 
 Dijana `kajian/carian_setup/cs_mesin.py` (workflow `mesin_carian.yml`). Peraturan dikunci dalam `kajian/SPEC_CARIAN_SETUP.md` pindaan 14 Nov 2026 (n)(c). **Jangan sunting secara manual; `papan.csv` tambah-sahaja.**
 
-- Larian setakat ini: **13** (terakhir 2026-12-27); varian berskor terkumpul: **5,393** (1,580 kaedah M, 3,813 keluarga indikator).
-- Skor A > 0: 4,750. Dinilai pada saham tidak dilihat (15 terbaik setiap larian): 195; mengatasi rawak dalam K1, K2 DAN K3 dengan belian ≥ 300: **161**.
+- Larian setakat ini: **14** (terakhir 2026-12-27); varian berskor terkumpul: **5,807** (1,702 kaedah M, 4,105 keluarga indikator).
+- Skor A > 0: 5,107. Dinilai pada saham tidak dilihat (15 terbaik setiap larian): 210; mengatasi rawak dalam K1, K2 DAN K3 dengan belian ≥ 300: **173**.
 - Skor A = min dua era carian bagi [kelebihan kadar "naik lagi" atas saham rawak hari sama − 2 ralat piawai]. Semakin banyak varian dicuba, semakin melambung skor A terbaik; lajur B yang dibaca.
 
 ## 30 teratas ikut skor A (maks 2 setiap induk)
@@ -60,5 +60,6 @@ Dijana `kajian/carian_setup/cs_mesin.py` (workflow `mesin_carian.yml`). Peratura
 | 11 | 2026-12-13 | 415 | 363 | +6.9 | 15 | 12 |
 | 12 | 2026-12-20 | 419 | 368 | +7.0 | 15 | 13 |
 | 13 | 2026-12-27 | 416 | 365 | +6.9 | 15 | 12 |
+| 14 | 2026-12-27 | 414 | 357 | +6.9 | 15 | 12 |
 
 Kaveat: kumpulan B sudah dilihat berkali-kali (bukan tahanan bersih); tiada saham delist; setup di sini BUKAN calon papertrade tanpa keputusan pengguna berasingan.
