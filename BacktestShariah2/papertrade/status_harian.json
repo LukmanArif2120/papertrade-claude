@@ -1,9 +1,26 @@
 {
  "beli": {
-  "tarikh": "2026-12-25",
-  "masa": "2026-12-25 22:46 MYT",
-  "direkod": 0,
-  "nota": "pasaran AS tutup (cuti/hujung minggu): tak beli"
+  "tarikh": "2026-12-28",
+  "masa": "2026-12-29 03:30 MYT",
+  "isyarat": "2026-12-24",
+  "calon": 1057,
+  "direkod": 1049,
+  "dilangkau": 8,
+  "langkau": [
+   "CGAU M02: buka 18.91 <= henti 18.94",
+   "BIIB M13: buka 304.13 <= henti 307.98",
+   "RBA M13: buka 90.83 <= henti 91.24",
+   "GFI M139: isyarat batal pada buka (peraturan kaedah)",
+   "TFPM M139: isyarat batal pada buka (peraturan kaedah)",
+   "SHOP M153: isyarat batal pada buka (peraturan kaedah)",
+   "TTAN M153: isyarat batal pada buka (peraturan kaedah)",
+   "GLOB M153: isyarat batal pada buka (peraturan kaedah)"
+  ],
+  "saham_unik": 414,
+  "sumber_buka": "buka sementara yfinance 14:30 NY",
+  "fail": "claude_471.csv",
+  "belian_semula": 395,
+  "buka_lewat": []
  },
  "malam": {
   "sesi": "2026-12-24",
