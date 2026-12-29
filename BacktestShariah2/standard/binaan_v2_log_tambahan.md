@@ -1002,3 +1002,8 @@ Audit akhir (semua tab, 1900px dan 1600px, mod Padat): **tiada kegagalan berat**
 - Watchlist 586 (baharu 259, dibuang 166, ke senarai beli 87). Isyarat direkod: 10621 (data/isyarat/2026-12-28_malam.csv.gz).
 - Ralat kaedah: tiada. Nota: M SNDK M81: buka stor 208.69 lawan harga_beli 1643.505 (> 15%; split/data tidak sepadan) — tidak dinilai; C SENEB M11: buka stor 36.43 lawan harga_beli 184.38 (> 15%; split/data tidak sepadan) — tidak dinilai; C SENEA M99: buka stor 37.14 lawan harga_beli 185.68 (> 15%; split/data tidak sepadan) — tidak dinilai; C SNDK M73: buka stor 164.21 lawan harga_beli 1313.65 (> 15%; split/data tidak sepadan) — tidak dinilai; C SENEA M89: buka stor 36.85 lawan harga_beli 184.25 (> 15%; split/data tidak sepadan) — tidak dinilai; C SNDK M76: buka stor 178.42 lawan harga_beli 1427.38 (> 15%; split/data tidak sepadan) — tidak dinilai; C SNDK M81: buka stor 178.42 lawan harga_beli 1427.38 (> 15%; split/data tidak sepadan) — tidak dinilai; C SNDK M13: buka stor 169.57 lawan harga_beli 1356.6 (> 15%; split/data tidak sepadan) — tidak dinilai.
 - Tiada order. Tiada wang sebenar.
+
+## 2026-12-29 23:07 MYT — GitHub Actions: beli maya 2026-12-29 (isyarat 2026-12-28)
+- Direkod 958 (379 saham; belian semula 363; fail claude_480.csv); dilangkau 7. Harga: buka sementara yfinance 10:07 NY.
+- Dilangkau: OLLI M13: buka 101.01 <= henti 101.60; ADMA M70: buka 13.42 <= henti 13.43; AERO M70: buka 17.58 <= henti 17.61; NSIT M128: isyarat batal pada buka (peraturan kaedah); EPAM M153: isyarat batal pada buka (peraturan kaedah); OLLI M153: isyarat batal pada buka (peraturan kaedah); COST M153: isyarat batal pada buka (peraturan kaedah).
+- Tiada order. Tiada wang sebenar.
