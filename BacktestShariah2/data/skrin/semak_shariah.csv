@@ -93,7 +93,7 @@ ASML,tiada_maklumat,,0,0,1,1
 ASND,tiada_maklumat,,0,0,1,1
 ASO,tiada_maklumat,,0,0,1,1
 ASST,tiada_maklumat,,0,0,1,1
-ASTE,tiada_maklumat,,0,0,1,0
+ASTE,tiada_maklumat,,0,0,1,1
 ASX,tiada_maklumat,,0,0,1,1
 ASYS,tiada_maklumat,,0,0,1,1
 ATEN,tiada_maklumat,,0,0,1,1
@@ -252,7 +252,7 @@ DOCU,tiada_maklumat,,0,0,1,1
 DORM,tiada_maklumat,,0,0,1,1
 DOV,disahkan_etf,SPUS,1,1,1,1
 DOX,tiada_maklumat,,0,0,1,1
-DQ,tiada_maklumat,,0,0,1,0
+DQ,tiada_maklumat,,0,0,1,1
 DRD,tiada_maklumat,,0,0,1,1
 DSGX,tiada_maklumat,,0,0,1,1
 DT,tiada_maklumat,,0,0,1,1
@@ -377,7 +377,7 @@ HLN,tiada_maklumat,,0,0,1,0
 HMH,tiada_maklumat,,0,0,1,1
 HMY,tiada_maklumat,,0,0,1,1
 HNI,tiada_maklumat,,0,0,1,1
-HNRG,tiada_maklumat,,0,0,1,0
+HNRG,tiada_maklumat,,0,0,1,1
 HOFT,tiada_maklumat,,0,0,1,1
 HP,tiada_maklumat,,0,0,1,1
 HPE,sp500_tiada_spus,,0,1,1,1
@@ -915,5 +915,5 @@ ZM,tiada_maklumat,,0,0,1,1
 ZS,tiada_maklumat,,0,0,1,1
 ZTO,tiada_maklumat,,0,0,1,1
 ZUMZ,tiada_maklumat,,0,0,1,1
-ZWS,tiada_maklumat,,0,0,1,0
+ZWS,tiada_maklumat,,0,0,1,1
 ZYME,tiada_maklumat,,0,0,1,1
