@@ -1019,7 +1019,7 @@ AWAY,Amplify Travel Tech ETF,NYSE Arca,1,0,2026-10-27
 AWF,Alliancebernstein Global High Income Fund,NYSE,0,0,2026-10-27
 AWI,Armstrong World Industries Inc Common Stock,NYSE,0,1,2026-10-27
 AWK,"American Water Works Company, Inc. Common Stock",NYSE,0,1,2026-10-27
-AWP,abrdn Global Premier Properties Fund Common Shares of Beneficial Interest,NYSE,0,0,2026-10-27
+AWP,Aberdeen World Property Fund Common Shares of Beneficial Interest,NYSE,0,0,2026-10-27
 AWR,American States Water Company Common Stock,NYSE,0,1,2026-10-27
 AWRE,"Aware, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 AWX,Avalon Holdings Corporation Common Stock,NYSE American,0,1,2026-10-27
@@ -1030,6 +1030,7 @@ AXIL,"AXIL Brands, Inc. Common Stock",NYSE American,0,1,2026-10-27
 AXIN,Axiom Intelligence Acquisition Corp 1 - Class A Ordinary Shares,NASDAQ,0,0,2026-10-27
 AXINR,Axiom Intelligence Acquisition Corp 1 - Right,NASDAQ,0,0,2026-10-27
 AXINU,Axiom Intelligence Acquisition Corp 1 - Units,NASDAQ,0,0,2026-10-27
+AXMVV,"Axiom Solutions International, Inc. - Common Stock When Issued",NASDAQ,0,1,2026-12-29
 AXNX,Axonex AI Group Limited - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 AXON,"Axon Enterprise, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 AXP,American Express Company Common Stock,NYSE,0,1,2026-10-27
@@ -2485,7 +2486,6 @@ COYY,GraniteShares YieldBOOST COIN ETF,NASDAQ,1,0,2026-10-27
 COZX,Tradr 2X Long CORZ Daily ETF,Cboe BZX,1,0,2026-10-27
 CP,Canadian Pacific Kansas City Limited Common Shares,NYSE,0,1,2026-10-27
 CPA,"Copa Holdings, S.A. Class A Common Stock",NYSE,0,1,2026-10-27
-CPAC,Cementos Pacasmayo S.A.A. American Depositary Shares (Each representing five Common Shares),NYSE,0,1,2026-10-27
 CPAG,F/m Compoundr U.S. Aggregate Bond ETF,NASDAQ,1,0,2026-10-27
 CPAI,Counterpoint Quantitative Equity ETF,NYSE,1,0,2026-10-27
 CPAY,"Corpay, Inc. Common Stock",NYSE,0,1,2026-10-27
@@ -2923,7 +2923,6 @@ DECW,AllianzIM U.S. Large Cap Buffer20 Dec ETF,Cboe BZX,1,0,2026-10-27
 DECZ,TrueShares Structured Outcome (December) ETF,Cboe BZX,1,0,2026-10-27
 DEED,First Trust Securitized Plus ETF,NYSE Arca,1,0,2026-10-27
 DEEF,Xtrackers FTSE Developed ex US Multifactor ETF,NYSE Arca,1,0,2026-10-27
-DEEP,Acquirers Small and Micro Deep Value ETF,NYSE Arca,1,0,2026-10-27
 DEFR,Aptus Deferred Income ETF,Cboe BZX,1,0,2026-10-27
 DEFT,"Defi Technologies, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 DEHP,Dimensional Emerging Markets High Profitability ETF,NYSE Arca,1,0,2026-10-27
@@ -4224,6 +4223,7 @@ FLEE,Franklin FTSE Europe ETF,NYSE Arca,1,0,2026-10-27
 FLEL,Leverage Shares 2X Long FLEX Daily ETF,Cboe BZX,1,0,2026-10-27
 FLEU,Franklin FTSE Eurozone ETF,NYSE Arca,1,0,2026-10-27
 FLEX,Flex Ltd. - Ordinary Shares,NASDAQ,0,1,2026-10-27
+FLEXV,Flex Ltd. - Ex Distribution When Issued Ordinary Shares,NASDAQ,0,1,2026-12-29
 FLG,"Flagstar Bank, N.A. Common Stock",NYSE,0,1,2026-10-27
 FLGB,Franklin FTSE United Kingdom ETF,NYSE Arca,1,0,2026-10-27
 FLGR,Franklin FTSE Germany ETF,NYSE Arca,1,0,2026-10-27
@@ -4547,7 +4547,6 @@ FVCB,"FVCBankcorp, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 FVD,First Trust VL Dividend,NYSE Arca,1,0,2026-10-27
 FVN,Future Vision II Acquisition Corporation - Ordinary Shares,NASDAQ,0,0,2026-10-27
 FVNNR,Future Vision II Acquisition Corporation - Right,NASDAQ,0,0,2026-10-27
-FVNNU,Future Vision II Acquisition Corporation - Units,NASDAQ,0,0,2026-10-27
 FVR,"FrontView REIT, Inc. Common Stock",NYSE,0,1,2026-10-27
 FVRR,"Fiverr International Ltd. Ordinary Shares, no par value",NYSE,0,1,2026-10-27
 FWAC,Futurewave Acquisition Corporation - Ordinary Shares,NASDAQ,0,0,2026-10-27
@@ -7587,6 +7586,7 @@ MTUS,Metallus Inc. Common Shares,NYSE,0,1,2026-10-27
 MTVA,MetaVia Inc.  - Common Stock,NASDAQ,0,1,2026-10-27
 MTW,"Manitowoc Company, Inc. (The) Common Stock",NYSE,0,1,2026-10-27
 MTX,Minerals Technologies Inc. Common Stock,NYSE,0,1,2026-10-27
+MTXL,"Eos SENOLYTIX, Inc.  - Common Stock",NASDAQ,0,1,2026-12-29
 MTZ,"MasTec, Inc. Common Stock",NYSE,0,1,2026-10-27
 MU,"Micron Technology, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 MUA,"Blackrock MuniAssets Fund, Inc Common Stock",NYSE,0,0,2026-10-27
@@ -8181,7 +8181,6 @@ NXDT,NexPoint Diversified Real Estate Trust Common Stock,NYSE,0,1,2026-10-27
 NXE,Nexgen Energy Ltd. Common Shares,NYSE,0,1,2026-10-27
 NXG,NXG NextGen Infrastructure Income Fund Common Shares of Beneficial Interest,NYSE,0,0,2026-10-27
 NXGL,"NexGel, Inc - Common Stock",NASDAQ,0,1,2026-10-27
-NXGLW,"NexGel, Inc - Warrant",NASDAQ,0,0,2026-10-27
 NXH,"Neighborhood Intelligence, Inc.  - Common Stock",NASDAQ,0,1,2026-10-27
 NXL,"Nexalin Technology, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 NXP,Nuveen Select Tax Free Income Portfolio Common Stock,NYSE,0,1,2026-10-27
@@ -9179,7 +9178,6 @@ PUBM,"PubMatic, Inc. - Class A Common Stock",NASDAQ,0,1,2026-10-27
 PUI,Invesco Dorsey Wright Utilities Momentum ETF,NASDAQ,1,0,2026-10-27
 PUK,Prudential Public Limited Company Common Stock,NYSE,0,1,2026-10-27
 PUL,GraniteShares 2x Long P Daily ETF,NASDAQ,1,0,2026-10-27
-PULM,"Pulmatrix, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 PULS,PGIM Ultra Short Bond ETF,NYSE Arca,1,0,2026-10-27
 PUMP,ProPetro Holding Corp. Common Stock,NYSE,0,1,2026-10-27
 PUR,Defiance Daily Target 2X Long PURR ETF,NASDAQ,1,0,2026-10-27
@@ -11722,7 +11720,6 @@ UPBD,"Upbound Group, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 UPC,Universe Pharmaceuticals Inc - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 UPGD,Invesco Bloomberg Analyst Rating Improvers ETF,NYSE Arca,1,0,2026-10-27
 UPGR,Xtrackers US Green Infrastructure Select Equity ETF,NASDAQ,1,0,2026-10-27
-UPLD,"Upland Software, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 UPLT,ProShares Ultra Platinum K-1 Free ETF,NYSE Arca,1,0,2026-10-27
 UPRO,ProShares UltraPro S&P 500,NYSE Arca,1,0,2026-10-27
 UPS,"United Parcel Service, Inc. Common Stock",NYSE,0,1,2026-10-27
@@ -12637,7 +12634,7 @@ XRMI,Global X S&P 500 Risk Managed Income ETF,NYSE Arca,1,0,2026-10-27
 XRN,Chiron Real Estate Inc. Common Stock,NYSE,0,1,2026-10-27
 XRP,Bitwise XRP ETF,NYSE Arca,1,0,2026-10-27
 XRPC,Canary XRP ETF,NASDAQ,1,0,2026-10-27
-XRPI,Volatility Shares Trust XRP ETF,NASDAQ,1,0,2026-10-27
+XRPI,XRP ETF,NASDAQ,1,0,2026-10-27
 XRPM,Amplify XRP 3% Monthly Option Income ETF,Cboe BZX,1,0,2026-10-27
 XRPN,Evernorth Holdings Inc. - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 XRPNW,Evernorth Holdings Inc. - Warrants,NASDAQ,0,0,2026-10-27
