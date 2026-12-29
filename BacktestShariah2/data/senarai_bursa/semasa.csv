@@ -526,6 +526,7 @@ AMBO,Ambow Education Holding Ltd. American Depository Shares (each representing 
 AMBP,Ardagh Metal Packaging S.A. Ordinary Shares,NYSE,0,1,2026-10-27
 AMBQ,"Ambiq Micro, Inc. Common Stock",NYSE,0,1,2026-10-27
 AMBR,Amber International Holding Limited - American Depositary Shares,NASDAQ,0,1,2026-10-27
+AMBX,"Ambros Therapeutics, Inc.  - Common Stock",NASDAQ,0,1,2026-12-29
 AMC,"AMC Entertainment Holdings, Inc. Class A Common Stock",NYSE,0,1,2026-10-27
 AMCI,AMC Robotics Corporation - Common Stock,NASDAQ,0,1,2026-10-27
 AMCR,Amcor plc Ordinary Shares,NYSE,0,1,2026-10-27
@@ -1964,6 +1965,7 @@ CBAN,"Colony Bankcorp, Inc. Common Stock",NYSE,0,1,2026-10-27
 CBAT,CBAK Energy Technology Limited - Ordinary Shares,NASDAQ,0,1,2026-10-27
 CBC,"Central Bancompany, Inc. - Class A Common Stock",NASDAQ,0,1,2026-10-27
 CBFV,"CB Financial Services, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
+CBIF,Manning & Napier Callodine BDC Income ETF,NYSE Arca,1,0,2026-12-29
 CBIL,Corgi 3-12 Month T-Bill ETF,Cboe BZX,1,0,2026-10-27
 CBIO,"Crescent Biopharma, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 CBK,"Commercial Bancgroup, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
@@ -3473,6 +3475,8 @@ EHY,Amplify Ethereum Max Income Covered Call ETF,Cboe BZX,1,0,2026-10-27
 EIC,Eagle Point Income Company Common Shares of Beneficial Interest,NYSE,0,0,2026-10-27
 EIDO,iShares MSCI Indonesia ETF,NYSE Arca,1,0,2026-10-27
 EIG,Employers Holdings Inc Common Stock,NYSE,0,1,2026-10-27
+EIGQ,"EigenQ Holdings, Inc. - Common Stock",NASDAQ,0,1,2026-12-29
+EIGQW,"EigenQ Holdings, Inc. - Warrants",NASDAQ,0,0,2026-12-29
 EIIA,Eagle Point Institutional Income Fund 8.125% Series A Term Preferred Shares Due 2029,NYSE,0,0,2026-10-27
 EIKN,"Eikon Therapeutics, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 EIM,"Eaton Vance Municipal Bond Fund Common Shares of Beneficial Interest, $.01 par value",NYSE American,0,0,2026-10-27
@@ -3934,7 +3938,6 @@ FBIZ,"First Business Financial Services, Inc. - Common Stock",NASDAQ,0,1,2026-10
 FBK,FB Financial Corporation Common Stock,NYSE,0,1,2026-10-27
 FBL,GraniteShares 2x Long META Daily ETF,NASDAQ,1,0,2026-10-27
 FBLA,"FB Bancorp, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
-FBLG,"FibroBiologics, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 FBLL,Football Manager SPAC Inc. - Class A ordinary shares,NASDAQ,0,1,2026-12-15
 FBLLU,Football Manager SPAC Inc. - Units,NASDAQ,0,0,2026-12-05
 FBLLW,Football Manager SPAC Inc. - Warrants,NASDAQ,0,0,2026-12-15
@@ -5356,7 +5359,6 @@ HOV,"Hovnanian Enterprises, Inc. Class A Common Stock",NYSE,0,1,2026-10-27
 HOVNP,Hovnanian Enterprises Inc - Depositary Share representing 1/1000th of 7.625% Series A Preferred Stock,NASDAQ,0,0,2026-10-27
 HOVR,New Horizon Aircraft Ltd. - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 HOVRW,New Horizon Aircraft Ltd. - Warrant,NASDAQ,0,0,2026-10-27
-HOWL,"Werewolf Therapeutics, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 HOYY,GraniteShares YieldBOOST HOOD ETF,NASDAQ,1,0,2026-10-27
 HP,"Helmerich & Payne, Inc. Common Stock",NYSE,0,1,2026-10-27
 HPAI,Helport AI Limited - Ordinary Shares,NASDAQ,0,1,2026-10-27
@@ -5405,7 +5407,6 @@ HSY,The Hershey Company Common Stock,NYSE,0,1,2026-10-27
 HTAB,Hartford Schroders Tax-Aware Bond ETF,NYSE Arca,1,0,2026-10-27
 HTAX,Nomura National High-Yield Municipal Bond ETF,NYSE Arca,1,0,2026-10-27
 HTB,"HomeTrust Bancshares, Inc. Common Stock",NYSE,0,1,2026-10-27
-HTCO,High-Trend International Group - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 HTCR,"Heartcore Enterprises, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 HTD,John Hancock Tax Advantaged Dividend Income Fund Common Shares of Beneficial Interest,NYSE,0,0,2026-10-27
 HTEC,ROBO Global Healthcare Technology and Innovation ETF,NYSE Arca,1,0,2026-10-27
@@ -5414,6 +5415,7 @@ HTFL,"Heartflow, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 HTGC,"Hercules Capital, Inc. Common Stock",NYSE,0,1,2026-10-27
 HTH,Hilltop Holdings Inc.,NYSE,0,1,2026-10-27
 HTHT,H World Group Limited - American Depositary Shares,NASDAQ,0,1,2026-10-27
+HTI,High-Trend International Group - Class A Ordinary Shares,NASDAQ,0,1,2026-12-29
 HTLD,"Heartland Express, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 HTLM,HomesToLife Ltd - Ordinary Shares,NASDAQ,0,1,2026-10-27
 HTO,H2O America  - Common Stock,NASDAQ,0,1,2026-10-27
@@ -6401,6 +6403,7 @@ KBON,Karbon Capital Partners Corp. - Class A Ordinary Shares,NASDAQ,0,1,2026-10-
 KBONU,Karbon Capital Partners Corp. - Units,NASDAQ,0,0,2026-10-27
 KBONW,Karbon Capital Partners Corp. - Warrant,NASDAQ,0,0,2026-10-27
 KBR,"KBR, Inc. Common Stock",NYSE,0,1,2026-10-27
+KBR.V,"KBR, Inc. Common Stock When-Issued",NYSE,0,1,2026-12-29
 KBSX,FST Corp. - Ordinary Shares,NASDAQ,0,1,2026-10-27
 KBTY,Guinness Atkinson K-Beauty ETF,NYSE Arca,1,0,2026-11-12
 KBUF,KraneShares 90% KWEB Defined Outcome January 2027 ETF,NYSE Arca,1,0,2026-10-27
@@ -9833,7 +9836,6 @@ RSVR,"Reservoir Media, Inc.. - Common Stock",NASDAQ,0,1,2026-10-27
 RTAC,Renatus Tactical Acquisition Corp I - Class A Ordinary Shares,NASDAQ,0,0,2026-10-27
 RTACU,Renatus Tactical Acquisition Corp I - Unit,NASDAQ,0,0,2026-10-27
 RTACW,Renatus Tactical Acquisition Corp I - Warrant,NASDAQ,0,0,2026-10-27
-RTAI,Rareview Tax Advantaged Income ETF,Cboe BZX,1,0,2026-10-27
 RTB,"RTB Digital, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 RTH,VanEck Retail ETF,NASDAQ,1,0,2026-10-27
 RTHY,F/m Long-Term Treasury Inflation-Protected Security (TIPS) ETF,NASDAQ,1,0,2026-10-27
@@ -9869,7 +9871,6 @@ RVTY,"Revvity, Inc. Common Stock",NYSE,0,1,2026-10-27
 RW,Rainwater Equity ETF,NASDAQ,1,0,2026-12-19
 RWAY,Runway Growth Finance Corp. - Common Stock,NASDAQ,0,1,2026-10-27
 RWAYI,Runway Growth Finance Corp. - 7.25% Notes due 2031,NASDAQ,0,0,2026-10-27
-RWAYL,Runway Growth Finance Corp. - 7.50% Notes due 2027,NASDAQ,0,0,2026-10-27
 RWAYM,Runway Growth Finance Corp. - 7.75% Notes Due 2031,NASDAQ,0,0,2026-10-27
 RWEM,Rayliant Wilshire NxtGen Emerging Markets Equity ETF,NYSE Arca,1,0,2026-10-27
 RWIN,Rayliant NxtGen Multifactor International Equity ETF,NASDAQ,1,0,2026-10-27
@@ -10353,7 +10354,7 @@ SKYX,SKYX Platforms Corp. - Common Stock,NASDAQ,0,1,2026-10-27
 SKYY,First Trust Cloud Computing ETF,NASDAQ,1,0,2026-10-27
 SLAB,"Silicon Laboratories, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 SLB,SLB Limited Common Shares,NYSE,0,1,2026-10-27
-SLBT,SL Science Holding Limited - Ordinary Shares,NASDAQ,0,1,2026-10-27
+SLBT,SL Science Holding Limited - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 SLDB,Solid Biosciences Inc. - Common Stock,NASDAQ,0,1,2026-10-27
 SLDE,"Slide Insurance Holdings, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 SLDP,"Solid Power, Inc. - Class A Common Stock",NASDAQ,0,1,2026-10-27
@@ -10370,7 +10371,6 @@ SLMBP,"SLM Corporation - Floating Rate Non-Cumulative Preferred Stock, Series B"
 SLMT,Solmate Infrastructure Public Limited Company - Class B Ordinary Shares,NASDAQ,0,1,2026-10-27
 SLN,Silence Therapeutics Plc - American Depository Share,NASDAQ,0,1,2026-10-27
 SLND,"Southland Holdings, Inc. Common Stock",NYSE American,0,1,2026-10-27
-SLND.W,"Southland Holdings, Inc. Warrants",NYSE American,0,0,2026-10-27
 SLNG,"Stabilis Solutions, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 SLNH,"Soluna Holdings, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 SLNHP,"Soluna Holdings, Inc. - 9.0% Series A Cumulative Perpetual Preferred Stock",NASDAQ,0,0,2026-10-27
@@ -10461,7 +10461,6 @@ SMST,Defiance Daily Target 2x Short MSTR ETF,NASDAQ,1,0,2026-10-27
 SMTC,Semtech Corporation - Common Stock,NASDAQ,0,1,2026-10-27
 SMTG,Leverage Shares 2X Long SMTC Daily ETF,Cboe BZX,1,0,2026-10-27
 SMTH,ALPS Smith Core Plus Bond ETF,NYSE Arca,1,0,2026-10-27
-SMTI,Sanara MedTech Inc. - Common Stock,NASDAQ,0,1,2026-10-27
 SMTJ,Synera Funds Takumi+ ETF,NYSE Arca,1,0,2026-10-27
 SMTK,"SmartKem, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 SMU,Tradr 2X Long SMR Daily ETF,Cboe BZX,1,0,2026-10-27
@@ -10595,6 +10594,7 @@ SPCX,Space Exploration Technologies Corp. - Class A Common Stock,NASDAQ,0,1,2026
 SPD,Simplify US Equity PLUS Downside Convexity ETF,NYSE Arca,1,0,2026-10-27
 SPDF,Defender Risk Adaptive 500 ETF,Cboe BZX,1,0,2026-10-27
 SPDG,State Street SPDR Portfolio S&P Sector Neutral Dividend ETF,NYSE Arca,1,0,2026-10-27
+SPDI,SP Funds Equity Income ETF,NYSE Arca,1,0,2026-12-29
 SPDN,Direxion Daily S&P 500 Bear 1X ETF,NYSE Arca,1,0,2026-10-27
 SPDV,AAM S&P 500 High Dividend Value ETF,NYSE Arca,1,0,2026-10-27
 SPDW,State Street SPDR Portfolio Developed World ex-US ETF,NYSE Arca,1,0,2026-10-27
@@ -10658,6 +10658,7 @@ SPTS,State Street SPDR Portfolio Short Term Treasury Index ETF,NYSE Arca,1,0,202
 SPTU,State Street SPDR Portfolio Ultra Short T-Bill Index ETF,NYSE Arca,1,0,2026-10-27
 SPTX,"Seaport Therapeutics, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 SPUC,Simplify US Equity Income ETF,NYSE Arca,1,0,2026-10-27
+SPUR,SP Funds S&P U.S. Small Cap ETF,NYSE Arca,1,0,2026-12-29
 SPUS,SP Funds S&P 500 Sharia Industry Exclusions ETF,NYSE Arca,1,0,2026-10-27
 SPUT,Innovator Equity Premium Income - Daily PutWrite ETF,NYSE Arca,1,0,2026-10-27
 SPUU,Direxion Daily S&P 500 Bull 2X ETF,NYSE Arca,1,0,2026-10-27
@@ -10868,9 +10869,6 @@ SUSL,iShares ESG MSCI USA Leaders ETF,NASDAQ,1,0,2026-10-27
 SUZ,Suzano S.A. American Depositary Shares (each representing One Ordinary Share),NYSE,0,1,2026-10-27
 SVA,"Sinovac Biotech, Ltd. - Ordinary Shares (Antigua/Barbudo)",NASDAQ,0,1,2026-10-27
 SVAL,iShares US Small Cap Value Factor ETF,Cboe BZX,1,0,2026-10-27
-SVAQ,Silicon Valley Acquisition Corp. - Class A Ordinary Shares,NASDAQ,0,0,2026-10-27
-SVAQU,Silicon Valley Acquisition Corp. - Units,NASDAQ,0,0,2026-10-27
-SVAQW,Silicon Valley Acquisition Corp. - Warrants,NASDAQ,0,0,2026-10-27
 SVC,Service Properties Trust - Common Shares of Beneficial Interest,NASDAQ,0,0,2026-10-27
 SVCC,Stellar V Capital Corp. - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 SVCCU,Stellar V Capital Corp. - Unit,NASDAQ,0,0,2026-10-27
@@ -11592,6 +11590,7 @@ TYLG,Global X Information Technology Covered Call & Growth ETF,NYSE Arca,1,0,202
 TYO,Direxion Daily 10-Yr Treasury Bear 3x Shrs,NYSE Arca,1,0,2026-10-27
 TYRA,"Tyra Biosciences, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 TZA,Direxion Small Cap Bear 3X ETF,NYSE Arca,1,0,2026-10-27
+TZIC.V,"Trinzic, Inc. Common Stock When-Issued",NYSE,0,1,2026-12-29
 TZOO,Travelzoo - Common Stock,NASDAQ,0,1,2026-10-27
 U,Unity Software Inc. Common Stock,NYSE,0,1,2026-10-27
 UA,"Under Armour, Inc. Class C Common Stock",NYSE,0,1,2026-10-27
@@ -12098,7 +12097,6 @@ VRDN,"Viridian Therapeutics, Inc.  - Common Stock",NASDAQ,0,1,2026-10-27
 VREX,Varex Imaging Corporation - Common Stock,NASDAQ,0,1,2026-10-27
 VRIG,Invesco Variable Rate Investment Grade ETF,NASDAQ,1,0,2026-10-27
 VRM,"Vroom, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
-VRNS,"Varonis Systems, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 VRP,Invesco Variable Rate Preferred ETF,NYSE Arca,1,0,2026-10-27
 VRRM,Verra Mobility Corporation - Class A Common Stock,NASDAQ,0,1,2026-10-27
 VRSA,Versa Bancorp - Common Stock,NASDAQ,0,1,2026-11-17

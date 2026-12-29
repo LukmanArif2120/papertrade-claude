@@ -13632,3 +13632,24 @@ tarikh,simbol,peristiwa,nama,bursa,etf,biasa
 2026-12-29,UPLD,buang,"Upland Software, Inc. - Common Stock",NASDAQ,0,1
 2026-12-29,AWP,tukar_nama,Aberdeen World Property Fund Common Shares of Beneficial Interest,NYSE,0,0
 2026-12-29,XRPI,tukar_nama,XRP ETF,NASDAQ,1,0
+2026-12-29,AMBX,tambah,"Ambros Therapeutics, Inc.  - Common Stock",NASDAQ,0,1
+2026-12-29,CBIF,tambah,Manning & Napier Callodine BDC Income ETF,NYSE Arca,1,0
+2026-12-29,EIGQ,tambah,"EigenQ Holdings, Inc. - Common Stock",NASDAQ,0,1
+2026-12-29,EIGQW,tambah,"EigenQ Holdings, Inc. - Warrants",NASDAQ,0,0
+2026-12-29,HTI,tambah,High-Trend International Group - Class A Ordinary Shares,NASDAQ,0,1
+2026-12-29,KBR.V,tambah,"KBR, Inc. Common Stock When-Issued",NYSE,0,1
+2026-12-29,SPDI,tambah,SP Funds Equity Income ETF,NYSE Arca,1,0
+2026-12-29,SPUR,tambah,SP Funds S&P U.S. Small Cap ETF,NYSE Arca,1,0
+2026-12-29,TZIC.V,tambah,"Trinzic, Inc. Common Stock When-Issued",NYSE,0,1
+2026-12-29,FBLG,buang,"FibroBiologics, Inc. - Common Stock",NASDAQ,0,1
+2026-12-29,HOWL,buang,"Werewolf Therapeutics, Inc. - Common Stock",NASDAQ,0,1
+2026-12-29,HTCO,buang,High-Trend International Group - Class A Ordinary Shares,NASDAQ,0,1
+2026-12-29,RTAI,buang,Rareview Tax Advantaged Income ETF,Cboe BZX,1,0
+2026-12-29,RWAYL,buang,Runway Growth Finance Corp. - 7.50% Notes due 2027,NASDAQ,0,0
+2026-12-29,SLND.W,buang,"Southland Holdings, Inc. Warrants",NYSE American,0,0
+2026-12-29,SMTI,buang,Sanara MedTech Inc. - Common Stock,NASDAQ,0,1
+2026-12-29,SVAQ,buang,Silicon Valley Acquisition Corp. - Class A Ordinary Shares,NASDAQ,0,0
+2026-12-29,SVAQU,buang,Silicon Valley Acquisition Corp. - Units,NASDAQ,0,0
+2026-12-29,SVAQW,buang,Silicon Valley Acquisition Corp. - Warrants,NASDAQ,0,0
+2026-12-29,VRNS,buang,"Varonis Systems, Inc. - Common Stock",NASDAQ,0,1
+2026-12-29,SLBT,tukar_nama,SL Science Holding Limited - Class A Ordinary Shares,NASDAQ,0,1
