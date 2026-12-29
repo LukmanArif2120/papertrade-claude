@@ -1,17 +1,17 @@
 # CANTAS — calon berhenti direkod (label maklumat bulanan; bukan tindakan)
 
-Dijana 2026-12-29 07:42 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga 2026-12-28. Pradaftar `standard/SPEC_CANTAS.md`. **Tiada Lejar atau kad skor diubah**; cantas sebenar = keputusan pengguna dalam `koordinator/keputusan.csv`.
+Dijana 2026-12-29 11:24 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga 2026-12-28. Pradaftar `standard/SPEC_CANTAS.md`. **Tiada Lejar atau kad skor diubah**; cantas sebenar = keputusan pengguna dalam `koordinator/keputusan.csv`.
 
 > **Status keputusan (kad skor, harga 2026-12-28):** TERBUKTI 0 · CALON 0 · BELUM CUKUP 124 · GAGAL 106 · NEGATIF 0. Rejim QQQ ON sejak 2026-12-24. Hanya **TERBUKTI** layak untuk wang sebenar (`laporan/KAD_SKOR.md`); nombor dalam laporan ini BUKAN keputusan dan tidak boleh dibaca sebagai pangkat untuk wang sebenar.
 
-**Calon cantas: 112 daripada 230 kaedah.** Dicadangkan untuk keputusan (calon ≥ 2 bulan berturut): **16** — `M46`, `M35`, `M23`, `M49`, `M29`, `M18`, `M08`, `M127`, `M14`, `M102`, `M70`, `M159`, `M20`, `M19`, `M76`, `M123`.
+**Calon cantas: 112 daripada 230 kaedah.** Dicadangkan untuk keputusan (calon ≥ 2 bulan berturut): **16** — `M46`, `M35`, `M23`, `M49`, `M29`, `M18`, `M08`, `M127`, `M14`, `M102`, `M70`, `M159`, `M20`, `M76`, `M19`, `M123`.
 
 | Peraturan | Bilangan |
 |---|---|
 | C1 | 13 |
 | C2 | 106 |
 | C3 | 0 |
-| C4 | 104 |
+| C4 | 106 |
 | C5 | 0 |
 
 | Kaedah | Status kad | Peraturan | Sebab | Bulan berturut |
@@ -35,9 +35,9 @@ Dijana 2026-12-29 07:42 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga
 | `M02` MACD + SMA200 | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M106` DMI Wilder | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M116` 2/20 EMA Breakout (Landry) | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
-| `M119` 180 Bullish (Cooper) | GAGAL | C2 | pantau BERSARA | 1 |
+| `M119` 180 Bullish (Cooper) | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M12` Parabolic SAR | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
-| `M124` 'Last' Stochastic Technique (C | GAGAL | C2 | pantau BERSARA | 1 |
+| `M124` 'Last' Stochastic Technique (C | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M13` Garis Trend Action/Safety Line | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M139` 均线首次粘合向上发散 (MA berhimpun kali  | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M148` Natural Number Method | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
