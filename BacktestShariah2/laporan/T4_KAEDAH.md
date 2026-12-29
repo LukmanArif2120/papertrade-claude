@@ -1,35 +1,35 @@
 # Lorong T4 satu-kaedah (jejak hadapan; rekod sahaja)
 
-Dijana 2026-12-26 16:28 UTC oleh `standard/portfolio_t4.py` (Actions `analisis.yml`). Tiada order, tiada wang sebenar. Jangan ubah secara manual.
+Dijana 2026-12-29 07:42 UTC oleh `standard/portfolio_t4.py` (Actions `analisis.yml`). Tiada order, tiada wang sebenar. Jangan ubah secara manual.
 
 > **Status keputusan (kad skor, harga 2026-12-24):** TERBUKTI 0 · CALON 0 · BELUM CUKUP 125 · GAGAL 104 · NEGATIF 0. Rejim QQQ ON sejak 2026-12-24. Hanya **TERBUKTI** layak untuk wang sebenar (`laporan/KAD_SKOR.md`); nombor dalam laporan ini BUKAN keputusan dan tidak boleh dibaca sebagai pangkat untuk wang sebenar.
 
-Sesi terakhir 2026-12-24. **229 kaedah**, setiap satu dua lorong (L1 = keluar kaedah, L2 = Chandelier 4xATR14). Kawalan: 20 cabutan rawak 10 slot atas seluruh kolam Lejar, diasas semula pada tarikh mula setiap lorong. Penanda aras: SPUS, asas buka sesi pertama.
+Sesi terakhir 2026-12-28. **230 kaedah**, setiap satu dua lorong (L1 = keluar kaedah, L2 = Chandelier 4xATR14). Kawalan: 20 cabutan rawak 10 slot atas seluruh kolam Lejar, diasas semula pada tarikh mula setiap lorong. Penanda aras: SPUS, asas buka sesi pertama.
 
 ## Gate G6 (dikunci dalam `standard/kad_skor.py`)
 
 Lorong L1 mesti (pindaan 7 Nov 2026): sesi >= 126; pulangan > 0; pulangan pada MDD -10% > SPUS pada MDD sama; nisbah pulangan/|MDD| > maksimum jalur rawak. 
-**0 lulus.** Lorong paling lama ada 49 sesi; G6 tidak boleh lulus sebelum 126 sesi (anggaran 2027-04-12).
+**0 lulus.** Lorong paling lama ada 50 sesi; G6 tidak boleh lulus sebelum 126 sesi (anggaran 2027-04-13).
 
 ## 15 lorong L1 teratas ikut pulangan (BUKAN pangkat: semuanya BELUM CUKUP sehingga G6 dinilai)
 
 | Kaedah | Mula | Sesi | Pul % | MDD % | Berat utk MDD -10% | Pul pada MDD -10% | SPUS pada MDD -10% | Nisbah pul/MDD | Maks jalur | T4 70/30 % |
 |---|---|---|---|---|---|---|---|---|---|---|
-| `M13` | 2026-10-16 | 49 | +13.40 | -6.63 | 1.00 | +13.40 | -5.29 | 2.02 | 1.48 | -1.82 |
-| `M10` | 2026-10-16 | 49 | +11.24 | -6.70 | 1.00 | +11.24 | -5.29 | 1.68 | 1.48 | -2.37 |
-| `M48` | 2026-10-16 | 49 | +11.08 | -5.73 | 1.00 | +11.08 | -5.29 | 1.93 | 1.48 | -2.36 |
-| `N42X14` | 2026-11-04 | 36 | +8.62 | -12.30 | 0.81 | +7.00 | -4.41 | 0.70 | 0.53 | -1.59 |
-| `N45X16` | 2026-11-04 | 36 | +8.17 | -8.36 | 1.00 | +8.17 | -4.41 | 0.98 | 0.53 | -1.75 |
-| `M146` | 2026-10-16 | 49 | +7.64 | -7.02 | 1.00 | +7.64 | -5.29 | 1.09 | 1.48 | -3.38 |
-| `M158` | 2026-10-16 | 49 | +7.15 | -10.78 | 0.93 | +6.63 | -5.29 | 0.66 | 1.48 | -3.55 |
-| `M25` | 2026-10-16 | 49 | +6.41 | -7.99 | 1.00 | +6.41 | -5.29 | 0.80 | 1.48 | -3.74 |
-| `M137` | 2026-10-16 | 49 | +6.31 | -6.51 | 1.00 | +6.31 | -5.29 | 0.97 | 1.48 | -3.74 |
-| `M33` | 2026-10-16 | 49 | +6.26 | -7.28 | 1.00 | +6.26 | -5.29 | 0.86 | 1.48 | -3.75 |
-| `N204X36` | 2026-11-20 | 24 | +6.05 | -7.03 | 1.00 | +6.05 | +1.97 | 0.86 | 1.29 | +3.19 |
-| `N124X15` | 2026-11-04 | 36 | +6.01 | -13.66 | 0.73 | +4.40 | -4.41 | 0.44 | 0.53 | -2.37 |
-| `M151` | 2026-10-16 | 49 | +5.74 | -5.48 | 1.00 | +5.74 | -5.29 | 1.05 | 1.48 | -3.91 |
-| `M46` | 2026-10-16 | 49 | +5.36 | -4.93 | 1.00 | +5.36 | -5.29 | 1.09 | 1.48 | -4.00 |
-| `M160` | 2026-10-16 | 49 | +5.23 | -6.65 | 1.00 | +5.23 | -5.29 | 0.79 | 1.48 | -4.05 |
+| `M13` | 2026-10-16 | 50 | +13.06 | -6.63 | 1.00 | +13.06 | -5.29 | 1.97 | 1.40 | -1.91 |
+| `M10` | 2026-10-16 | 50 | +11.01 | -6.70 | 1.00 | +11.01 | -5.29 | 1.64 | 1.40 | -2.43 |
+| `M48` | 2026-10-16 | 50 | +10.17 | -5.73 | 1.00 | +10.17 | -5.29 | 1.77 | 1.40 | -2.61 |
+| `N45X16` | 2026-11-04 | 37 | +8.27 | -8.36 | 1.00 | +8.27 | -4.41 | 0.99 | 0.49 | -1.72 |
+| `M146` | 2026-10-16 | 50 | +7.69 | -7.02 | 1.00 | +7.69 | -5.29 | 1.09 | 1.40 | -3.36 |
+| `N42X14` | 2026-11-04 | 37 | +7.45 | -12.30 | 0.81 | +6.05 | -4.41 | 0.61 | 0.49 | -1.94 |
+| `M25` | 2026-10-16 | 50 | +6.74 | -7.99 | 1.00 | +6.74 | -5.29 | 0.84 | 1.40 | -3.64 |
+| `M137` | 2026-10-16 | 50 | +6.66 | -6.51 | 1.00 | +6.66 | -5.29 | 1.02 | 1.40 | -3.64 |
+| `M158` | 2026-10-16 | 50 | +6.26 | -10.78 | 0.93 | +5.81 | -5.29 | 0.58 | 1.40 | -3.80 |
+| `M33` | 2026-10-16 | 50 | +5.98 | -7.28 | 1.00 | +5.98 | -5.29 | 0.82 | 1.40 | -3.82 |
+| `N204X36` | 2026-11-20 | 25 | +5.66 | -7.03 | 1.00 | +5.66 | +1.97 | 0.81 | 1.28 | +3.07 |
+| `N124X15` | 2026-11-04 | 37 | +5.62 | -13.66 | 0.73 | +4.12 | -4.41 | 0.41 | 0.49 | -2.49 |
+| `M46` | 2026-10-16 | 50 | +5.53 | -4.93 | 1.00 | +5.53 | -5.29 | 1.12 | 1.40 | -3.95 |
+| `M151` | 2026-10-16 | 50 | +5.50 | -5.48 | 1.00 | +5.50 | -5.29 | 1.00 | 1.40 | -3.97 |
+| `M159` | 2026-10-16 | 50 | +5.18 | -10.95 | 0.91 | +4.73 | -5.29 | 0.47 | 1.40 | -3.94 |
 
 ## Cara membaca
 

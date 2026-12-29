@@ -1,50 +1,50 @@
 # Kad skor keputusan (satu jawapan)
 
-Dijana 2026-12-26 oleh `standard/kad_skor.py` (Actions `analisis.yml`). Gate: `standard/SPEC_KAD_SKOR.md` (pradaftar 2026-11-06; pindaan 2026-11-07). Rekod analisis sahaja: tiada order, tiada wang sebenar.
+Dijana 2026-12-29 oleh `standard/kad_skor.py` (Actions `analisis.yml`). Gate: `standard/SPEC_KAD_SKOR.md` (pradaftar 2026-11-06; pindaan 2026-11-07). Rekod analisis sahaja: tiada order, tiada wang sebenar.
 
-## Tiada kaedah lulus. Kematangan paling awal ~2027-04-14 dan ≥ 10 hari beli dalam setiap rejim (kini ON 1, OFF 48; bergantung pasaran); portfolio lawan SPUS pada MDD -10% ~2027-04-12
+## Tiada kaedah lulus. Kematangan paling awal ~2027-04-23 dan ≥ 10 hari beli dalam setiap rejim (kini ON 2, OFF 48; bergantung pasaran); portfolio lawan SPUS pada MDD -10% ~2027-04-13
 
 **Tindakan hari ini:** JANGAN guna wang sebenar: tiada kaedah TERBUKTI. Papertrade C dan Lejar terus mengumpul data.
 
-Penyebut: **92,358 posisi LANGSUNG** Lejar Penuh lorong 1 merentas 229 kaedah, 49 hari beli (rejim ON 1, OFF 48); 36,141 posisi isian bina semula dan 194 posisi dengan data harga dikuarantin tidak dikira (Mxx sejak isyarat 2026-10-15, Nxx/GB sejak 2026-11-03). Harga pada tutup 2026-12-24.
+Penyebut: **94,634 posisi LANGSUNG** Lejar Penuh lorong 1 merentas 230 kaedah, 50 hari beli (rejim ON 2, OFF 48); 36,141 posisi isian bina semula dan 194 posisi dengan data harga dikuarantin tidak dikira (Mxx sejak isyarat 2026-10-15, Nxx/GB sejak 2026-11-03). Harga pada tutup 2026-12-28.
 
 | Status | Bilangan |
 |---|---|
 | NEGATIF | 0 |
-| GAGAL | 104 |
-| BELUM CUKUP | 125 |
+| GAGAL | 106 |
+| BELUM CUKUP | 124 |
 | CALON | 0 |
 | TERBUKTI | 0 |
 
 ## Bila keputusan boleh dibuat
 
-- **G1 kematangan:** ≥ 128 hari beli langsung (ada 49) **dan** ≥ 10 dalam rejim ON (ada 1) **dan** ≥ 10 dalam rejim OFF (ada 48). Rejim ON = QQQ > SMA50 dan SMA10 > SMA20. Paling awal ~2027-04-14 jika rejim ON muncul cukup lama; jika pasaran kekal OFF, G1 menunggu.
-- **G6 portfolio:** 126 sesi lorong T4 (paling lama 49); ~2027-04-12. Dibanding dengan SPUS **pada MDD -10%** (toleransi anda), bukan pada MDD SPUS penuh.
+- **G1 kematangan:** ≥ 134 hari beli langsung (ada 50) **dan** ≥ 10 dalam rejim ON (ada 2) **dan** ≥ 10 dalam rejim OFF (ada 48). Rejim ON = QQQ > SMA50 dan SMA10 > SMA20. Paling awal ~2027-04-23 jika rejim ON muncul cukup lama; jika pasaran kekal OFF, G1 menunggu.
+- **G6 portfolio:** 126 sesi lorong T4 (paling lama 50); ~2027-04-13. Dibanding dengan SPUS **pada MDD -10%** (toleransi anda), bukan pada MDD SPUS penuh.
 
 ## 20 kaedah teratas ikut lift masuk (calon, BUKAN pangkat sehingga status berubah)
 
 | Kaedah | Status | Posisi / tutup | Hari beli (ON/OFF) | Jangkaan % | Jika henti tergelincir % | Buku harian % [95%] | Lift masuk | Menang % | Payoff | tanpa5 | Hari-0 | T4 sesi | T4 pada MDD -10% vs SPUS |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| `M143` 장대양봉 이후 눌림목 / 5일선 매매 (Undur  | BELUM CUKUP | 37 / 29 | 21 (0/21) | -1.52 | -1.65 | -0.191 [-0.684, +0.302] | +3.55 | 43 | 0.87 | -2.98 | 0 | 48 | +1.80 vs -4.84 |
-| `N53X36` Supertrend + ADX>25 → keluar | GAGAL | 219 / 145 | 34 (0/34) | -0.48 | -0.48 | +0.045 [-0.296, +0.386] | +3.06 | 36 | 1.57 | -2.74 | 0 | 36 | -3.58 vs -4.41 |
-| `M146` 3-Bar Momentum Pattern | BELUM CUKUP | 111 / 78 | 34 (1/33) | +0.05 | -0.43 | +0.112 [-0.209, +0.432] | +2.85 | 31 | 2.30 | -1.72 | 6 | 49 | +7.64 vs -5.29 |
-| `M142` Pecahan volum dari dasar (底部 | BELUM CUKUP | 75 / 27 | 27 (0/27) | -0.06 | -0.24 | +0.035 [-0.331, +0.401] | +2.61 | 47 | 1.13 | -1.83 | 0 | 47 | -1.01 vs -4.62 |
-| `N201X36` MA20 silang MA50 atas MA50 x | GAGAL | 115 / 30 | 27 (0/27) | +1.11 | +1.11 | +0.086 [-0.501, +0.674] | +2.52 | 49 | 1.58 | -0.24 | 0 | 29 | +4.63 vs -4.22 |
-| `M41` FW Penyatuan Mingguan | BELUM CUKUP | 88 / 20 | 10 (0/10) | -1.62 | -1.87 | +0.017 [-0.290, +0.325] | +2.18 | 45 | 0.77 | -3.20 | 0 | 48 | -4.73 vs -4.84 |
-| `M133` Bull Hook (Crabel) | BELUM CUKUP | 89 / 78 | 29 (1/28) | -0.68 | -0.86 | +0.239 [-0.432, +0.911] | +2.04 | 36 | 1.34 | -1.83 | 1 | 49 | +0.13 vs -5.29 |
-| `N119X13` 3 tutup turun berturut → kel | GAGAL | 368 / 121 | 31 (0/31) | -1.04 | -1.04 | -0.213 [-0.669, +0.244] | +2.03 | 48 | 0.79 | -2.36 | 0 | 36 | -4.73 vs -4.41 |
-| `N25X36` Supertrend + EMA + ADX>23 →  | GAGAL | 242 / 156 | 35 (0/35) | -0.91 | -0.91 | -0.009 [-0.378, +0.360] | +1.90 | 35 | 1.46 | -2.79 | 0 | 36 | +4.61 vs -4.41 |
-| `M93` Bollinger Kaedah II: %b + MF | BELUM CUKUP | 370 / 194 | 44 (1/43) | -1.00 | -1.31 | +0.014 [-0.282, +0.311] | +1.74 | 38 | 1.31 | -2.91 | 4 | 49 | +3.74 vs -5.29 |
-| `M15` Break & Retest + Henti ATR | BELUM CUKUP | 589 / 466 | 48 (1/47) | -0.74 | -0.86 | +0.004 [-0.313, +0.320] | +1.61 | 32 | 1.63 | -2.21 | 7 | 49 | -5.50 vs -5.29 |
-| `N124X36` Episodic pivot gap 8-10% → k | BELUM CUKUP | 78 / 41 | 22 (0/22) | +0.18 | +0.18 | -0.042 [-0.497, +0.414] | +1.56 | 36 | 1.85 | -1.98 | 0 | 36 | -5.81 vs -4.41 |
-| `M117` Landry Pullback (high 2 bula | BELUM CUKUP | 210 / 88 | 36 (1/35) | -0.91 | -1.13 | +0.043 [-0.234, +0.319] | +1.46 | 37 | 1.42 | -3.32 | 1 | 49 | -2.08 vs -5.29 |
-| `M25` VWAP Wave (proksi harian) | BELUM CUKUP | 319 / 279 | 44 (1/43) | -1.03 | -1.41 | +0.044 [-0.291, +0.380] | +1.38 | 25 | 1.92 | -2.31 | 43 | 49 | +6.41 vs -5.29 |
-| `M80` Radge Saluran Purata Bergera | BELUM CUKUP | 462 / 211 | 44 (1/43) | -1.15 | -1.44 | +0.028 [-0.281, +0.336] | +1.37 | 40 | 1.14 | -3.00 | 0 | 49 | -3.42 vs -5.29 |
-| `N24X36` Supertrend(10,3) + ADX>20 →  | GAGAL | 372 / 272 | 36 (0/36) | -1.03 | -1.03 | -0.060 [-0.507, +0.386] | +1.37 | 34 | 1.43 | -3.01 | 0 | 36 | -3.62 vs -4.41 |
-| `M158` Doubly Adaptive Profit Targe | BELUM CUKUP | 503 / 372 | 46 (1/45) | -1.28 | -1.41 | +0.030 [-0.288, +0.347] | +1.36 | 32 | 1.46 | -2.92 | 4 | 49 | +6.63 vs -5.29 |
-| `N66X36` 52w tinggi + pengesahan 1% → | GAGAL | 62 / 22 | 21 (0/21) | -1.07 | -1.07 | -0.063 [-0.533, +0.407] | +1.26 | 53 | 0.70 | -3.21 | 0 | 35 | -3.41 vs -4.56 |
-| `N40X36` OBV tinggi baharu + MA50 → k | GAGAL | 242 / 103 | 35 (0/35) | -0.80 | -0.80 | -0.009 [-0.420, +0.402] | +1.23 | 40 | 1.13 | -2.23 | 0 | 36 | -6.65 vs -4.41 |
-| `N45X36` Undur EMA21 cerun positif →  | GAGAL | 496 / 306 | 35 (0/35) | -0.85 | -0.85 | -0.089 [-0.569, +0.391] | +1.23 | 38 | 1.23 | -2.35 | 0 | 36 | -3.05 vs -4.41 |
+| `M143` 장대양봉 이후 눌림목 / 5일선 매매 (Undur  | BELUM CUKUP | 37 / 30 | 21 (0/21) | -1.59 | -1.72 | -0.194 [-0.676, +0.288] | +3.32 | 46 | 0.76 | -3.06 | 0 | 49 | +1.50 vs -4.84 |
+| `N53X36` Supertrend + ADX>25 → keluar | GAGAL | 227 / 145 | 35 (1/34) | -0.71 | -0.71 | +0.027 [-0.305, +0.359] | +2.97 | 36 | 1.46 | -2.87 | 0 | 37 | -5.35 vs -4.41 |
+| `M146` 3-Bar Momentum Pattern | BELUM CUKUP | 111 / 79 | 34 (1/33) | -0.13 | -0.61 | +0.099 [-0.214, +0.411] | +2.85 | 30 | 2.28 | -1.85 | 6 | 50 | +7.69 vs -5.29 |
+| `N201X36` MA20 silang MA50 atas MA50 x | GAGAL | 133 / 31 | 28 (1/27) | +0.76 | +0.76 | +0.075 [-0.491, +0.641] | +2.69 | 50 | 1.33 | -0.45 | 0 | 30 | +4.53 vs -4.22 |
+| `M142` Pecahan volum dari dasar (底部 | BELUM CUKUP | 75 / 28 | 27 (0/27) | -0.32 | -0.51 | +0.026 [-0.332, +0.384] | +2.40 | 47 | 1.07 | -2.03 | 0 | 48 | -1.59 vs -4.62 |
+| `M133` Bull Hook (Crabel) | BELUM CUKUP | 90 / 78 | 30 (2/28) | -0.73 | -0.92 | +0.226 [-0.431, +0.883] | +2.21 | 36 | 1.33 | -1.86 | 1 | 50 | -0.24 vs -5.29 |
+| `M41` FW Penyatuan Mingguan | BELUM CUKUP | 88 / 20 | 10 (0/10) | -1.80 | -2.05 | +0.012 [-0.288, +0.312] | +2.07 | 42 | 0.84 | -3.32 | 0 | 49 | -4.79 vs -4.84 |
+| `N119X13` 3 tutup turun berturut → kel | GAGAL | 370 / 122 | 32 (1/31) | -1.11 | -1.11 | -0.210 [-0.654, +0.234] | +2.05 | 47 | 0.81 | -2.42 | 0 | 37 | -4.57 vs -4.41 |
+| `M93` Bollinger Kaedah II: %b + MF | BELUM CUKUP | 383 / 194 | 45 (2/43) | -1.24 | -1.54 | +0.004 [-0.285, +0.293] | +1.80 | 36 | 1.33 | -3.10 | 4 | 50 | +3.83 vs -5.29 |
+| `N25X36` Supertrend + EMA + ADX>23 →  | GAGAL | 250 / 157 | 36 (1/35) | -1.17 | -1.17 | -0.028 [-0.386, +0.330] | +1.79 | 34 | 1.35 | -2.90 | 0 | 37 | +4.10 vs -4.41 |
+| `M15` Break & Retest + Henti ATR | BELUM CUKUP | 598 / 475 | 49 (2/47) | -0.82 | -0.94 | -0.004 [-0.316, +0.307] | +1.61 | 32 | 1.56 | -2.26 | 7 | 50 | -5.49 vs -5.29 |
+| `N124X36` Episodic pivot gap 8-10% → k | BELUM CUKUP | 78 / 41 | 22 (0/22) | -0.12 | -0.12 | -0.056 [-0.499, +0.387] | +1.56 | 36 | 1.74 | -2.23 | 0 | 37 | -5.57 vs -4.41 |
+| `M117` Landry Pullback (high 2 bula | BELUM CUKUP | 212 / 88 | 37 (2/35) | -0.95 | -1.18 | +0.040 [-0.230, +0.310] | +1.44 | 36 | 1.45 | -3.33 | 1 | 50 | -2.48 vs -5.29 |
+| `M80` Radge Saluran Purata Bergera | BELUM CUKUP | 478 / 211 | 45 (2/43) | -1.31 | -1.60 | +0.020 [-0.281, +0.321] | +1.36 | 40 | 1.10 | -3.07 | 0 | 50 | -2.95 vs -5.29 |
+| `M158` Doubly Adaptive Profit Targe | BELUM CUKUP | 515 / 372 | 47 (2/45) | -1.30 | -1.43 | +0.026 [-0.284, +0.336] | +1.34 | 33 | 1.40 | -2.90 | 4 | 50 | +5.81 vs -5.29 |
+| `N40X36` OBV tinggi baharu + MA50 → k | GAGAL | 245 / 106 | 36 (1/35) | -0.98 | -0.98 | -0.018 [-0.416, +0.381] | +1.34 | 39 | 1.12 | -2.39 | 0 | 37 | -7.17 vs -4.41 |
+| `M25` VWAP Wave (proksi harian) | BELUM CUKUP | 319 / 281 | 44 (1/43) | -1.07 | -1.45 | +0.038 [-0.291, +0.367] | +1.30 | 24 | 1.99 | -2.34 | 43 | 50 | +6.74 vs -5.29 |
+| `N45X36` Undur EMA21 cerun positif →  | GAGAL | 512 / 313 | 36 (1/35) | -0.98 | -0.98 | -0.097 [-0.562, +0.369] | +1.28 | 37 | 1.22 | -2.44 | 0 | 37 | -2.52 vs -4.41 |
+| `N24X36` Supertrend(10,3) + ADX>20 →  | GAGAL | 382 / 275 | 37 (1/36) | -1.21 | -1.21 | -0.076 [-0.510, +0.357] | +1.27 | 33 | 1.37 | -3.09 | 0 | 37 | -2.87 vs -4.41 |
+| `N66X36` 52w tinggi + pengesahan 1% → | GAGAL | 62 / 22 | 21 (0/21) | -1.19 | -1.19 | -0.066 [-0.522, +0.390] | +1.26 | 44 | 1.01 | -3.29 | 0 | 36 | -4.27 vs -4.56 |
 
 ## Cara membaca
 
