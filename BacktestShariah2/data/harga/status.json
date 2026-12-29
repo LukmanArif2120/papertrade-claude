@@ -1,7 +1,7 @@
 {
  "terkini": {
-  "dijana": "2026-12-29 18:46 UTC",
-  "sesi": 20261228,
+  "dijana": "2026-12-29 22:18 UTC",
+  "sesi": 20261229,
   "bil_ticker": 924,
   "bil_universe": 932,
   "tiada_data": [
@@ -15,16 +15,55 @@
    "RAMP"
   ],
   "tiada_bar_sesi": [
+   "ALV",
+   "ATR",
+   "BDC",
    "BEPC",
+   "BIO.B",
+   "BKHA",
+   "CAAP",
+   "CBT",
+   "CHT",
+   "CRS",
+   "DAC",
+   "E",
+   "EGO",
+   "ERO",
+   "GHC",
+   "IFF",
+   "IR",
+   "KELYB",
+   "KWR",
+   "MAYS",
+   "MDA",
+   "MGA",
+   "MOV",
+   "NEU",
+   "NRP",
+   "NYT",
+   "OVV",
+   "PBH",
+   "QTWO",
+   "RMD",
+   "ROL",
+   "RPM",
+   "SM",
    "STRS",
+   "STVN",
+   "TANH",
    "TECH",
-   "VAL"
+   "VAL",
+   "VTS",
+   "WDS",
+   "WLYB",
+   "WTTR",
+   "ZBH"
   ],
-  "bil_tiada_bar_sesi": 4,
+  "bil_tiada_bar_sesi": 43,
   "dividen_baharu": 0
  },
  "sejarah": {
-  "dijana": "2026-12-29 18:46 UTC",
+  "dijana": "2026-12-29 22:18 UTC",
   "bil_ticker": 1,
   "diminta": [
    "SUPN"
