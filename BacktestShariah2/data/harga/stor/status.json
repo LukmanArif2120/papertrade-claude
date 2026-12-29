@@ -1,9 +1,10 @@
 {
- "dikemaskini": "2026-12-29 10:12 UTC",
+ "dikemaskini": "2026-12-29 18:46 UTC",
  "bar_terakhir": 20261228,
  "laras": {
   "PBR": 1.025989,
-  "SUPN": 0.866171
+  "SUPN": 0.866171,
+  "TEO": 1.124038
  },
  "perlu_sejarah": [
   "SUPN"
@@ -30,11 +31,11 @@
    "SUPN": "tidak konsisten: nisbah segar/stor 1.0706, serak 8.42% > 2%"
   }
  },
- "log_laras": 1,
+ "log_laras": 0,
  "faktor_dividen": [],
  "faktor_calon": [],
  "moomoo": {
-  "ditampal": 13,
+  "ditampal": 9,
   "langkau_skala": [
    "SENEA 20261105: buka_moomoo 147.32 lawan stor 29.464",
    "SENEA 20261110: buka_moomoo 169.78 lawan stor 33.956",
