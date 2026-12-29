@@ -1,7 +1,7 @@
 {
  "mula": "2026-10-15",
  "lorong2": "chandelier_tutup_4xATR14",
- "tidak_layak": "tidak_layak v3 (22 Okt 2026): tidak cair 3/2/100k, delist 10 sesi, kelas berganda; delist ikut direktori Nasdaq v1 (7 Nov 2026); ambil_alih v1 (21 Okt 2026); senarai 99919983; kelas 430e7d7f; peristiwa v1 (22 Okt 2026); faktor 824ebe4b",
+ "tidak_layak": "tidak_layak v3 (22 Okt 2026): tidak cair 3/2/100k, delist 10 sesi, kelas berganda; delist ikut direktori Nasdaq v1 (7 Nov 2026); ambil_alih v1 (21 Okt 2026); senarai 99919983; kelas 430e7d7f; peristiwa v1 (22 Okt 2026); faktor a5398537",
  "tidak_layak_peraturan": "tidak_layak v3 (22 Okt 2026): tidak cair 3/2/100k, delist 10 sesi, kelas berganda; ambil_alih v1 (21 Okt 2026); kelas 430e7d7f; peristiwa v1 (22 Okt 2026)",
  "keluar": "laluan penuh + dagangan sendiri v1 (22 Okt 2026)",
  "bina_semula": [
@@ -114,8 +114,8 @@
    "sesi_terakhir_lama": "2026-12-03"
   }
  ],
- "sesi_terakhir": "2026-12-24",
- "kemaskini": "2026-12-25 17:45 MYT",
+ "sesi_terakhir": "2026-12-28",
+ "kemaskini": "2026-12-29 15:38 MYT",
  "bil_kaedah": 232,
  "larian": [
   {
@@ -969,6 +969,19 @@
    "ralat": [],
    "nota": [],
    "masa_s": 596
+  },
+  {
+   "sesi": "2026-12-28",
+   "beli": 2276,
+   "tutup": 167,
+   "langkau": 66,
+   "isyarat": 10621,
+   "terbuka": 79713,
+   "tunggu": 1829,
+   "kaedah_isyarat": 166,
+   "ralat": [],
+   "nota": [],
+   "masa_s": 518
   }
  ]
 }

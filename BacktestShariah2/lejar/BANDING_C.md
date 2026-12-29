@@ -1,11 +1,11 @@
 # Banding Papertrade C dengan Lejar Penuh (fasa 1)
 
-Dijana oleh `standard/lejar.py banding`. Lejar bermula 2026-10-15; sesi terakhir 2026-12-24. Kunci: kaedah + saham + tarikh_isyarat. Beza dijangka: sumber harga (C: Moomoo; lejar: yfinance), had 10 sekaedah dan keutamaan 431 dalam C (lejar membeli semua isyarat).
+Dijana oleh `standard/lejar.py banding`. Lejar bermula 2026-10-15; sesi terakhir 2026-12-28. Kunci: kaedah + saham + tarikh_isyarat. Beza dijangka: sumber harga (C: Moomoo; lejar: yfinance), had 10 sekaedah dan keutamaan 431 dalam C (lejar membeli semua isyarat).
 
-- Posisi C (isyarat >= 2026-10-15): 50150; ada dalam lejar: 33611; tiada: 16539 {'isyarat ada, dipegang lejar': 16355, 'tiada isyarat dalam lejar': 149, 'isyarat batal pada buka (peraturan kaedah)': 9, 'isyarat ada, belum diproses': 18, 'saham tidak cair': 8}
-- Posisi lejar: 128693 (C hanya 50150; lejar 2.6×)
-- Harga beli berbeza > 0.5%: 218 daripada 33611
-- Status keluar sama: 33589 daripada 33611; berbeza: 22
+- Posisi C (isyarat >= 2026-10-15): 51199; ada dalam lejar: 34382; tiada: 16817 {'isyarat ada, dipegang lejar': 16633, 'tiada isyarat dalam lejar': 149, 'isyarat batal pada buka (peraturan kaedah)': 9, 'isyarat ada, belum diproses': 18, 'saham tidak cair': 8}
+- Posisi lejar: 130969 (C hanya 51199; lejar 2.6×)
+- Harga beli berbeza > 0.5%: 236 daripada 34382
+- Status keluar sama: 34037 daripada 34382; berbeza: 345
 
 ## Harga beli berbeza > 0.5%
 
@@ -72,25 +72,83 @@ Dijana oleh `standard/lejar.py banding`. Lejar bermula 2026-10-15; sesi terakhir
 
 ## Status keluar berbeza
 
+- M54 AZN 2026-10-29: C terbuka / lejar keluar 2026-12-28 isyarat keluar
+- M111 CVCO 2026-10-30: C terbuka / lejar keluar 2026-12-28 isyarat keluar
+- N50X14 CHD 2026-10-30: C terbuka / lejar keluar 2026-12-28 isyarat keluar
 - N07X16 TRMD 2026-10-30: C keluar 2026-11-05 / lejar keluar 2026-11-06 isyarat keluar
 - M156 TRMD 2026-11-02: C keluar 2026-11-05 / lejar keluar 2026-11-10 henti
+- N42X17 ESCA 2026-11-02: C terbuka / lejar keluar 2026-12-28 isyarat keluar
 - M59 NRP 2026-11-03: C terbuka / lejar keluar 2026-11-20 henti
 - M117 NRP 2026-11-03: C terbuka / lejar keluar 2026-11-20 henti
 - N36X16 TRMD 2026-11-03: C keluar 2026-11-05 / lejar keluar 2026-11-06 isyarat keluar
+- N42X17 AVT 2026-11-03: C terbuka / lejar keluar 2026-12-28 isyarat keluar
 - M73 SPOK 2026-11-04: C keluar 2026-11-10 / lejar keluar 2026-11-24 isyarat keluar
+- N55X13 NYT 2026-11-04: C terbuka / lejar keluar 2026-12-28 isyarat keluar
+- N55X13 SHOP 2026-11-04: C terbuka / lejar keluar 2026-12-28 isyarat keluar
+- N65X14 GEHC 2026-11-04: C terbuka / lejar keluar 2026-12-28 isyarat keluar
 - M92 TS 2026-11-05: C keluar 2026-11-18 / lejar keluar 2026-11-17 isyarat keluar
 - M49 TS 2026-11-06: C keluar 2026-11-18 / lejar keluar 2026-11-10 henti
 - M124 TS 2026-11-09: C keluar 2026-11-20 / lejar keluar 2026-11-23 isyarat keluar
+- N28X17 AVT 2026-11-09: C terbuka / lejar keluar 2026-12-28 isyarat keluar
+- N33X14 ATMU 2026-11-09: C terbuka / lejar keluar 2026-12-28 isyarat keluar
+- N42X17 KRT 2026-11-09: C terbuka / lejar keluar 2026-12-28 isyarat keluar
+- N06X36 PAR 2026-11-10: C terbuka / lejar keluar 2026-12-28 isyarat keluar
+- N42X14 RNGR 2026-11-11: C terbuka / lejar keluar 2026-12-28 isyarat keluar
+- N07X36 BOOT 2026-11-13: C terbuka / lejar keluar 2026-12-28 isyarat keluar
+- N36X14 SNA 2026-11-13: C terbuka / lejar keluar 2026-12-28 isyarat keluar
+- N201X36 BOOT 2026-11-13: C terbuka / lejar keluar 2026-12-28 isyarat keluar
 - N50X17 JBSS 2026-11-16: C keluar 2026-11-25 / lejar keluar 2026-12-08 isyarat keluar
+- M74 OSW 2026-11-17: C terbuka / lejar keluar 2026-12-28 henti
 - M106 JBSS 2026-11-17: C keluar 2026-11-27 / lejar keluar 2026-12-17 isyarat keluar
+- N40X36 PAR 2026-11-18: C terbuka / lejar keluar 2026-12-28 isyarat keluar
+- N50X17 ESCA 2026-11-24: C terbuka / lejar keluar 2026-12-28 isyarat keluar
+- M139 SN 2026-11-25: C terbuka / lejar keluar 2026-12-28 masa
+- M139 GEHC 2026-11-25: C terbuka / lejar keluar 2026-12-28 masa
+- M139 DD 2026-11-25: C terbuka / lejar keluar 2026-12-28 masa
+- M139 FERG 2026-11-25: C terbuka / lejar keluar 2026-12-28 masa
+- M139 OSW 2026-11-25: C terbuka / lejar keluar 2026-12-28 masa
+- M139 AWR 2026-11-25: C terbuka / lejar keluar 2026-12-28 masa
+- M155 OKTA 2026-11-25: C terbuka / lejar keluar 2026-12-28 masa
+- M155 PANW 2026-11-25: C terbuka / lejar keluar 2026-12-28 masa
+- M155 ODFL 2026-11-25: C terbuka / lejar keluar 2026-12-28 masa
+- M155 CSCO 2026-11-25: C terbuka / lejar keluar 2026-12-28 masa
+- M155 ALNY 2026-11-25: C terbuka / lejar keluar 2026-12-28 masa
+- M155 LBRT 2026-11-25: C terbuka / lejar keluar 2026-12-28 masa
+- M155 CLS 2026-11-25: C terbuka / lejar keluar 2026-12-28 masa
+- N36X14 PAYX 2026-11-25: C terbuka / lejar keluar 2026-12-28 isyarat keluar
+- N50X17 WDS 2026-11-25: C terbuka / lejar keluar 2026-12-28 isyarat keluar
+- M02 RBRK 2026-11-27: C terbuka / lejar keluar 2026-12-28 masa
+- M02 RGEN 2026-11-27: C terbuka / lejar keluar 2026-12-28 masa
+- M02 SSNC 2026-11-27: C terbuka / lejar keluar 2026-12-28 masa
+- M02 IMAX 2026-11-27: C terbuka / lejar keluar 2026-12-28 masa
+- M02 TEAM 2026-11-27: C terbuka / lejar keluar 2026-12-28 masa
+- M02 GRMN 2026-11-27: C terbuka / lejar keluar 2026-12-28 masa
+- M02 HBB 2026-11-27: C terbuka / lejar keluar 2026-12-28 masa
+- M19 NUE 2026-11-27: C terbuka / lejar keluar 2026-12-28 masa
+- M19 ADI 2026-11-27: C terbuka / lejar keluar 2026-12-28 masa
+- M19 ZTO 2026-11-27: C terbuka / lejar keluar 2026-12-28 masa
+- M19 VLO 2026-11-27: C terbuka / lejar keluar 2026-12-28 masa
+- M19 AMD 2026-11-27: C terbuka / lejar keluar 2026-12-28 masa
 - M19 PBR 2026-11-27: C terbuka / lejar keluar 2026-12-15 henti
+- M19 AVT 2026-11-27: C terbuka / lejar keluar 2026-12-28 masa
+- M19 KNF 2026-11-27: C terbuka / lejar keluar 2026-12-28 masa
+- M19 HPE 2026-11-27: C terbuka / lejar keluar 2026-12-28 masa
+- N28X14 MGY 2026-11-27: C terbuka / lejar keluar 2026-12-28 isyarat keluar
+- N50X17 KRT 2026-11-30: C terbuka / lejar keluar 2026-12-28 isyarat keluar
+- N24X17 WDS 2026-12-01: C terbuka / lejar keluar 2026-12-28 isyarat keluar
+- N25X17 WDS 2026-12-01: C terbuka / lejar keluar 2026-12-28 isyarat keluar
+- N37X17 WDS 2026-12-01: C terbuka / lejar keluar 2026-12-28 isyarat keluar
+- N37X17 OESX 2026-12-01: C terbuka / lejar keluar 2026-12-28 isyarat keluar
+- N39X36 PAR 2026-12-01: C terbuka / lejar keluar 2026-12-28 isyarat keluar
+- N42X17 WDS 2026-12-01: C terbuka / lejar keluar 2026-12-28 isyarat keluar
+- N50X17 OESX 2026-12-01: C terbuka / lejar keluar 2026-12-28 isyarat keluar
+- N53X17 WDS 2026-12-01: C terbuka / lejar keluar 2026-12-28 isyarat keluar
+- N64X17 WDS 2026-12-01: C terbuka / lejar keluar 2026-12-28 isyarat keluar
+- N22X14 SRE 2026-12-03: C terbuka / lejar keluar 2026-12-28 isyarat keluar
 - M34 INSW 2026-12-07: C keluar 2026-12-14 / lejar keluar 2026-12-11 henti
 - M79 INSW 2026-12-07: C terbuka / lejar keluar 2026-12-14 henti
 - M92 INSW 2026-12-07: C keluar 2026-12-14 / lejar keluar 2026-12-11 henti
 - M111 INSW 2026-12-07: C keluar 2026-12-15 / lejar keluar 2026-12-11 henti
 - M136 PBR 2026-12-07: C terbuka / lejar keluar 2026-12-15 henti
-- M12 NRP 2026-12-14: C keluar 2026-12-17 / lejar keluar 2026-12-16 henti
-- M82 SSL 2026-10-23: C keluar 2026-12-08 / lejar keluar 2026-12-07 isyarat keluar
-- M13 SBH 2026-10-15: C keluar 2026-10-19 / lejar keluar 2026-10-20 henti
-- M18 MHK 2026-10-27: C keluar 2026-11-05 / lejar keluar 2026-11-02 sasaran
-- M01 JBSS 2026-10-29: C keluar 2026-11-20 / lejar keluar 2026-11-17 sasaran
+- N38X36 PAR 2026-12-07: C terbuka / lejar keluar 2026-12-28 isyarat keluar
+- N42X14 SM 2026-12-07: C terbuka / lejar keluar 2026-12-28 isyarat keluar
