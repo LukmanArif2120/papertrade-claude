@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-29 06:22 UTC",
+ "dikemaskini": "2026-12-29 10:12 UTC",
  "bar_terakhir": 20261228,
  "laras": {
   "PBR": 1.025989,
@@ -30,13 +30,11 @@
    "SUPN": "tidak konsisten: nisbah segar/stor 1.0706, serak 8.42% > 2%"
   }
  },
- "log_laras": 0,
- "faktor_dividen": [
-  "TEO 2026-12-28 D=1.354 P=12.27 (11.0%)"
- ],
+ "log_laras": 1,
+ "faktor_dividen": [],
  "faktor_calon": [],
  "moomoo": {
-  "ditampal": 5,
+  "ditampal": 13,
   "langkau_skala": [
    "SENEA 20261105: buka_moomoo 147.32 lawan stor 29.464",
    "SENEA 20261110: buka_moomoo 169.78 lawan stor 33.956",
