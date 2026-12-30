@@ -1,34 +1,24 @@
 {
  "beli": {
-  "tarikh": "2026-12-29",
-  "masa": "2026-12-29 23:07 MYT",
-  "isyarat": "2026-12-28",
-  "calon": 965,
-  "direkod": 958,
-  "dilangkau": 7,
+  "tarikh": "2026-12-30",
+  "masa": "2026-12-30 23:04 MYT",
+  "isyarat": "2026-12-29",
+  "calon": 1102,
+  "direkod": 1097,
+  "dilangkau": 5,
   "langkau": [
-   "OLLI M13: buka 101.01 <= henti 101.60",
-   "ADMA M70: buka 13.42 <= henti 13.43",
-   "AERO M70: buka 17.58 <= henti 17.61",
-   "NSIT M128: isyarat batal pada buka (peraturan kaedah)",
-   "EPAM M153: isyarat batal pada buka (peraturan kaedah)",
-   "OLLI M153: isyarat batal pada buka (peraturan kaedah)",
-   "COST M153: isyarat batal pada buka (peraturan kaedah)"
+   "AMPL M13: buka 19.29 <= henti 19.53",
+   "TS M153: isyarat batal pada buka (peraturan kaedah)",
+   "COP M153: isyarat batal pada buka (peraturan kaedah)",
+   "MDA M153: isyarat batal pada buka (peraturan kaedah)",
+   "PTEN M153: isyarat batal pada buka (peraturan kaedah)"
   ],
-  "saham_unik": 379,
-  "sumber_buka": "buka sementara yfinance 10:07 NY",
-  "fail": "claude_480.csv",
-  "belian_semula": 363,
+  "saham_unik": 362,
+  "sumber_buka": "buka sementara yfinance 10:04 NY",
+  "fail": "claude_487.csv",
+  "belian_semula": 416,
   "buka_lewat": [
-   "FRD M36",
-   "FRD M93",
-   "FRD N07X16",
-   "FRD N07X36",
-   "FRD N25X16",
-   "FRD N25X17",
-   "FRD N25X36",
-   "FRD N31X36",
-   "FRD N201X36"
+   "MKTW M76"
   ]
  },
  "malam": {
