@@ -1,26 +1,21 @@
 {
- "dijana": "2026-12-29 07:48 UTC",
- "tarikh": "2026-12-29",
- "lengkap": false,
- "ticker": 498,
- "yahoo_dikumpul": 492,
- "yahoo_baru": 498,
- "yahoo_ralat": 6,
+ "dijana": "2026-12-30 07:51 UTC",
+ "tarikh": "2026-12-30",
+ "lengkap": true,
+ "ticker": 486,
+ "yahoo_dikumpul": 486,
+ "yahoo_baru": 486,
+ "yahoo_ralat": 0,
  "yahoo_belum": 0,
- "yahoo_berita": 253,
+ "yahoo_berita": 241,
  "yahoo_analisis": 0,
- "yahoo_orang_dalam": 15,
- "nasdaq_tarikh": "2026-12-29",
+ "yahoo_orang_dalam": 21,
+ "nasdaq_tarikh": "2026-12-30",
  "nasdaq_saham": 0,
  "nasdaq_hari_ralat": 93,
  "contoh_ralat": [
-  "analisis: HTTPError: HTTP Error 401: ",
-  "orang_dalam: HTTPError: HTTP Error 401: ",
-  "analisis: HTTPError: HTTP Error 401: ",
-  "orang_dalam: HTTPError: HTTP Error 401: ",
-  "analisis: HTTPError: HTTP Error 401: ",
-  "2026-09-25: ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time",
   "2026-09-28: ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time",
-  "2026-09-29: ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time"
+  "2026-09-29: ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time",
+  "2026-09-30: ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read time"
  ]
 }
