@@ -2,8 +2,8 @@
 
 Dijana oleh `standard/lejar.py banding`. Lejar bermula 2026-10-15; sesi terakhir 2026-12-29. Kunci: kaedah + saham + tarikh_isyarat. Beza dijangka: sumber harga (C: Moomoo; lejar: yfinance), had 10 sekaedah dan keutamaan 431 dalam C (lejar membeli semua isyarat).
 
-- Posisi C (isyarat >= 2026-10-15): 52157; ada dalam lejar: 35019; tiada: 17138 {'isyarat ada, dipegang lejar': 16954, 'tiada isyarat dalam lejar': 149, 'isyarat batal pada buka (peraturan kaedah)': 9, 'isyarat ada, belum diproses': 18, 'saham tidak cair': 8}
-- Posisi lejar: 132758 (C hanya 52157; lejar 2.5×)
+- Posisi C (isyarat >= 2026-10-15): 53254; ada dalam lejar: 35019; tiada: 18235 {'isyarat ada, dipegang lejar': 17269, 'tiada isyarat dalam lejar': 149, 'isyarat batal pada buka (peraturan kaedah)': 9, 'isyarat ada, belum diproses': 800, 'saham tidak cair': 8}
+- Posisi lejar: 132758 (C hanya 53254; lejar 2.5×)
 - Harga beli berbeza > 0.5%: 221 daripada 35019
 - Status keluar sama: 34997 daripada 35019; berbeza: 22
 
