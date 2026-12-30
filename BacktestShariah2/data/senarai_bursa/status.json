@@ -1,13 +1,10 @@
 {
- "larian": "2026-12-30 03:47 UTC",
+ "larian": "2026-12-30 05:21 UTC",
  "masa_fail": [
   "1229202621:31",
   "1229202621:31"
  ],
  "simbol": 12887,
  "saham_biasa": 5324,
- "peristiwa": {
-  "buang": 7,
-  "tambah": 2
- }
+ "peristiwa": {}
 }
