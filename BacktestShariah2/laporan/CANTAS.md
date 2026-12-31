@@ -1,15 +1,15 @@
 # CANTAS — calon berhenti direkod (label maklumat bulanan; bukan tindakan)
 
-Dijana 2026-12-30 17:43 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga 2026-12-29. Pradaftar `standard/SPEC_CANTAS.md`. **Tiada Lejar atau kad skor diubah**; cantas sebenar = keputusan pengguna dalam `koordinator/keputusan.csv`.
+Dijana 2026-12-31 06:57 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga 2026-12-29. Pradaftar `standard/SPEC_CANTAS.md`. **Tiada Lejar atau kad skor diubah**; cantas sebenar = keputusan pengguna dalam `koordinator/keputusan.csv`.
 
-> **Status keputusan (kad skor, harga 2026-12-29):** TERBUKTI 0 · CALON 0 · BELUM CUKUP 123 · GAGAL 107 · NEGATIF 0. Rejim QQQ ON sejak 2026-12-24. Hanya **TERBUKTI** layak untuk wang sebenar (`laporan/KAD_SKOR.md`); nombor dalam laporan ini BUKAN keputusan dan tidak boleh dibaca sebagai pangkat untuk wang sebenar.
+> **Status keputusan (kad skor, harga 2026-12-29):** TERBUKTI 0 · CALON 0 · BELUM CUKUP 120 · GAGAL 110 · NEGATIF 0. Rejim QQQ OFF sejak 2026-12-30. Hanya **TERBUKTI** layak untuk wang sebenar (`laporan/KAD_SKOR.md`); nombor dalam laporan ini BUKAN keputusan dan tidak boleh dibaca sebagai pangkat untuk wang sebenar.
 
-**Calon cantas: 113 daripada 230 kaedah.** Dicadangkan untuk keputusan (calon ≥ 2 bulan berturut): **16** — `M46`, `M35`, `M23`, `M49`, `M29`, `M18`, `M08`, `M127`, `M14`, `M102`, `M70`, `M159`, `M20`, `M19`, `M76`, `M123`.
+**Calon cantas: 116 daripada 230 kaedah.** Dicadangkan untuk keputusan (calon ≥ 2 bulan berturut): **16** — `M46`, `M35`, `M23`, `M49`, `M29`, `M18`, `M08`, `M127`, `M14`, `M102`, `M70`, `M159`, `M20`, `M19`, `M76`, `M123`.
 
 | Peraturan | Bilangan |
 |---|---|
 | C1 | 13 |
-| C2 | 107 |
+| C2 | 110 |
 | C3 | 0 |
 | C4 | 107 |
 | C5 | 0 |
@@ -43,6 +43,7 @@ Dijana 2026-12-30 17:43 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga
 | `M13` Garis Trend Action/Safety Line | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M139` 均线首次粘合向上发散 (MA berhimpun kali  | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M148` Natural Number Method | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
+| `M15` Break & Retest + Henti ATR | GAGAL | C2 | pantau BERSARA | 1 |
 | `M150` Trend Bar Failure (Brooks) | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M153` Range Leader | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `M155` Market Cycle Strategy | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
@@ -67,6 +68,7 @@ Dijana 2026-12-30 17:43 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga
 | `N119X15` 3 tutup turun berturut → ekori | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N16X13` RSI2<10 tanpa penapis → keluar | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N16X15` RSI2<10 tanpa penapis → ekori  | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
+| `N19X13` Bawah jalur BB + RSI<30 → kelu | GAGAL | C2 | pantau BERSARA | 1 |
 | `N201X36` MA20 silang MA50 atas MA50 x X | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N202X36` RSI2<10 dalam trend naik x X36 | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N203X36` Gap 2% lalu MA20 silang MA50 x | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
@@ -99,6 +101,7 @@ Dijana 2026-12-30 17:43 UTC oleh `standard/cantas.py` atas `kad_skor.json` harga
 | `N40X36` OBV tinggi baharu + MA50 → kel | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N41X16` CMF20>0 + tutup>EMA20 → keluar | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N41X36` CMF20>0 + tutup>EMA20 → keluar | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
+| `N42X15` Lonjakan volum 2x → ekori Chan | GAGAL | C2 | pantau BERSARA | 1 |
 | `N42X16` Lonjakan volum 2x → keluar bil | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N43X36` Undur EMA8 + penapis MA50 → ke | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
 | `N45X16` Undur EMA21 cerun positif → ke | GAGAL | C2, C4 | pantau BERSARA; GAGAL 2 larian berturut | 1 |
