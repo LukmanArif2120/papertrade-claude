@@ -13663,3 +13663,13 @@ tarikh,simbol,peristiwa,nama,bursa,etf,biasa
 2026-12-30,OCCIN,buang,"OFS Credit Company, Inc. - 5.25% Series E Term Preferred Stock Due 2026",NASDAQ,0,0
 2026-12-30,RILYG,buang,"BRC Group Holdings, Inc. - 5.00% Senior Notes due 2026",NASDAQ,0,0
 2026-12-30,SCCD,buang,Sachem Capital Corp. 6.00% Notes due 2026,NYSE American,0,0
+2026-12-31,AIDI,tambah,Vident International Equity Strategy ETF,NYSE Arca,1,0
+2026-12-31,ARKH,tambah,ARK Biotech Innovation ETF,Cboe BZX,1,0
+2026-12-31,AUSB,tambah,Vident U.S. Bond Strategy ETF,NYSE Arca,1,0
+2026-12-31,AUSE,tambah,Vident U.S. Equity Strategy ETF,NYSE Arca,1,0
+2026-12-31,LGCY,buang,Legacy Education Inc. Common Stock,NYSE American,0,1
+2026-12-31,NTEN,buang,ALPS N10 Growth Momentum & Profitability ETF,NYSE Arca,1,0
+2026-12-31,VBND,buang,Vident U.S. Bond Strategy ETF,NYSE Arca,1,0
+2026-12-31,VIDI,buang,Vident International Equity Strategy ETF,NYSE Arca,1,0
+2026-12-31,VUSE,buang,Vident U.S. Equity Strategy ETF,NYSE Arca,1,0
+2026-12-31,SLGL,tukar_nama,Sol-Gel Therapeutics Ltd. - Ordinary Shares,NASDAQ,0,1

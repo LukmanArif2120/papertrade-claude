@@ -363,6 +363,7 @@ AIBN,Defiance AI Infrastructure Bond ETF,NYSE Arca,1,0,2026-10-27
 AIBU,Direxion Daily AI and Big Data Bull 2X ETF,NYSE Arca,1,0,2026-10-27
 AIBZ,Bitzero Holdings Inc. - Common Shares,NASDAQ,0,1,2026-10-27
 AICH,China AI ETF,NASDAQ,1,0,2026-10-27
+AIDI,Vident International Equity Strategy ETF,NYSE Arca,1,0,2026-12-31
 AIDX,"20/20 Biolabs, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 AIED,Defiance LLM Catalyst Momentum ETF,NYSE Arca,1,0,2026-10-27
 AIEQ,Amplify AI Powered Equity ETF,NYSE Arca,1,0,2026-10-27
@@ -768,6 +769,7 @@ ARKD,ARK DIET Q1 Buffer ETF,Cboe BZX,1,0,2026-10-27
 ARKE,ARK DIET Q3 Buffer ETF,Cboe BZX,1,0,2026-10-27
 ARKF,ARK Blockchain & Fintech Innovation ETF,Cboe BZX,1,0,2026-10-27
 ARKG,ARK Genomic Revolution ETF,Cboe BZX,1,0,2026-10-27
+ARKH,ARK Biotech Innovation ETF,Cboe BZX,1,0,2026-12-31
 ARKI,ARK DIET Q2 Buffer ETF,Cboe BZX,1,0,2026-10-27
 ARKK,ARK Innovation ETF,Cboe BZX,1,0,2026-10-27
 ARKO,ARKO Corp. - Common Stock,NASDAQ,0,1,2026-10-27
@@ -937,6 +939,8 @@ AUPH,Aurinia Pharmaceuticals Inc - Common Shares,NASDAQ,0,1,2026-10-27
 AUR,"Aurora Innovation, Inc.  - Class A Common Stock",NASDAQ,0,1,2026-10-27
 AURA,"Aura Biosciences, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 AURE,Aurelion Inc.  - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
+AUSB,Vident U.S. Bond Strategy ETF,NYSE Arca,1,0,2026-12-31
+AUSE,Vident U.S. Equity Strategy ETF,NYSE Arca,1,0,2026-12-31
 AUSF,Global X Adaptive U.S. Factor ETF,NYSE Arca,1,0,2026-10-27
 AUSM,Allspring Ultra Short Municipal ETF,NYSE Arca,1,0,2026-10-27
 AUST,Austin Gold Corp. Common Shares,NYSE American,0,1,2026-10-27
@@ -6747,7 +6751,6 @@ LFUS,"Littelfuse, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 LFVN,Lifevantage Corporation - Common Stock,NASDAQ,0,1,2026-10-27
 LFWD,Lifeward Ltd. - Ordinary Shares,NASDAQ,0,1,2026-10-27
 LGCL,Lucas GC Limited - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
-LGCY,Legacy Education Inc. Common Stock,NYSE American,0,1,2026-10-27
 LGDS,JPMorgan Fundamental Data Science Large Growth ETF,NASDAQ,1,0,2026-10-27
 LGDX,Intech S&P Large Cap Diversified Alpha ETF,NYSE Arca,1,0,2026-10-27
 LGH,HCM Defender 500 Index ETF,NYSE Arca,1,0,2026-10-27
@@ -8048,7 +8051,6 @@ NTB,Bank of N.T. Butterfield & Son Limited (The) Voting Ordinary Shares,NYSE,0,1
 NTCL,NETCLASS TECHNOLOGY INC - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
 NTCR,Nuveen Technology & Infrastructure Credit ETF,NASDAQ,1,0,2026-11-17
 NTCT,"NetScout Systems, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
-NTEN,ALPS N10 Growth Momentum & Profitability ETF,NYSE Arca,1,0,2026-12-30
 NTES,"NetEase, Inc. - American Depositary Shares, each representing 5 ordinary shares",NASDAQ,0,1,2026-10-27
 NTGR,"NETGEAR, Inc. - Common Stock",NASDAQ,0,1,2026-10-27
 NTH,"Nth Cycle Holdings, Inc. Common Stock",NYSE,0,1,2026-12-04
@@ -10357,7 +10359,7 @@ SLDR,Global X Short-Term Treasury Ladder ETF,NYSE Arca,1,0,2026-10-27
 SLF,Sun Life Financial Inc. Common Stock,NYSE,0,1,2026-10-27
 SLG,SL Green Realty Corp Common Stock,NYSE,0,1,2026-10-27
 SLGB,Smart Logistics Global Limited - Class A Ordinary Shares,NASDAQ,0,1,2026-10-27
-SLGL,Sol-Gel Technologies Ltd. - Ordinary Shares,NASDAQ,0,1,2026-10-27
+SLGL,Sol-Gel Therapeutics Ltd. - Ordinary Shares,NASDAQ,0,1,2026-10-27
 SLGN,Silgan Holdings Inc. Common Stock,NYSE,0,1,2026-10-27
 SLI,Standard Lithium Ltd. Common Shares,NYSE American,0,1,2026-10-27
 SLJY,Amplify SILJ Junior Silver Miners Covered Call ETF,NYSE Arca,1,0,2026-10-27
@@ -11877,7 +11879,6 @@ VBIL,Vanguard 0-3 Month Treasury Bill ETF,NASDAQ,1,0,2026-10-27
 VBIO,"Valion Bio, Inc. - Common stock",NASDAQ,0,1,2026-10-27
 VBK,Vanguard Morningstar Small-Cap Growth ETF,NYSE Arca,1,0,2026-10-27
 VBNB,VanEck BNB ETF,NASDAQ,1,0,2026-10-27
-VBND,Vident U.S. Bond Strategy ETF,NYSE Arca,1,0,2026-10-27
 VBR,Vanguard Morningstar Small-Cap Value ETF,NYSE Arca,1,0,2026-10-27
 VC,Visteon Corporation - Common Stock,NASDAQ,0,1,2026-10-27
 VCEB,Vanguard ESG U.S. Corporate Bond ETF,Cboe BZX,1,0,2026-10-27
@@ -11978,7 +11979,6 @@ VIAV,Viavi Solutions Inc. - Common Stock,NASDAQ,0,1,2026-10-27
 VICI,VICI Properties Inc. Common Stock,NYSE,0,1,2026-10-27
 VICR,Vicor Corporation - Common Stock,NASDAQ,0,1,2026-10-27
 VIDA,VIDA Global Inc. Class A Common Stock,NYSE American,0,1,2026-10-27
-VIDI,Vident International Equity Strategy ETF,NYSE Arca,1,0,2026-10-27
 VIG,Vanguard Div Appreciation ETF,NYSE Arca,1,0,2026-10-27
 VIGI,Vanguard International Dividend Appreciation ETF,NASDAQ,1,0,2026-10-27
 VII,Viking Acquisition Corp. II Class A Ordinary Shares,NYSE,0,0,2026-10-27
@@ -12156,7 +12156,6 @@ VTWV,Vanguard Russell 2000 Value ETF,NASDAQ,1,0,2026-10-27
 VUG,Vanguard Morningstar Growth ETF,NYSE Arca,1,0,2026-10-27
 VUS,Virtus US Dividend ETF,NYSE Arca,1,0,2026-10-27
 VUSB,Vanguard Ultra-Short Bond ETF,Cboe BZX,1,0,2026-10-27
-VUSE,Vident U.S. Equity Strategy ETF,NYSE Arca,1,0,2026-10-27
 VUSG,Vanguard Wellington U.S. Growth Active ETF,Cboe BZX,1,0,2026-10-27
 VUSI,Voya Ultra Short Income ETF,NYSE Arca,1,0,2026-10-27
 VUSM,Vanguard U.S. Small-Mid Cap Active ETF,NYSE Arca,1,0,2026-12-11
