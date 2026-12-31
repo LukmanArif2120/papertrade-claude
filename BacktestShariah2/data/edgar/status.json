@@ -1,13 +1,16 @@
 {
- "hari_terakhir": "2026-12-28",
- "dijana": "2026-12-30 23:48 UTC",
- "hari": [],
+ "hari_terakhir": "2026-12-30",
+ "dijana": "2026-12-31 03:42 UTC",
+ "hari": [
+  "2026-12-30"
+ ],
  "ditambah": [],
  "ditamatkan": [],
  "calon": 0,
  "gagal": [],
  "ua_rahsia": true,
  "langkau_403": [
-  "2026-12-24: https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261224.idx: HTTP 403"
+  "2026-12-24: https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261224.idx: HTTP 403",
+  "2026-12-29: https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261229.idx: HTTP 403"
  ]
 }
