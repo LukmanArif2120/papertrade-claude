@@ -1,11 +1,11 @@
 # Banding Papertrade C dengan Lejar Penuh (fasa 1)
 
-Dijana oleh `standard/lejar.py banding`. Lejar bermula 2026-10-15; sesi terakhir 2026-12-29. Kunci: kaedah + saham + tarikh_isyarat. Beza dijangka: sumber harga (C: Moomoo; lejar: yfinance), had 10 sekaedah dan keutamaan 431 dalam C (lejar membeli semua isyarat).
+Dijana oleh `standard/lejar.py banding`. Lejar bermula 2026-10-15; sesi terakhir 2026-12-30. Kunci: kaedah + saham + tarikh_isyarat. Beza dijangka: sumber harga (C: Moomoo; lejar: yfinance), had 10 sekaedah dan keutamaan 431 dalam C (lejar membeli semua isyarat).
 
-- Posisi C (isyarat >= 2026-10-15): 53254; ada dalam lejar: 35019; tiada: 18235 {'isyarat ada, dipegang lejar': 17269, 'tiada isyarat dalam lejar': 149, 'isyarat batal pada buka (peraturan kaedah)': 9, 'isyarat ada, belum diproses': 800, 'saham tidak cair': 8}
-- Posisi lejar: 132758 (C hanya 53254; lejar 2.5×)
-- Harga beli berbeza > 0.5%: 221 daripada 35019
-- Status keluar sama: 34997 daripada 35019; berbeza: 22
+- Posisi C (isyarat >= 2026-10-15): 53254; ada dalam lejar: 35801; tiada: 17453 {'isyarat ada, dipegang lejar': 17269, 'tiada isyarat dalam lejar': 149, 'isyarat batal pada buka (peraturan kaedah)': 9, 'isyarat ada, belum diproses': 18, 'saham tidak cair': 8}
+- Posisi lejar: 134531 (C hanya 53254; lejar 2.5×)
+- Harga beli berbeza > 0.5%: 221 daripada 35801
+- Status keluar sama: 35778 daripada 35801; berbeza: 23
 
 ## Harga beli berbeza > 0.5%
 
@@ -91,6 +91,7 @@ Dijana oleh `standard/lejar.py banding`. Lejar bermula 2026-10-15; sesi terakhir
 - M136 PBR 2026-12-07: C terbuka / lejar keluar 2026-12-15 henti
 - M12 NRP 2026-12-14: C keluar 2026-12-17 / lejar keluar 2026-12-16 henti
 - M131 TEO 2026-12-23: C terbuka / lejar keluar 2026-12-28 henti
+- M82 SSL 2026-10-23: C keluar 2026-12-08 / lejar keluar 2026-12-07 isyarat keluar
 - M13 SBH 2026-10-15: C keluar 2026-10-19 / lejar keluar 2026-10-20 henti
 - M18 MHK 2026-10-27: C keluar 2026-11-05 / lejar keluar 2026-11-02 sasaran
 - M01 JBSS 2026-10-29: C keluar 2026-11-20 / lejar keluar 2026-11-17 sasaran

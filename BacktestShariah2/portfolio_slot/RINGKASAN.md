@@ -2,15 +2,15 @@
 
 Dibina semula daripada Lejar Penuh oleh `standard/portfolio_slot.py`; kajian `kajian/KAJIAN_PORTFOLIO.md`. Tiada order, tiada wang sebenar. Jangan ubah secara manual.
 
-> **Status keputusan (kad skor, harga 2026-12-29):** TERBUKTI 0 · CALON 0 · BELUM CUKUP 123 · GAGAL 107 · NEGATIF 0. Rejim QQQ ON sejak 2026-12-24. Hanya **TERBUKTI** layak untuk wang sebenar (`laporan/KAD_SKOR.md`); nombor dalam laporan ini BUKAN keputusan dan tidak boleh dibaca sebagai pangkat untuk wang sebenar.
+> **Status keputusan (kad skor, harga 2026-12-29):** TERBUKTI 0 · CALON 0 · BELUM CUKUP 120 · GAGAL 110 · NEGATIF 0. Rejim QQQ OFF sejak 2026-12-30. Hanya **TERBUKTI** layak untuk wang sebenar (`laporan/KAD_SKOR.md`); nombor dalam laporan ini BUKAN keputusan dan tidak boleh dibaca sebagai pangkat untuk wang sebenar.
 
 Tempoh: 2026-10-16 hingga 2026-12-30 (52 sesi). SPY dalam tempoh sama: -5.64% (rujukan sahaja; penanda aras yang sah ialah SPUS: `laporan/BANDING_SPUS.md`).
 
 | Portfolio | Pulangan % | MDD % | Posisi dipegang | Dagangan keluar | Kadar menang % | Purata untung keluar % |
 |---|---|---|---|---|---|---|
 | RS_10 — RS pasaran tertinggi | -1.71 | -8.93 | 10 | 11 | 9 | -11.79 |
-| RAWAK_10 — Rawak (kawalan) | -5.65 | -14.39 | 10 | 11 | 0 | -17.01 |
-| GABUNGAN_10 — Gabungan kaedah beku | -5.62 | -9.59 | 3 | 49 | 14 | -1.74 |
+| RAWAK_10 — Rawak (kawalan) | -5.77 | -14.39 | 10 | 11 | 0 | -17.01 |
+| GABUNGAN_10 — Gabungan kaedah beku | -5.82 | -9.59 | 3 | 49 | 14 | -1.74 |
 | TOP1_10 — Kaedah #1 sahaja | +5.18 | -7.29 | 8 | 60 | 0 | -1.87 |
 | RAWAK_KAEDAH_10 — Kaedah rawak (kawalan gabungan) | -3.64 | -16.96 | 10 | 12 | 8 | -12.70 |
 | RISIKO_10 — RS pasaran tertinggi, saiz berskala risiko | +0.73 | -6.04 | 10 | 11 | 9 | -11.79 |
@@ -40,7 +40,7 @@ Tempoh: 2026-10-16 hingga 2026-12-30 (52 sesi). SPY dalam tempoh sama: -5.64% (r
 | GMED | M158 |  | 2026-11-06 | 74.10 | 79.38 | +7.13 |
 | TGLS | M148 |  | 2026-11-06 | 44.33 | 53.80 | +21.36 |
 | USPH | M95 |  | 2026-11-06 | 96.62 | 97.91 | +1.34 |
-| FTK | M03 | 85 | 2026-11-27 | 24.97 | 25.07 | +0.40 |
+| FTK | M03 | 85 | 2026-11-27 | 24.97 | 24.73 | -0.96 |
 | NE | M159 | 61 | 2026-12-09 | 40.97 | 41.33 | +0.88 |
 | GKOS | M20 | 97 | 2026-12-15 | 268.63 | 274.43 | +2.16 |
 | GLUE | M14 | 11 | 2026-12-15 | 10.50 | 9.65 | -8.10 |
@@ -50,7 +50,7 @@ Tempoh: 2026-10-16 hingga 2026-12-30 (52 sesi). SPY dalam tempoh sama: -5.64% (r
 | Saham | Kaedah | RS | Beli | Harga beli | Terkini | Untung % |
 |---|---|---|---|---|---|---|
 | BDC | M03 |  | 2026-10-22 | 105.50 | 101.61 | -3.69 |
-| JBTM | M03 |  | 2026-10-22 | 106.16 | 130.34 | +22.78 |
+| JBTM | M03 |  | 2026-10-22 | 106.16 | 128.26 | +20.82 |
 | SENEA | M70 | 75 | 2026-11-23 | 34.98 | 35.93 | +2.72 |
 
 ## TOP1_10 — posisi dipegang
@@ -100,7 +100,7 @@ Tempoh: 2026-10-16 hingga 2026-12-30 (52 sesi). SPY dalam tempoh sama: -5.64% (r
 
 | Portfolio | Kaedah (slot, lorong) | Sesi | Pulangan % | SPY tempoh sama % |
 |---|---|---|---|---|
-| GABUNGAN_10 | M70 (4, kaedah), M03 (3, henti), M18 (3, kaedah) | 48 | -5.62 | -4.80 |
+| GABUNGAN_10 | M70 (4, kaedah), M03 (3, henti), M18 (3, kaedah) | 48 | -5.82 | -4.80 |
 | TOP1_10 | M70 (10, kaedah) | 48 | +5.18 | -4.80 |
 | RAWAK_KAEDAH_10 | M11 (4, henti), M111 (3, henti), M148 (3, henti) | 48 | -3.64 | -4.80 |
 
@@ -112,12 +112,12 @@ RISIKO_10 dipasangkan dengan RS_10: susunan calon SAMA, hanya saiz berbeza (risi
 
 ### Jalur kawalan rawak (20 cabutan, sesi 2026-12-30)
 
-Jalur: min 0.8839 | p10 0.9126 | median 0.9745 | p90 1.0514 | maks 1.1276
+Jalur: min 0.8839 | p10 0.9119 | median 0.9729 | p90 1.0514 | maks 1.1276
 
 | Lorong | Ekuiti | Persentil dalam jalur | Di luar jalur? |
 |---|---|---|---|
-| GABUNGAN_10 | 0.9438 | 20 | tidak |
-| RAWAK_10 | 0.9435 | 20 | tidak |
+| GABUNGAN_10 | 0.9418 | 20 | tidak |
+| RAWAK_10 | 0.9423 | 20 | tidak |
 | RAWAK_KAEDAH_10 | 0.9636 | 45 | tidak |
 | RISIKO_10 | 1.0073 | 75 | tidak |
 | RS_10 | 0.9829 | 65 | tidak |
