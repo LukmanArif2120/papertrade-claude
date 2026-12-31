@@ -9677,152 +9677,152 @@ tarikh,jenis,nama,sektor,n,skor,gred,w_rs_positif,w_rs_naik,w_trend,m1m_med,pct_
 2026-12-29,Sektor,Real Estate,Real Estate,86,27.3,D,0,1,0,-0.33,39.5,2026-12-30 20:04 MYT
 2026-12-29,Sektor,Financial Services,Financial Services,986,18.2,E,0,0,0,-2.82,36.0,2026-12-30 20:04 MYT
 2026-12-29,Sektor,Basic Materials,Basic Materials,179,9.1,E,0,0,0,-3.16,19.6,2026-12-30 20:04 MYT
-2026-12-30,Industri,REIT - Healthcare Facilities,Real Estate,6,100.0,A,1,1,1,8.0,66.7,2026-12-31 18:11 MYT
-2026-12-30,Industri,Electronics & Computer Distribution,Technology,7,99.3,A,1,1,1,6.18,57.1,2026-12-31 18:11 MYT
-2026-12-30,Industri,Advertising Agencies,Communication Services,18,98.6,A,1,1,1,3.58,77.8,2026-12-31 18:11 MYT
-2026-12-30,Industri,Diagnostics & Research,Healthcare,34,97.8,A,1,1,1,2.18,73.5,2026-12-31 18:11 MYT
-2026-12-30,Industri,Financial Data & Stock Exchanges,Financial Services,13,97.1,A,1,1,1,1.66,84.6,2026-12-31 18:11 MYT
-2026-12-30,Industri,Shell Companies,Financial Services,301,96.4,A,1,1,1,0.52,55.8,2026-12-31 18:11 MYT
-2026-12-30,Industri,Oil & Gas Midstream,Energy,49,95.7,A,1,1,0,6.62,69.4,2026-12-31 18:11 MYT
-2026-12-30,Industri,Oil & Gas Refining & Marketing,Energy,16,94.9,A,1,1,0,5.6,56.2,2026-12-31 18:11 MYT
-2026-12-30,Industri,Beverages - Non-Alcoholic,Consumer Defensive,16,94.2,A,1,1,1,-1.16,62.5,2026-12-31 18:11 MYT
-2026-12-30,Industri,Healthcare Plans,Healthcare,10,93.5,A,1,1,0,-0.03,50.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Utilities - Independent Power Producers,Utilities,8,92.8,A,0,1,0,12.77,25.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Broadcasting,Communication Services,8,92.0,A,0,1,0,12.69,50.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Utilities - Diversified,Utilities,5,90.9,A,1,0,1,-0.45,60.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Utilities - Renewable,Utilities,10,90.9,A,0,1,0,11.27,30.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Computer Hardware,Technology,23,89.9,A,0,1,0,9.63,34.8,2026-12-31 18:11 MYT
-2026-12-30,Industri,Marine Shipping,Industrials,26,89.1,A,0,1,0,9.51,65.4,2026-12-31 18:11 MYT
-2026-12-30,Industri,Communication Equipment,Technology,28,88.4,A,0,1,0,7.88,39.3,2026-12-31 18:11 MYT
-2026-12-30,Industri,Software - Infrastructure,Technology,101,87.7,A,0,1,0,6.87,58.4,2026-12-31 18:11 MYT
-2026-12-30,Industri,Telecom Services,Communication Services,42,87.0,A,0,1,0,5.46,54.8,2026-12-31 18:11 MYT
-2026-12-30,Industri,Aerospace & Defense,Industrials,67,86.2,A,0,1,0,5.22,40.3,2026-12-31 18:11 MYT
-2026-12-30,Industri,Electronic Gaming & Multimedia,Communication Services,10,85.5,A,0,1,0,4.65,50.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Entertainment,Communication Services,33,84.8,A,0,1,0,4.63,78.8,2026-12-31 18:11 MYT
-2026-12-30,Industri,REIT - Mortgage,Real Estate,13,84.1,A,0,1,0,3.62,46.2,2026-12-31 18:11 MYT
-2026-12-30,Industri,Engineering & Construction,Industrials,37,83.3,A,0,1,0,2.82,32.4,2026-12-31 18:11 MYT
-2026-12-30,Industri,Consulting Services,Industrials,16,82.6,A,0,1,0,2.71,56.2,2026-12-31 18:11 MYT
-2026-12-30,Industri,REIT - Diversified,Real Estate,4,81.9,A,0,1,0,2.7,25.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Tobacco,Consumer Defensive,7,81.2,A,0,1,0,2.56,42.9,2026-12-31 18:11 MYT
-2026-12-30,Industri,Security & Protection Services,Industrials,14,80.4,A,0,1,0,2.33,71.4,2026-12-31 18:11 MYT
-2026-12-30,Industri,Travel Services,Consumer Cyclical,13,79.7,B,1,0,1,-1.81,61.5,2026-12-31 18:11 MYT
-2026-12-30,Industri,Auto Manufacturers,Consumer Cyclical,11,79.0,B,0,1,0,2.31,45.5,2026-12-31 18:11 MYT
-2026-12-30,Industri,Insurance - Diversified,Financial Services,11,77.9,B,1,0,1,-2.03,54.5,2026-12-31 18:11 MYT
-2026-12-30,Industri,Oil & Gas Equipment & Services,Energy,40,77.9,B,0,1,0,2.13,20.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Steel,Basic Materials,13,76.8,B,0,1,0,1.83,46.2,2026-12-31 18:11 MYT
-2026-12-30,Industri,Medical Distribution,Healthcare,4,76.1,B,0,1,0,1.75,100.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Electrical Equipment & Parts,Industrials,24,75.0,B,0,1,0,1.55,16.7,2026-12-31 18:11 MYT
-2026-12-30,Industri,Insurance - Property & Casualty,Financial Services,44,75.0,B,1,0,1,-2.92,68.2,2026-12-31 18:11 MYT
-2026-12-30,Industri,Coking Coal,Basic Materials,4,73.9,B,0,1,0,1.49,25.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Information Technology Services,Technology,49,72.8,B,0,1,0,1.42,63.3,2026-12-31 18:11 MYT
-2026-12-30,Industri,Lodging,Consumer Cyclical,10,72.8,B,1,0,1,-3.16,80.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Scientific & Technical Instruments,Technology,19,71.7,B,0,1,0,0.77,47.4,2026-12-31 18:11 MYT
-2026-12-30,Industri,REIT - Retail,Real Estate,6,71.0,B,0,1,0,0.66,50.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Oil & Gas Integrated,Energy,17,70.3,B,0,1,0,0.53,41.2,2026-12-31 18:11 MYT
-2026-12-30,Industri,Health Information Services,Healthcare,25,69.6,B,0,1,0,0.35,72.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Airlines,Industrials,14,68.8,B,0,1,0,0.3,64.3,2026-12-31 18:11 MYT
-2026-12-30,Industri,Drug Manufacturers - Specialty & Generic,Healthcare,40,68.1,B,0,1,0,0.06,70.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Medical Devices,Healthcare,77,67.4,B,0,1,0,-0.12,53.2,2026-12-31 18:11 MYT
-2026-12-30,Industri,Farm Products,Consumer Defensive,17,66.7,B,0,1,0,-0.34,17.6,2026-12-31 18:11 MYT
-2026-12-30,Industri,Internet Content & Information,Communication Services,40,65.9,B,0,1,0,-0.38,45.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Education & Training Services,Consumer Defensive,19,65.2,B,0,1,0,-0.5,10.5,2026-12-31 18:11 MYT
-2026-12-30,Industri,REIT - Office,Real Estate,9,64.5,B,0,1,0,-0.52,55.6,2026-12-31 18:11 MYT
-2026-12-30,Industri,Publishing,Communication Services,7,63.8,B,0,1,0,-0.56,42.9,2026-12-31 18:11 MYT
-2026-12-30,Industri,Food Distribution,Consumer Defensive,8,63.0,B,0,1,0,-0.61,50.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Rental & Leasing Services,Industrials,17,62.3,B,1,0,0,-0.71,52.9,2026-12-31 18:11 MYT
-2026-12-30,Industri,Pollution & Treatment Controls,Industrials,6,61.6,B,0,1,0,-0.91,16.7,2026-12-31 18:11 MYT
-2026-12-30,Industri,Gambling,Consumer Cyclical,9,60.9,B,0,1,0,-0.93,22.2,2026-12-31 18:11 MYT
-2026-12-30,Industri,Software - Application,Technology,134,60.1,B,0,1,0,-0.93,53.7,2026-12-31 18:11 MYT
-2026-12-30,Industri,Metal Fabrication,Industrials,13,59.4,C,0,1,0,-1.0,38.5,2026-12-31 18:11 MYT
-2026-12-30,Industri,Discount Stores,Consumer Defensive,9,58.7,C,1,0,1,-4.99,77.8,2026-12-31 18:11 MYT
-2026-12-30,Industri,Specialty Business Services,Industrials,32,58.0,C,0,1,0,-1.17,50.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Solar,Technology,9,57.2,C,0,1,0,-1.19,0.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Grocery Stores,Consumer Defensive,9,56.5,C,0,1,0,-1.24,22.2,2026-12-31 18:11 MYT
-2026-12-30,Industri,Specialty Industrial Machinery,Industrials,56,55.8,C,0,1,0,-1.28,33.9,2026-12-31 18:11 MYT
-2026-12-30,Industri,Other Industrial Metals & Mining,Basic Materials,19,55.1,C,0,1,0,-1.58,5.3,2026-12-31 18:11 MYT
-2026-12-30,Industri,Medical Care Facilities,Healthcare,35,54.3,C,0,0,0,2.61,65.7,2026-12-31 18:11 MYT
-2026-12-30,Industri,Household & Personal Products,Consumer Defensive,20,53.3,C,1,0,1,-6.44,75.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Integrated Freight & Logistics,Industrials,17,53.3,C,0,1,0,-1.67,41.2,2026-12-31 18:11 MYT
-2026-12-30,Industri,Oil & Gas Drilling,Energy,6,51.8,C,0,0,0,2.53,33.3,2026-12-31 18:11 MYT
-2026-12-30,Industri,Packaged Foods,Consumer Defensive,41,51.8,C,0,1,0,-1.74,41.5,2026-12-31 18:11 MYT
-2026-12-30,Industri,Personal Services,Consumer Cyclical,9,50.7,C,0,0,0,1.89,33.3,2026-12-31 18:11 MYT
-2026-12-30,Industri,Waste Management,Industrials,9,50.0,C,0,0,1,-2.21,66.7,2026-12-31 18:11 MYT
-2026-12-30,Industri,Internet Retail,Consumer Cyclical,19,49.3,C,0,1,0,-2.35,36.8,2026-12-31 18:11 MYT
-2026-12-30,Industri,Semiconductors,Technology,53,48.6,C,0,0,0,0.89,20.8,2026-12-31 18:11 MYT
-2026-12-30,Industri,Beverages - Wineries & Distilleries,Consumer Defensive,4,47.8,C,0,1,0,-3.58,75.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,REIT - Specialty,Real Estate,3,47.1,C,0,1,0,-3.65,0.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Restaurants,Consumer Cyclical,40,46.4,C,0,0,0,0.2,70.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Auto & Truck Dealerships,Consumer Cyclical,16,45.7,C,0,0,0,-0.37,43.8,2026-12-31 18:11 MYT
-2026-12-30,Industri,Consumer Electronics,Technology,4,44.9,C,0,1,0,-4.53,100.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Medical Instruments & Supplies,Healthcare,35,44.2,C,0,0,0,-1.07,65.7,2026-12-31 18:11 MYT
-2026-12-30,Industri,Staffing & Employment Services,Industrials,15,43.5,C,1,0,0,-5.18,60.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Uranium,Energy,6,42.8,C,0,1,0,-5.68,0.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Conglomerates,Industrials,19,42.0,C,0,0,0,-1.4,26.3,2026-12-31 18:11 MYT
-2026-12-30,Industri,Electronic Components,Technology,31,41.3,C,0,0,0,-1.65,12.9,2026-12-31 18:11 MYT
-2026-12-30,Industri,Tools & Accessories,Industrials,10,40.6,C,0,0,0,-1.98,20.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Utilities - Regulated Electric,Utilities,37,39.9,D,0,0,0,-2.02,37.8,2026-12-31 18:11 MYT
-2026-12-30,Industri,Railroads,Industrials,10,38.8,D,0,0,0,-2.03,60.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Recreational Vehicles,Consumer Cyclical,12,38.8,D,0,1,0,-6.97,8.3,2026-12-31 18:11 MYT
-2026-12-30,Industri,Real Estate Services,Real Estate,28,37.7,D,0,0,0,-2.79,28.6,2026-12-31 18:11 MYT
-2026-12-30,Industri,Mortgage Finance,Financial Services,6,37.0,D,0,0,0,-2.94,33.3,2026-12-31 18:11 MYT
-2026-12-30,Industri,Farm & Heavy Construction Machinery,Industrials,18,36.2,D,0,0,0,-3.33,38.9,2026-12-31 18:11 MYT
-2026-12-30,Industri,Agricultural Inputs,Basic Materials,7,35.5,D,0,0,0,-3.47,0.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Trucking,Industrials,14,34.8,D,0,0,0,-3.48,14.3,2026-12-31 18:11 MYT
-2026-12-30,Industri,Building Products & Equipment,Industrials,28,34.1,D,0,0,0,-3.52,46.4,2026-12-31 18:11 MYT
-2026-12-30,Industri,Aluminum,Basic Materials,4,33.3,D,0,0,0,-3.72,0.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Asset Management,Financial Services,98,32.6,D,0,0,0,-3.73,35.7,2026-12-31 18:11 MYT
-2026-12-30,Industri,Drug Manufacturers - General,Healthcare,16,31.9,D,0,0,0,-3.75,56.2,2026-12-31 18:11 MYT
-2026-12-30,Industri,Utilities - Regulated Gas,Utilities,13,31.2,D,0,0,0,-3.92,30.8,2026-12-31 18:11 MYT
-2026-12-30,Industri,Industrial Distribution,Industrials,22,30.4,D,0,0,0,-4.06,45.5,2026-12-31 18:11 MYT
-2026-12-30,Industri,Building Materials,Basic Materials,15,29.7,D,0,0,0,-4.13,26.7,2026-12-31 18:11 MYT
-2026-12-30,Industri,Auto Parts,Consumer Cyclical,35,29.0,D,0,0,0,-4.26,20.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Airports & Air Services,Industrials,5,28.3,D,0,0,0,-4.38,0.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Banks - Diversified,Financial Services,20,27.5,D,0,0,0,-4.4,0.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Thermal Coal,Energy,5,26.8,D,0,0,0,-4.4,20.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Credit Services,Financial Services,42,26.1,D,0,0,0,-4.52,19.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Insurance Brokers,Financial Services,19,25.4,D,0,0,0,-4.54,68.4,2026-12-31 18:11 MYT
-2026-12-30,Industri,Gold,Basic Materials,34,24.6,D,0,0,0,-4.57,8.8,2026-12-31 18:11 MYT
-2026-12-30,Industri,Utilities - Regulated Water,Utilities,11,23.9,D,0,0,0,-4.59,36.4,2026-12-31 18:11 MYT
-2026-12-30,Industri,Luxury Goods,Consumer Cyclical,7,23.2,D,0,0,0,-4.88,28.6,2026-12-31 18:11 MYT
-2026-12-30,Industri,Insurance - Specialty,Financial Services,12,22.5,D,0,0,0,-4.92,16.7,2026-12-31 18:11 MYT
-2026-12-30,Industri,Oil & Gas E&P,Energy,53,21.7,D,0,0,0,-5.02,20.8,2026-12-31 18:11 MYT
-2026-12-30,Industri,Insurance - Reinsurance,Financial Services,6,21.0,D,0,0,0,-5.13,83.3,2026-12-31 18:11 MYT
-2026-12-30,Industri,Chemicals,Basic Materials,12,20.3,D,0,0,0,-5.54,16.7,2026-12-31 18:11 MYT
-2026-12-30,Industri,Confectioners,Consumer Defensive,3,19.6,E,0,0,0,-5.66,33.3,2026-12-31 18:11 MYT
-2026-12-30,Industri,Other Precious Metals & Mining,Basic Materials,9,18.8,E,0,0,0,-5.74,0.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,REIT - Residential,Real Estate,4,18.1,E,0,0,0,-5.92,25.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Leisure,Consumer Cyclical,17,17.4,E,0,0,0,-6.31,52.9,2026-12-31 18:11 MYT
-2026-12-30,Industri,Specialty Chemicals,Basic Materials,44,16.7,E,0,0,0,-6.52,27.3,2026-12-31 18:11 MYT
-2026-12-30,Industri,Beverages - Brewers,Consumer Defensive,7,15.9,E,0,0,0,-6.56,42.9,2026-12-31 18:11 MYT
-2026-12-30,Industri,Capital Markets,Financial Services,48,15.2,E,0,0,0,-6.6,4.2,2026-12-31 18:11 MYT
-2026-12-30,Industri,Paper & Paper Products,Basic Materials,3,14.5,E,0,0,0,-6.61,33.3,2026-12-31 18:11 MYT
-2026-12-30,Industri,Copper,Basic Materials,7,13.8,E,0,0,0,-6.91,0.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Resorts & Casinos,Consumer Cyclical,13,13.0,E,0,0,0,-7.46,15.4,2026-12-31 18:11 MYT
-2026-12-30,Industri,Insurance - Life,Financial Services,20,12.3,E,0,0,0,-7.48,25.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Real Estate - Development,Real Estate,7,11.6,E,0,0,0,-7.56,28.6,2026-12-31 18:11 MYT
-2026-12-30,Industri,Biotechnology,Healthcare,261,10.9,E,0,0,0,-7.72,32.2,2026-12-31 18:11 MYT
-2026-12-30,Industri,Packaging & Containers,Consumer Cyclical,16,10.1,E,0,0,0,-8.23,43.8,2026-12-31 18:11 MYT
-2026-12-30,Industri,Financial Conglomerates,Financial Services,4,9.4,E,0,0,0,-8.27,25.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Specialty Retail,Consumer Cyclical,26,8.7,E,0,0,0,-9.08,46.2,2026-12-31 18:11 MYT
-2026-12-30,Industri,Silver,Basic Materials,4,8.0,E,0,0,0,-9.15,0.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Home Improvement Retail,Consumer Cyclical,6,7.2,E,0,0,0,-10.28,33.3,2026-12-31 18:11 MYT
-2026-12-30,Industri,Semiconductor Equipment & Materials,Technology,27,6.5,E,0,0,0,-10.67,0.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Apparel Retail,Consumer Cyclical,22,5.8,E,0,0,0,-10.73,9.1,2026-12-31 18:11 MYT
-2026-12-30,Industri,Banks - Regional,Financial Services,340,5.1,E,0,0,0,-11.23,14.7,2026-12-31 18:11 MYT
-2026-12-30,Industri,"Furnishings, Fixtures & Appliances",Consumer Cyclical,21,4.3,E,0,0,0,-13.93,23.8,2026-12-31 18:11 MYT
-2026-12-30,Industri,Footwear & Accessories,Consumer Cyclical,11,3.6,E,0,0,0,-14.46,45.5,2026-12-31 18:11 MYT
-2026-12-30,Industri,Lumber & Wood Production,Basic Materials,4,2.9,E,0,0,0,-14.6,0.0,2026-12-31 18:11 MYT
-2026-12-30,Industri,Apparel Manufacturing,Consumer Cyclical,17,2.2,E,0,0,0,-14.64,47.1,2026-12-31 18:11 MYT
-2026-12-30,Industri,Residential Construction,Consumer Cyclical,18,1.4,E,0,0,0,-17.9,16.7,2026-12-31 18:11 MYT
-2026-12-30,Industri,Department Stores,Consumer Cyclical,5,0.7,E,0,0,0,-19.64,40.0,2026-12-31 18:11 MYT
-2026-12-30,Sektor,Communication Services,Communication Services,158,100.0,A,0,1,0,4.17,58.9,2026-12-31 18:11 MYT
-2026-12-30,Sektor,Healthcare,Healthcare,537,90.9,A,0,0,0,-2.63,48.4,2026-12-31 18:11 MYT
-2026-12-30,Sektor,Technology,Technology,485,81.8,A,0,1,0,0.5,43.9,2026-12-31 18:11 MYT
-2026-12-30,Sektor,Consumer Defensive,Consumer Defensive,160,72.7,B,0,1,0,-1.74,43.8,2026-12-31 18:11 MYT
-2026-12-30,Sektor,Industrials,Industrials,490,63.6,B,0,1,0,0.02,42.0,2026-12-31 18:11 MYT
-2026-12-30,Sektor,Real Estate,Real Estate,85,54.5,C,0,1,0,-0.49,38.8,2026-12-31 18:11 MYT
-2026-12-30,Sektor,Consumer Cyclical,Consumer Cyclical,355,45.5,C,0,0,0,-6.33,38.0,2026-12-31 18:11 MYT
-2026-12-30,Sektor,Energy,Energy,192,36.4,D,0,1,0,1.15,37.5,2026-12-31 18:11 MYT
-2026-12-30,Sektor,Utilities,Utilities,84,27.3,D,0,1,0,-1.92,35.7,2026-12-31 18:11 MYT
-2026-12-30,Sektor,Financial Services,Financial Services,984,18.2,E,0,0,0,-3.31,34.3,2026-12-31 18:11 MYT
-2026-12-30,Sektor,Basic Materials,Basic Materials,179,9.1,E,0,0,0,-4.7,16.8,2026-12-31 18:11 MYT
+2026-12-30,Industri,REIT - Healthcare Facilities,Real Estate,6,100.0,A,1,1,1,8.0,66.7,2026-12-31 20:27 MYT
+2026-12-30,Industri,Electronics & Computer Distribution,Technology,7,99.3,A,1,1,1,6.18,57.1,2026-12-31 20:27 MYT
+2026-12-30,Industri,Advertising Agencies,Communication Services,18,98.6,A,1,1,1,3.58,77.8,2026-12-31 20:27 MYT
+2026-12-30,Industri,Diagnostics & Research,Healthcare,34,97.8,A,1,1,1,2.18,73.5,2026-12-31 20:27 MYT
+2026-12-30,Industri,Financial Data & Stock Exchanges,Financial Services,13,97.1,A,1,1,1,1.66,84.6,2026-12-31 20:27 MYT
+2026-12-30,Industri,Shell Companies,Financial Services,301,96.4,A,1,1,1,0.52,55.8,2026-12-31 20:27 MYT
+2026-12-30,Industri,Oil & Gas Midstream,Energy,49,95.7,A,1,1,0,6.62,69.4,2026-12-31 20:27 MYT
+2026-12-30,Industri,Oil & Gas Refining & Marketing,Energy,16,94.9,A,1,1,0,5.6,56.2,2026-12-31 20:27 MYT
+2026-12-30,Industri,Beverages - Non-Alcoholic,Consumer Defensive,16,94.2,A,1,1,1,-1.16,62.5,2026-12-31 20:27 MYT
+2026-12-30,Industri,Healthcare Plans,Healthcare,10,93.5,A,1,1,0,-0.03,50.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Utilities - Independent Power Producers,Utilities,8,92.8,A,0,1,0,12.77,25.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Broadcasting,Communication Services,8,92.0,A,0,1,0,12.69,50.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Utilities - Diversified,Utilities,5,90.9,A,1,0,1,-0.45,60.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Utilities - Renewable,Utilities,10,90.9,A,0,1,0,11.27,30.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Computer Hardware,Technology,23,89.9,A,0,1,0,9.63,34.8,2026-12-31 20:27 MYT
+2026-12-30,Industri,Marine Shipping,Industrials,26,89.1,A,0,1,0,9.51,65.4,2026-12-31 20:27 MYT
+2026-12-30,Industri,Communication Equipment,Technology,28,88.4,A,0,1,0,7.88,39.3,2026-12-31 20:27 MYT
+2026-12-30,Industri,Software - Infrastructure,Technology,101,87.7,A,0,1,0,6.87,58.4,2026-12-31 20:27 MYT
+2026-12-30,Industri,Telecom Services,Communication Services,42,87.0,A,0,1,0,5.46,54.8,2026-12-31 20:27 MYT
+2026-12-30,Industri,Aerospace & Defense,Industrials,67,86.2,A,0,1,0,5.22,40.3,2026-12-31 20:27 MYT
+2026-12-30,Industri,Electronic Gaming & Multimedia,Communication Services,10,85.5,A,0,1,0,4.65,50.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Entertainment,Communication Services,33,84.8,A,0,1,0,4.63,78.8,2026-12-31 20:27 MYT
+2026-12-30,Industri,REIT - Mortgage,Real Estate,13,84.1,A,0,1,0,3.62,46.2,2026-12-31 20:27 MYT
+2026-12-30,Industri,Engineering & Construction,Industrials,37,83.3,A,0,1,0,2.82,32.4,2026-12-31 20:27 MYT
+2026-12-30,Industri,Consulting Services,Industrials,16,82.6,A,0,1,0,2.71,56.2,2026-12-31 20:27 MYT
+2026-12-30,Industri,REIT - Diversified,Real Estate,4,81.9,A,0,1,0,2.7,25.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Tobacco,Consumer Defensive,7,81.2,A,0,1,0,2.56,42.9,2026-12-31 20:27 MYT
+2026-12-30,Industri,Security & Protection Services,Industrials,14,80.4,A,0,1,0,2.33,71.4,2026-12-31 20:27 MYT
+2026-12-30,Industri,Travel Services,Consumer Cyclical,13,79.7,B,1,0,1,-1.81,61.5,2026-12-31 20:27 MYT
+2026-12-30,Industri,Auto Manufacturers,Consumer Cyclical,11,79.0,B,0,1,0,2.31,45.5,2026-12-31 20:27 MYT
+2026-12-30,Industri,Insurance - Diversified,Financial Services,11,77.9,B,1,0,1,-2.03,54.5,2026-12-31 20:27 MYT
+2026-12-30,Industri,Oil & Gas Equipment & Services,Energy,40,77.9,B,0,1,0,2.13,20.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Steel,Basic Materials,13,76.8,B,0,1,0,1.83,46.2,2026-12-31 20:27 MYT
+2026-12-30,Industri,Medical Distribution,Healthcare,4,76.1,B,0,1,0,1.75,100.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Electrical Equipment & Parts,Industrials,24,75.0,B,0,1,0,1.55,16.7,2026-12-31 20:27 MYT
+2026-12-30,Industri,Insurance - Property & Casualty,Financial Services,44,75.0,B,1,0,1,-2.92,68.2,2026-12-31 20:27 MYT
+2026-12-30,Industri,Coking Coal,Basic Materials,4,73.9,B,0,1,0,1.49,25.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Information Technology Services,Technology,49,72.8,B,0,1,0,1.42,63.3,2026-12-31 20:27 MYT
+2026-12-30,Industri,Lodging,Consumer Cyclical,10,72.8,B,1,0,1,-3.16,80.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Scientific & Technical Instruments,Technology,19,71.7,B,0,1,0,0.77,47.4,2026-12-31 20:27 MYT
+2026-12-30,Industri,REIT - Retail,Real Estate,6,71.0,B,0,1,0,0.66,50.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Oil & Gas Integrated,Energy,17,70.3,B,0,1,0,0.53,41.2,2026-12-31 20:27 MYT
+2026-12-30,Industri,Health Information Services,Healthcare,25,69.6,B,0,1,0,0.35,72.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Airlines,Industrials,14,68.8,B,0,1,0,0.3,64.3,2026-12-31 20:27 MYT
+2026-12-30,Industri,Medical Devices,Healthcare,77,68.1,B,0,1,0,-0.12,53.2,2026-12-31 20:27 MYT
+2026-12-30,Industri,Drug Manufacturers - Specialty & Generic,Healthcare,41,67.4,B,0,1,0,-0.23,68.3,2026-12-31 20:27 MYT
+2026-12-30,Industri,Farm Products,Consumer Defensive,17,66.7,B,0,1,0,-0.34,17.6,2026-12-31 20:27 MYT
+2026-12-30,Industri,Internet Content & Information,Communication Services,40,65.9,B,0,1,0,-0.38,45.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Education & Training Services,Consumer Defensive,19,65.2,B,0,1,0,-0.5,10.5,2026-12-31 20:27 MYT
+2026-12-30,Industri,REIT - Office,Real Estate,9,64.5,B,0,1,0,-0.52,55.6,2026-12-31 20:27 MYT
+2026-12-30,Industri,Publishing,Communication Services,7,63.8,B,0,1,0,-0.56,42.9,2026-12-31 20:27 MYT
+2026-12-30,Industri,Food Distribution,Consumer Defensive,8,63.0,B,0,1,0,-0.61,50.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Rental & Leasing Services,Industrials,17,62.3,B,1,0,0,-0.71,52.9,2026-12-31 20:27 MYT
+2026-12-30,Industri,Pollution & Treatment Controls,Industrials,6,61.6,B,0,1,0,-0.91,16.7,2026-12-31 20:27 MYT
+2026-12-30,Industri,Gambling,Consumer Cyclical,9,60.9,B,0,1,0,-0.93,22.2,2026-12-31 20:27 MYT
+2026-12-30,Industri,Software - Application,Technology,134,60.1,B,0,1,0,-0.93,53.7,2026-12-31 20:27 MYT
+2026-12-30,Industri,Metal Fabrication,Industrials,13,59.4,C,0,1,0,-1.0,38.5,2026-12-31 20:27 MYT
+2026-12-30,Industri,Discount Stores,Consumer Defensive,9,58.7,C,1,0,1,-4.99,77.8,2026-12-31 20:27 MYT
+2026-12-30,Industri,Specialty Business Services,Industrials,32,58.0,C,0,1,0,-1.17,50.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Solar,Technology,9,57.2,C,0,1,0,-1.19,0.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Grocery Stores,Consumer Defensive,9,56.5,C,0,1,0,-1.24,22.2,2026-12-31 20:27 MYT
+2026-12-30,Industri,Specialty Industrial Machinery,Industrials,56,55.8,C,0,1,0,-1.28,33.9,2026-12-31 20:27 MYT
+2026-12-30,Industri,Other Industrial Metals & Mining,Basic Materials,19,55.1,C,0,1,0,-1.58,5.3,2026-12-31 20:27 MYT
+2026-12-30,Industri,Medical Care Facilities,Healthcare,35,54.3,C,0,0,0,2.61,65.7,2026-12-31 20:27 MYT
+2026-12-30,Industri,Household & Personal Products,Consumer Defensive,20,53.3,C,1,0,1,-6.44,75.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Integrated Freight & Logistics,Industrials,17,53.3,C,0,1,0,-1.67,41.2,2026-12-31 20:27 MYT
+2026-12-30,Industri,Oil & Gas Drilling,Energy,6,51.8,C,0,0,0,2.53,33.3,2026-12-31 20:27 MYT
+2026-12-30,Industri,Packaged Foods,Consumer Defensive,41,51.8,C,0,1,0,-1.74,41.5,2026-12-31 20:27 MYT
+2026-12-30,Industri,Personal Services,Consumer Cyclical,9,50.7,C,0,0,0,1.89,33.3,2026-12-31 20:27 MYT
+2026-12-30,Industri,Waste Management,Industrials,9,50.0,C,0,0,1,-2.21,66.7,2026-12-31 20:27 MYT
+2026-12-30,Industri,Internet Retail,Consumer Cyclical,19,49.3,C,0,1,0,-2.35,36.8,2026-12-31 20:27 MYT
+2026-12-30,Industri,Semiconductors,Technology,53,48.6,C,0,0,0,0.89,20.8,2026-12-31 20:27 MYT
+2026-12-30,Industri,Beverages - Wineries & Distilleries,Consumer Defensive,4,47.8,C,0,1,0,-3.58,75.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,REIT - Specialty,Real Estate,3,47.1,C,0,1,0,-3.65,0.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Restaurants,Consumer Cyclical,40,46.4,C,0,0,0,0.2,70.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Auto & Truck Dealerships,Consumer Cyclical,16,45.7,C,0,0,0,-0.37,43.8,2026-12-31 20:27 MYT
+2026-12-30,Industri,Consumer Electronics,Technology,4,44.9,C,0,1,0,-4.53,100.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Medical Instruments & Supplies,Healthcare,35,44.2,C,0,0,0,-1.07,65.7,2026-12-31 20:27 MYT
+2026-12-30,Industri,Staffing & Employment Services,Industrials,15,43.5,C,1,0,0,-5.18,60.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Uranium,Energy,6,42.8,C,0,1,0,-5.68,0.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Conglomerates,Industrials,19,42.0,C,0,0,0,-1.4,26.3,2026-12-31 20:27 MYT
+2026-12-30,Industri,Electronic Components,Technology,31,41.3,C,0,0,0,-1.65,12.9,2026-12-31 20:27 MYT
+2026-12-30,Industri,Tools & Accessories,Industrials,10,40.6,C,0,0,0,-1.98,20.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Utilities - Regulated Electric,Utilities,37,39.9,D,0,0,0,-2.02,37.8,2026-12-31 20:27 MYT
+2026-12-30,Industri,Railroads,Industrials,10,38.8,D,0,0,0,-2.03,60.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Recreational Vehicles,Consumer Cyclical,12,38.8,D,0,1,0,-6.97,8.3,2026-12-31 20:27 MYT
+2026-12-30,Industri,Real Estate Services,Real Estate,28,37.7,D,0,0,0,-2.79,28.6,2026-12-31 20:27 MYT
+2026-12-30,Industri,Mortgage Finance,Financial Services,6,37.0,D,0,0,0,-2.94,33.3,2026-12-31 20:27 MYT
+2026-12-30,Industri,Farm & Heavy Construction Machinery,Industrials,18,36.2,D,0,0,0,-3.33,38.9,2026-12-31 20:27 MYT
+2026-12-30,Industri,Agricultural Inputs,Basic Materials,7,35.5,D,0,0,0,-3.47,0.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Trucking,Industrials,14,34.8,D,0,0,0,-3.48,14.3,2026-12-31 20:27 MYT
+2026-12-30,Industri,Building Products & Equipment,Industrials,28,34.1,D,0,0,0,-3.52,46.4,2026-12-31 20:27 MYT
+2026-12-30,Industri,Aluminum,Basic Materials,4,33.3,D,0,0,0,-3.72,0.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Asset Management,Financial Services,98,32.6,D,0,0,0,-3.73,35.7,2026-12-31 20:27 MYT
+2026-12-30,Industri,Drug Manufacturers - General,Healthcare,16,31.9,D,0,0,0,-3.75,56.2,2026-12-31 20:27 MYT
+2026-12-30,Industri,Utilities - Regulated Gas,Utilities,13,31.2,D,0,0,0,-3.92,30.8,2026-12-31 20:27 MYT
+2026-12-30,Industri,Industrial Distribution,Industrials,22,30.4,D,0,0,0,-4.06,45.5,2026-12-31 20:27 MYT
+2026-12-30,Industri,Building Materials,Basic Materials,15,29.7,D,0,0,0,-4.13,26.7,2026-12-31 20:27 MYT
+2026-12-30,Industri,Auto Parts,Consumer Cyclical,35,29.0,D,0,0,0,-4.26,20.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Airports & Air Services,Industrials,5,28.3,D,0,0,0,-4.38,0.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Banks - Diversified,Financial Services,20,27.5,D,0,0,0,-4.4,0.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Thermal Coal,Energy,5,26.8,D,0,0,0,-4.4,20.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Credit Services,Financial Services,42,26.1,D,0,0,0,-4.52,19.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Insurance Brokers,Financial Services,19,25.4,D,0,0,0,-4.54,68.4,2026-12-31 20:27 MYT
+2026-12-30,Industri,Gold,Basic Materials,34,24.6,D,0,0,0,-4.57,8.8,2026-12-31 20:27 MYT
+2026-12-30,Industri,Utilities - Regulated Water,Utilities,11,23.9,D,0,0,0,-4.59,36.4,2026-12-31 20:27 MYT
+2026-12-30,Industri,Luxury Goods,Consumer Cyclical,7,23.2,D,0,0,0,-4.88,28.6,2026-12-31 20:27 MYT
+2026-12-30,Industri,Insurance - Specialty,Financial Services,12,22.5,D,0,0,0,-4.92,16.7,2026-12-31 20:27 MYT
+2026-12-30,Industri,Oil & Gas E&P,Energy,53,21.7,D,0,0,0,-5.02,20.8,2026-12-31 20:27 MYT
+2026-12-30,Industri,Insurance - Reinsurance,Financial Services,6,21.0,D,0,0,0,-5.13,83.3,2026-12-31 20:27 MYT
+2026-12-30,Industri,Chemicals,Basic Materials,12,20.3,D,0,0,0,-5.54,16.7,2026-12-31 20:27 MYT
+2026-12-30,Industri,Confectioners,Consumer Defensive,3,19.6,E,0,0,0,-5.66,33.3,2026-12-31 20:27 MYT
+2026-12-30,Industri,Other Precious Metals & Mining,Basic Materials,9,18.8,E,0,0,0,-5.74,0.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,REIT - Residential,Real Estate,4,18.1,E,0,0,0,-5.92,25.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Leisure,Consumer Cyclical,17,17.4,E,0,0,0,-6.31,52.9,2026-12-31 20:27 MYT
+2026-12-30,Industri,Specialty Chemicals,Basic Materials,44,16.7,E,0,0,0,-6.52,27.3,2026-12-31 20:27 MYT
+2026-12-30,Industri,Beverages - Brewers,Consumer Defensive,7,15.9,E,0,0,0,-6.56,42.9,2026-12-31 20:27 MYT
+2026-12-30,Industri,Capital Markets,Financial Services,48,15.2,E,0,0,0,-6.6,4.2,2026-12-31 20:27 MYT
+2026-12-30,Industri,Paper & Paper Products,Basic Materials,3,14.5,E,0,0,0,-6.61,33.3,2026-12-31 20:27 MYT
+2026-12-30,Industri,Copper,Basic Materials,7,13.8,E,0,0,0,-6.91,0.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Resorts & Casinos,Consumer Cyclical,13,13.0,E,0,0,0,-7.46,15.4,2026-12-31 20:27 MYT
+2026-12-30,Industri,Insurance - Life,Financial Services,20,12.3,E,0,0,0,-7.48,25.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Real Estate - Development,Real Estate,7,11.6,E,0,0,0,-7.56,28.6,2026-12-31 20:27 MYT
+2026-12-30,Industri,Biotechnology,Healthcare,261,10.9,E,0,0,0,-7.72,32.2,2026-12-31 20:27 MYT
+2026-12-30,Industri,Packaging & Containers,Consumer Cyclical,16,10.1,E,0,0,0,-8.23,43.8,2026-12-31 20:27 MYT
+2026-12-30,Industri,Financial Conglomerates,Financial Services,4,9.4,E,0,0,0,-8.27,25.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Specialty Retail,Consumer Cyclical,26,8.7,E,0,0,0,-9.08,46.2,2026-12-31 20:27 MYT
+2026-12-30,Industri,Silver,Basic Materials,4,8.0,E,0,0,0,-9.15,0.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Home Improvement Retail,Consumer Cyclical,6,7.2,E,0,0,0,-10.28,33.3,2026-12-31 20:27 MYT
+2026-12-30,Industri,Semiconductor Equipment & Materials,Technology,27,6.5,E,0,0,0,-10.67,0.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Apparel Retail,Consumer Cyclical,22,5.8,E,0,0,0,-10.73,9.1,2026-12-31 20:27 MYT
+2026-12-30,Industri,Banks - Regional,Financial Services,340,5.1,E,0,0,0,-11.23,14.7,2026-12-31 20:27 MYT
+2026-12-30,Industri,"Furnishings, Fixtures & Appliances",Consumer Cyclical,21,4.3,E,0,0,0,-13.93,23.8,2026-12-31 20:27 MYT
+2026-12-30,Industri,Footwear & Accessories,Consumer Cyclical,11,3.6,E,0,0,0,-14.46,45.5,2026-12-31 20:27 MYT
+2026-12-30,Industri,Lumber & Wood Production,Basic Materials,4,2.9,E,0,0,0,-14.6,0.0,2026-12-31 20:27 MYT
+2026-12-30,Industri,Apparel Manufacturing,Consumer Cyclical,17,2.2,E,0,0,0,-14.64,47.1,2026-12-31 20:27 MYT
+2026-12-30,Industri,Residential Construction,Consumer Cyclical,18,1.4,E,0,0,0,-17.9,16.7,2026-12-31 20:27 MYT
+2026-12-30,Industri,Department Stores,Consumer Cyclical,5,0.7,E,0,0,0,-19.64,40.0,2026-12-31 20:27 MYT
+2026-12-30,Sektor,Communication Services,Communication Services,158,100.0,A,0,1,0,4.17,58.9,2026-12-31 20:27 MYT
+2026-12-30,Sektor,Healthcare,Healthcare,538,90.9,A,0,0,0,-2.59,48.3,2026-12-31 20:27 MYT
+2026-12-30,Sektor,Technology,Technology,485,81.8,A,0,1,0,0.5,43.9,2026-12-31 20:27 MYT
+2026-12-30,Sektor,Consumer Defensive,Consumer Defensive,160,72.7,B,0,1,0,-1.74,43.8,2026-12-31 20:27 MYT
+2026-12-30,Sektor,Industrials,Industrials,490,63.6,B,0,1,0,0.02,42.0,2026-12-31 20:27 MYT
+2026-12-30,Sektor,Real Estate,Real Estate,85,54.5,C,0,1,0,-0.49,38.8,2026-12-31 20:27 MYT
+2026-12-30,Sektor,Consumer Cyclical,Consumer Cyclical,355,45.5,C,0,0,0,-6.33,38.0,2026-12-31 20:27 MYT
+2026-12-30,Sektor,Energy,Energy,192,36.4,D,0,1,0,1.15,37.5,2026-12-31 20:27 MYT
+2026-12-30,Sektor,Utilities,Utilities,84,27.3,D,0,1,0,-1.92,35.7,2026-12-31 20:27 MYT
+2026-12-30,Sektor,Financial Services,Financial Services,984,18.2,E,0,0,0,-3.31,34.3,2026-12-31 20:27 MYT
+2026-12-30,Sektor,Basic Materials,Basic Materials,179,9.1,E,0,0,0,-4.7,16.8,2026-12-31 20:27 MYT
