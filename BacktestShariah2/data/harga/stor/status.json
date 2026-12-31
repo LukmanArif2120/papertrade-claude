@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2026-12-31 15:14 UTC",
+ "dikemaskini": "2026-12-31 17:09 UTC",
  "bar_terakhir": 20261230,
  "laras": {
   "PBR": 1.012994,
@@ -14,7 +14,7 @@
   "bar_terakhir": 20261230
  },
  "harga_B.csv": {
-  "ticker_dikemaskini": 497,
+  "ticker_dikemaskini": 496,
   "bar_terakhir": 20261230
  },
  "harga_idx.csv": {
