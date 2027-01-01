@@ -434,14 +434,14 @@
   "institusi": null
  },
  "ADP": {
-  "dikumpul": "2026-12-31",
+  "dikumpul": "2027-01-01",
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
     "tajuk": "Is Automatic Data Processing (ADP) Outperforming Other Computer and Technology Stocks This Year?",
     "tarikh": "2026-12-29",
     "selepas_tutup": false,
-    "hari_lalu": 2,
+    "hari_lalu": 3,
     "url": "https://finance.yahoo.com/markets/stocks/articles/automatic-data-processing-adp-outperforming-134003131.html?.tsrc=rss",
     "sumber": "yahoo"
    },
@@ -449,7 +449,7 @@
     "tajuk": "ADP (ADP) Stock May Be 9% Undervalued On Global Hiring Expansion",
     "tarikh": "2026-12-23",
     "selepas_tutup": false,
-    "hari_lalu": 8,
+    "hari_lalu": 9,
     "url": "https://finance.yahoo.com/markets/stocks/articles/adp-adp-stock-may-9-200641953.html?.tsrc=rss",
     "sumber": "yahoo"
    },
@@ -457,7 +457,7 @@
     "tajuk": "Automatic Data Processing (ADP), Why Is Its Latest Update Drawing Attention?",
     "tarikh": "2026-12-23",
     "selepas_tutup": false,
-    "hari_lalu": 8,
+    "hari_lalu": 9,
     "url": "https://finance.yahoo.com/markets/stocks/articles/automatic-data-processing-adp-why-181102745.html?.tsrc=rss",
     "sumber": "yahoo"
    }
@@ -1802,14 +1802,6 @@
     "selepas_tutup": true,
     "hari_lalu": 1,
     "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-customers-face-two-210756010.html?.tsrc=rss",
-    "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Michael Burry Declares Broadcom a ‘Natural Winner’ Amid Nvidia Woes. What This Means for AVGO Stock.",
-    "tarikh": "2026-12-31",
-    "selepas_tutup": false,
-    "hari_lalu": 1,
-    "url": "https://www.barchart.com/story/news/9494126/michael-burry-declares-broadcom-a-natural-winner-amid-nvidia-woes-what-this-means-for-avgo-stock?.tsrc=rss",
     "sumber": "yahoo"
    }
   ],
@@ -7948,14 +7940,6 @@
     "hari_lalu": 0,
     "url": "https://finance.yahoo.com/markets/stocks/articles/did-ai-demand-export-curbs-050900651.html?.tsrc=rss",
     "sumber": "yahoo"
-   },
-   {
-    "tajuk": "Micron (MU) Stock May Be 16% Undervalued As Packaging Spending Expands",
-    "tarikh": "2026-12-31",
-    "selepas_tutup": false,
-    "hari_lalu": 1,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-stock-may-16-140935765.html?.tsrc=rss",
-    "sumber": "yahoo"
    }
   ],
   "analisis": [],
@@ -8421,6 +8405,14 @@
   "sumber_pemangkin": "yahoo",
   "berita": [
    {
+    "tajuk": "Nucor (NUE) Stock Could Trade Below Fair Value On Cash Flow",
+    "tarikh": "2027-01-01",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/nucor-nue-stock-could-trade-091037570.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
+   {
     "tajuk": "Nucor (NUE) Increases Despite Market Slip: Here's What You Need to Know",
     "tarikh": "2026-12-29",
     "selepas_tutup": true,
@@ -8452,16 +8444,7 @@
  "NVDA": {
   "dikumpul": "2027-01-01",
   "sumber_pemangkin": "yahoo",
-  "berita": [
-   {
-    "tajuk": "Nvidia (NVDA) Registers a Bigger Fall Than the Market: Important Facts to Note",
-    "tarikh": "2026-12-31",
-    "selepas_tutup": true,
-    "hari_lalu": 1,
-    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-registers-bigger-fall-214503628.html?.tsrc=rss",
-    "sumber": "yahoo"
-   }
-  ],
+  "berita": [],
   "analisis": [],
   "orang_dalam": {},
   "institusi": null
@@ -10859,6 +10842,14 @@
   "dikumpul": "2027-01-01",
   "sumber_pemangkin": "yahoo",
   "berita": [
+   {
+    "tajuk": "Atlassian (TEAM) Stock Could Be Below Fair Value Today",
+    "tarikh": "2027-01-01",
+    "selepas_tutup": false,
+    "hari_lalu": 0,
+    "url": "https://finance.yahoo.com/markets/stocks/articles/atlassian-team-stock-could-below-080953515.html?.tsrc=rss",
+    "sumber": "yahoo"
+   },
    {
     "tajuk": "TEAM Stock Heads For Second Annual Drop — Atlassian CEO Accumulates More Stock With $1.7M Buy",
     "tarikh": "2026-12-31",

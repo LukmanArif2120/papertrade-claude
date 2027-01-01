@@ -87,10 +87,10 @@
  },
  "malam": {
   "sesi": "2026-12-31",
-  "masa": "2027-01-01 14:32 MYT",
+  "masa": "2027-01-01 16:02 MYT",
   "ralat_kaedah": [],
   "kaedah_tanpa_modul": [],
-  "masa_kaedah_s": 263,
+  "masa_kaedah_s": 352,
   "keluar_baru": {
    "M": {},
    "C": {
@@ -151,19 +151,34 @@
    "C ADP M14: tiada bar 2026-12-31 (harga terkini 2026-12-30)",
    "C ADP M81: tiada bar 2026-12-31 (harga terkini 2026-12-30)",
    "C SUPN M106: buka stor 26.99 lawan harga_beli 42.07 (> 15%; split/data tidak sepadan) — tidak dinilai",
-   "C ADP M48: tiada bar 2026-12-31 (harga terkini 2026-12-30)",
-   "C ADP M102: tiada bar 2026-12-31 (harga terkini 2026-12-30)",
-   "C ADP N09X36: tiada bar 2026-12-31 (harga terkini 2026-12-30)",
-   "C ADP N43X36: tiada bar 2026-12-31 (harga terkini 2026-12-30)",
-   "C ADP N48X36: tiada bar 2026-12-31 (harga terkini 2026-12-30)",
    "C BEPC M31: tiada bar 2026-12-31 (harga terkini 2026-12-23)",
    "C BEPC M33: tiada bar 2026-12-31 (harga terkini 2026-12-23)",
    "C BEPC M105: tiada bar 2026-12-31 (harga terkini 2026-12-23)",
    "C BEPC M111: tiada bar 2026-12-31 (harga terkini 2026-12-23)",
-   "C ADP M125: tiada bar 2026-12-31 (harga terkini 2026-12-30)",
    "C BEPC M131: tiada bar 2026-12-31 (harga terkini 2026-12-23)",
    "C STRS N19X13: tiada bar 2026-12-31 (harga terkini 2026-12-21)",
-   "C BEPC M124: tiada bar 2026-12-31 (harga terkini 2026-12-23)"
+   "C BEPC M124: tiada bar 2026-12-31 (harga terkini 2026-12-23)",
+   "C BEPC M145: tiada bar 2026-12-31 (harga terkini 2026-12-23)",
+   "C BEPC M151: tiada bar 2026-12-31 (harga terkini 2026-12-23)",
+   "C BEPC N40X16: tiada bar 2026-12-31 (harga terkini 2026-12-23)",
+   "C BEPC N40X36: tiada bar 2026-12-31 (harga terkini 2026-12-23)",
+   "C STRS M136: tiada bar 2026-12-31 (harga terkini 2026-12-21)",
+   "C BEPC N08X16: tiada bar 2026-12-31 (harga terkini 2026-12-23)",
+   "C BEPC N08X36: tiada bar 2026-12-31 (harga terkini 2026-12-23)",
+   "C BEPC M93: tiada bar 2026-12-31 (harga terkini 2026-12-23)",
+   "C BEPC N22X16: tiada bar 2026-12-31 (harga terkini 2026-12-23)",
+   "C BEPC N22X36: tiada bar 2026-12-31 (harga terkini 2026-12-23)",
+   "C BEPC N24X16: tiada bar 2026-12-31 (harga terkini 2026-12-23)",
+   "C BEPC N24X36: tiada bar 2026-12-31 (harga terkini 2026-12-23)",
+   "C BEPC N56X16: tiada bar 2026-12-31 (harga terkini 2026-12-23)",
+   "C BEPC N56X36: tiada bar 2026-12-31 (harga terkini 2026-12-23)",
+   "C BEPC N57X16: tiada bar 2026-12-31 (harga terkini 2026-12-23)",
+   "C BEPC N57X36: tiada bar 2026-12-31 (harga terkini 2026-12-23)",
+   "C BEPC N07X16: tiada bar 2026-12-31 (harga terkini 2026-12-23)",
+   "C BEPC N07X36: tiada bar 2026-12-31 (harga terkini 2026-12-23)",
+   "C BEPC N09X36: tiada bar 2026-12-31 (harga terkini 2026-12-23)",
+   "C BEPC M125: tiada bar 2026-12-31 (harga terkini 2026-12-23)",
+   "C BEPC N38X36: tiada bar 2026-12-31 (harga terkini 2026-12-23)"
   ],
   "tidak_layak_posisi": {
    "ambil_alih": {
@@ -197,11 +212,11 @@
    }
   },
   "dagangan_betul": 0,
-  "senarai_beli": 828,
-  "saham_unik": 324,
+  "senarai_beli": 830,
+  "saham_unik": 325,
   "senarai_keluarga": {
    "M": 287,
-   "N": 541
+   "N": 543
   },
   "kaedah_keluarga": {
    "N": 87,
@@ -210,11 +225,11 @@
   "kaedah": 153,
   "belian_semula": 267,
   "dari_watchlist": 52,
-  "isyarat": 9367,
+  "isyarat": 9383,
   "ditolak": {
    "tidak_cair": 137,
-   "dipegang": 4558,
-   "had": 3532,
+   "dipegang": 4570,
+   "had": 3534,
    "ambil_alih": 238,
    "henti_beli": 24,
    "kelas_berganda": 50
@@ -272,10 +287,10 @@
  },
  "gred": {
   "tarikh": "2027-01-01",
-  "masa": "2027-01-01 14:38 MYT",
+  "masa": "2027-01-01 16:10 MYT",
   "pemangkin": {
    "–": 307,
-   "D": 513,
+   "D": 515,
    "B": 5,
    "C": 3
   }
