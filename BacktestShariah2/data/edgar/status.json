@@ -1,7 +1,9 @@
 {
- "hari_terakhir": "2026-12-30",
- "dijana": "2026-12-31 23:55 UTC",
- "hari": [],
+ "hari_terakhir": "2026-12-31",
+ "dijana": "2027-01-01 03:49 UTC",
+ "hari": [
+  "2026-12-31"
+ ],
  "ditambah": [],
  "ditamatkan": [],
  "calon": 0,
