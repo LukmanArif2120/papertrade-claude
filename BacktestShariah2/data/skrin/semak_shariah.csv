@@ -22,7 +22,7 @@ ADSK,disahkan_etf,SPTE+SPUS,1,1,1,1
 ADUS,tiada_maklumat,,0,0,1,1
 AEBI,tiada_maklumat,,0,0,1,1
 AEHR,tiada_maklumat,,0,0,1,1
-AEIS,tiada_maklumat,,0,0,1,1
+AEIS,tiada_maklumat,,0,0,1,0
 AEM,tiada_maklumat,,0,0,1,1
 AEO,tiada_maklumat,,0,0,1,1
 AEP,sp500_tiada_spus,,0,1,1,1
@@ -34,7 +34,7 @@ AGI,tiada_maklumat,,0,0,1,1
 AGL,tiada_maklumat,,0,0,1,1
 AGX,tiada_maklumat,,0,0,1,1
 AIP,tiada_maklumat,,0,0,1,1
-AIT,tiada_maklumat,,0,0,1,0
+AIT,tiada_maklumat,,0,0,1,1
 AKA,tiada_maklumat,,0,0,1,0
 AKAM,sp500_tiada_spus,,0,1,1,1
 ALAB,tiada_maklumat,,0,0,1,1
@@ -666,7 +666,7 @@ RBRK,tiada_maklumat,,0,0,1,1
 RCKY,tiada_maklumat,,0,0,1,1
 RDNT,tiada_maklumat,,0,0,1,1
 RDY,tiada_maklumat,,0,0,1,1
-REF,tiada_maklumat,,0,0,1,0
+REF,tiada_maklumat,,0,0,1,1
 REGN,disahkan_etf,SPUS,1,1,1,1
 RELL,tiada_maklumat,,0,0,1,1
 REX,tiada_maklumat,,0,0,1,1
