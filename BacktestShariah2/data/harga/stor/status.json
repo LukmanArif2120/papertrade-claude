@@ -1,5 +1,5 @@
 {
- "dikemaskini": "2027-01-01 07:20 UTC",
+ "dikemaskini": "2027-01-01 06:32 UTC",
  "bar_terakhir": 20261231,
  "laras": {
   "SUPN": 0.866171,
@@ -9,7 +9,7 @@
   "SUPN"
  ],
  "harga_A.csv": {
-  "ticker_dikemaskini": 425,
+  "ticker_dikemaskini": 424,
   "bar_terakhir": 20261231
  },
  "harga_B.csv": {
