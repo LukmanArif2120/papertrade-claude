@@ -1,6 +1,6 @@
 # KOORDINATOR — keadaan repo dalam satu halaman
 
-Dijana `BacktestShariah2/standard/koordinator.py` pada 2027-01-01 11:30 (waktu pelayan). Tiada rangkaian, tiada LLM, tiada penalaan — semuanya dibaca daripada fail keadaan repo. **Jangan ubah manual.**
+Dijana `BacktestShariah2/standard/koordinator.py` pada 2027-01-01 13:38 (waktu pelayan). Tiada rangkaian, tiada LLM, tiada penalaan — semuanya dibaca daripada fail keadaan repo. **Jangan ubah manual.**
 
 ## 0. Salinan kerja
 
@@ -56,7 +56,7 @@ Jejak berasingan daripada §2. Semua di bawah ini dipacu oleh isyarat kaedah **M
 | RAWAK_10 | 0.934825 | 10 | 11 | 2026-12-31 |
 | GABUNGAN_10 | 0.939141 | 3 | 49 | 2026-12-31 |
 | TOP1_10 | 1.043063 | 8 | 60 | 2026-12-31 |
-| RAWAK_KAEDAH_10 | 0.949642 | 10 | 12 | 2026-12-31 |
+| RAWAK_KAEDAH_10 | 0.950244 | 10 | 12 | 2026-12-31 |
 | RISIKO_10 | 0.998584 | 10 | 11 | 2026-12-31 |
 
 
