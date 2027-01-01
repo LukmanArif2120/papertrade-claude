@@ -1,15 +1,15 @@
 {
- "dikemaskini": "2027-01-01 06:32 UTC",
+ "dikemaskini": "2027-01-01 11:26 UTC",
  "bar_terakhir": 20261231,
  "laras": {
   "SUPN": 0.866171,
-  "TEO": 1.124038
+  "TEO": 1.124035
  },
  "perlu_sejarah": [
   "SUPN"
  ],
  "harga_A.csv": {
-  "ticker_dikemaskini": 424,
+  "ticker_dikemaskini": 425,
   "bar_terakhir": 20261231
  },
  "harga_B.csv": {

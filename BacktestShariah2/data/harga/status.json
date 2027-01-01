@@ -1,12 +1,11 @@
 {
  "terkini": {
-  "dijana": "2027-01-01 08:02 UTC",
+  "dijana": "2027-01-01 11:26 UTC",
   "sesi": 20261231,
-  "bil_ticker": 923,
+  "bil_ticker": 924,
   "bil_universe": 932,
   "tiada_data": [
    "ACA",
-   "ADP",
    "ATKR",
    "BLFS",
    "DV",
@@ -19,14 +18,13 @@
    "BEPC",
    "STRS",
    "TECH",
-   "VAL",
-   "WLYB"
+   "VAL"
   ],
-  "bil_tiada_bar_sesi": 5,
+  "bil_tiada_bar_sesi": 4,
   "dividen_baharu": 0
  },
  "sejarah": {
-  "dijana": "2027-01-01 08:02 UTC",
+  "dijana": "2027-01-01 11:26 UTC",
   "bil_ticker": 1,
   "diminta": [
    "SUPN"
