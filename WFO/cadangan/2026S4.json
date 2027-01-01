@@ -1,0 +1,2902 @@
+[
+ {
+  "id": "M01",
+  "nama": "Bollinger Band + RSI",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.07685730425534132,
+  "oos_mdd": -0.2057755396905233,
+  "oos_n": 1512,
+  "beku_cagr": 0.11025931052960569,
+  "beku_mdd": -0.2948825190184824,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M02",
+  "nama": "MACD + SMA200",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   20
+  ],
+  "cadangan": [
+   "ATR3.5",
+   "TIADA",
+   63
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.13355724938611768,
+  "oos_mdd": -0.31563546143931553,
+  "oos_n": 2746,
+  "beku_cagr": 0.015569129959331907,
+  "beku_mdd": -0.385020084135105,
+  "lulus": true,
+  "boleh_guna": false
+ },
+ {
+  "id": "M03",
+  "nama": "BB Break + Divergence RSI",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "LOW1",
+   "TIADA",
+   63
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.15836521314975394,
+  "oos_mdd": -0.24529679566338747,
+  "oos_n": 4939,
+  "beku_cagr": 0.0411155549231903,
+  "beku_mdd": -0.4019921239807067,
+  "lulus": true,
+  "boleh_guna": false
+ },
+ {
+  "id": "M04",
+  "nama": "BB Squeeze Breakout",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR1.5",
+   "SMA50",
+   0
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.17748677464472462,
+  "oos_mdd": -0.25474424035584176,
+  "oos_n": 2030,
+  "beku_cagr": 0.8159212895868939,
+  "beku_mdd": -0.39767211170574734,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M05",
+  "nama": "MACD Divergence + Pengesahan",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR2.5",
+   "SMA50",
+   42
+  ],
+  "stabil": "3/3",
+  "oos_cagr": 0.09220338238992731,
+  "oos_mdd": -0.32846964774575327,
+  "oos_n": 455,
+  "beku_cagr": 0.1284828842842074,
+  "beku_mdd": -0.250698374519584,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M06",
+  "nama": "Minervini VCP Breakout",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR2.5",
+   "SMA50",
+   0
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.03422516172468382,
+  "oos_mdd": -0.30060103503679236,
+  "oos_n": 1479,
+  "beku_cagr": 0.37626238093476494,
+  "beku_mdd": -0.32738892828616983,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M07",
+  "nama": "Qullamaggie Breakout",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR3.5",
+   "TIADA",
+   42
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.23717634485159134,
+  "oos_mdd": -0.4104261861233699,
+  "oos_n": 434,
+  "beku_cagr": 0.15736457165626905,
+  "beku_mdd": -0.19353295463339582,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M08",
+  "nama": "SMA20 + SMA200",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR4",
+   "SMA50",
+   21
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.0238719725847083,
+  "oos_mdd": -0.42910019086433415,
+  "oos_n": 3719,
+  "beku_cagr": 0.12421424745900356,
+  "beku_mdd": -0.35790783343563604,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M09",
+  "nama": "Volumatic VIDYA Pivot Retest",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "PCT10",
+   "TIADA",
+   42
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.15247160867440335,
+  "oos_mdd": -0.22753032418707497,
+  "oos_n": 807,
+  "beku_cagr": 0.14042190510579355,
+  "beku_mdd": -0.2441528872627311,
+  "lulus": true,
+  "boleh_guna": false
+ },
+ {
+  "id": "M10",
+  "nama": "EMA3 + CCI + MACD",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "LOW5",
+   "ASAL",
+   0
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.18673151862590198,
+  "oos_mdd": -0.2838045736143163,
+  "oos_n": 1916,
+  "beku_cagr": 0.2628991948094235,
+  "beku_mdd": -0.3046071324427101,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M11",
+  "nama": "NR7 Breakout + Volume",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "PCT12",
+   "CHAN4",
+   0
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.3165440756319664,
+  "oos_mdd": -0.3714135894732522,
+  "oos_n": 1924,
+  "beku_cagr": 0.37986241878997995,
+  "beku_mdd": -0.28097335510366317,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M12",
+  "nama": "Parabolic SAR",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR1.5",
+   "EMA10",
+   42
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.2001096833696654,
+  "oos_mdd": -0.33276777959980763,
+  "oos_n": 6753,
+  "beku_cagr": 0.17334780873846545,
+  "beku_mdd": -0.31481849396140027,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M13",
+  "nama": "Garis Trend Action/Safety Line",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "LOW5",
+   "ASAL",
+   0
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.09767257465254953,
+  "oos_mdd": -0.3830158672273791,
+  "oos_n": 12379,
+  "beku_cagr": 0.2984811581794147,
+  "beku_mdd": -0.2726886471460681,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M14",
+  "nama": "Walking with the Whales",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR2",
+   "TIADA",
+   21
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.0849544008798162,
+  "oos_mdd": -0.2740366650310083,
+  "oos_n": 11712,
+  "beku_cagr": 0.12282838609612479,
+  "beku_mdd": -0.256738382262267,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M15",
+  "nama": "Break & Retest + Henti ATR",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "LOW5",
+   "CHAN3",
+   63
+  ],
+  "stabil": "3/3",
+  "oos_cagr": 0.19472327759291352,
+  "oos_mdd": -0.2649157683889918,
+  "oos_n": 4318,
+  "beku_cagr": 0.17364969241967132,
+  "beku_mdd": -0.3055852778754945,
+  "lulus": true,
+  "boleh_guna": false
+ },
+ {
+  "id": "M18",
+  "nama": "EMA9/21 Pullback",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR1.5",
+   "TIADA",
+   42
+  ],
+  "stabil": "3/3",
+  "oos_cagr": 0.19869533446029108,
+  "oos_mdd": -0.3294436148330204,
+  "oos_n": 7767,
+  "beku_cagr": 0.10360521809413226,
+  "beku_mdd": -0.39613234867603675,
+  "lulus": true,
+  "boleh_guna": false
+ },
+ {
+  "id": "M19",
+  "nama": "Sneaky Pivot (proksi harian)",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   20
+  ],
+  "cadangan": [
+   "ASAL",
+   "ASAL",
+   42
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.20843394706937435,
+  "oos_mdd": -0.2326783603959236,
+  "oos_n": 6309,
+  "beku_cagr": 0.2593381844375344,
+  "beku_mdd": -0.1905522873218437,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M20",
+  "nama": "EMA10/15 Crossover + Sudut",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   20
+  ],
+  "cadangan": [
+   "PCT12",
+   "TIADA",
+   63
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.2726495535336706,
+  "oos_mdd": -0.2038311717989787,
+  "oos_n": 9943,
+  "beku_cagr": 0.16274443618820067,
+  "beku_mdd": -0.19508088380321897,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M21",
+  "nama": "Marius 3 Persediaan (Pecahan+Jurang+Kesinambungan)",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ASAL",
+   "SMA20",
+   63
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.44714398031466596,
+  "oos_mdd": -0.3886375496883746,
+  "oos_n": 206,
+  "beku_cagr": 0.34173084027434353,
+  "beku_mdd": -0.14385567396397703,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M22",
+  "nama": "Qullamaggie Episodic Pivot",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": null,
+  "stabil": "0/3",
+  "oos_cagr": NaN,
+  "oos_mdd": NaN,
+  "oos_n": 0,
+  "beku_cagr": 0.02755103942858894,
+  "beku_mdd": -0.05785911572711333,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M23",
+  "nama": "Breitstein Kapitulasi + Kesinambungan",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "PCT12",
+   "SMA50",
+   0
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.17686291613496485,
+  "oos_mdd": -0.2905324173433701,
+  "oos_n": 1784,
+  "beku_cagr": 0.25201637641139585,
+  "beku_mdd": -0.2520936249085083,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M24",
+  "nama": "Rotasi Momentum ROC12 + SMA200",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "PCT8",
+   "CHAN4",
+   0
+  ],
+  "stabil": "3/3",
+  "oos_cagr": 0.1467246572624854,
+  "oos_mdd": -0.13893975577235285,
+  "oos_n": 71,
+  "beku_cagr": 0.26588541119294296,
+  "beku_mdd": -0.4877063936148087,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M25",
+  "nama": "VWAP Wave (proksi harian)",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   20
+  ],
+  "cadangan": [
+   "ATR1.5",
+   "EMA10",
+   0
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.08153827553354964,
+  "oos_mdd": -0.29957732512201063,
+  "oos_n": 2983,
+  "beku_cagr": 0.08444796723946224,
+  "beku_mdd": -0.32782110711755474,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M26",
+  "nama": "Garis Trend Undur 3 Sentuhan + Pecahan",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR4",
+   "ASAL",
+   63
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.04538747258367848,
+  "oos_mdd": -0.35527927528039005,
+  "oos_n": 1351,
+  "beku_cagr": 0.11331409109528945,
+  "beku_mdd": -0.3194770006318741,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M27",
+  "nama": "Price Action 4 Tiang",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "PCT10",
+   "SMA50",
+   10
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.08583639662201525,
+  "oos_mdd": -0.3058079231375114,
+  "oos_n": 15597,
+  "beku_cagr": 0.2434510417924538,
+  "beku_mdd": -0.2819004965449692,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M28",
+  "nama": "VWAP Separator + Kiss Pivot",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   10
+  ],
+  "cadangan": [
+   "ATR2.5",
+   "ASAL",
+   63
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.11305648960049575,
+  "oos_mdd": -0.23555040611504552,
+  "oos_n": 1705,
+  "beku_cagr": 0.009845569777758412,
+  "beku_mdd": -0.24746458869128607,
+  "lulus": true,
+  "boleh_guna": false
+ },
+ {
+  "id": "M29",
+  "nama": "EMA3 + RSI75 + Stokastik",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR2.5",
+   "TIADA",
+   63
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.1347469152132006,
+  "oos_mdd": -0.2459202402558881,
+  "oos_n": 1111,
+  "beku_cagr": 0.12730607404324368,
+  "beku_mdd": -0.30023890555864563,
+  "lulus": true,
+  "boleh_guna": false
+ },
+ {
+  "id": "M30",
+  "nama": "BB Free Bar + Himpitan 50/2.5",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "LOW1",
+   "TIADA",
+   63
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.36848646440074107,
+  "oos_mdd": -0.34000137639390315,
+  "oos_n": 2402,
+  "beku_cagr": 0.7131245426582,
+  "beku_mdd": -0.3564692882367728,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M31",
+  "nama": "Band Walk (BB 20/2)",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "LOW1",
+   "EMA21",
+   63
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.06681562784079342,
+  "oos_mdd": -0.2885807730911879,
+  "oos_n": 5195,
+  "beku_cagr": 0.1274474989873453,
+  "beku_mdd": -0.3464021075595112,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M32",
+  "nama": "Momentum Burst",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR2.5",
+   "ASAL",
+   0
+  ],
+  "stabil": "3/3",
+  "oos_cagr": 0.24613530728611632,
+  "oos_mdd": -0.294327819909619,
+  "oos_n": 1197,
+  "beku_cagr": 0.7483506609181052,
+  "beku_mdd": -0.3677345452147348,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M33",
+  "nama": "Supertrend + SMA10",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "PCT8",
+   "SMA50",
+   0
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.09245859027770975,
+  "oos_mdd": -0.33326892312909695,
+  "oos_n": 3330,
+  "beku_cagr": 0.27277326610359975,
+  "beku_mdd": -0.2618878908063782,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M34",
+  "nama": "Carter TTM Squeeze",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR3.5",
+   "EMA21",
+   0
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.10858029353808485,
+  "oos_mdd": -0.28358306162177316,
+  "oos_n": 2289,
+  "beku_cagr": 0.15393829990172003,
+  "beku_mdd": -0.23586336232886418,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M35",
+  "nama": "Pocket Pivot Morales & Kacher",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "LOW5",
+   "ASAL",
+   10
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.2593446357792497,
+  "oos_mdd": -0.24872378172382437,
+  "oos_n": 4627,
+  "beku_cagr": 0.33915634728780897,
+  "beku_mdd": -0.2289589952981851,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M36",
+  "nama": "Turtle 55/20",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "PCT12",
+   "CHAN4",
+   0
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.19612616340037925,
+  "oos_mdd": -0.3679621969175476,
+  "oos_n": 4334,
+  "beku_cagr": 0.23487072778325846,
+  "beku_mdd": -0.3532300531567948,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M37",
+  "nama": "Weinstein Peringkat 2",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "PCT10",
+   "ASAL",
+   0
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.2097939025806903,
+  "oos_mdd": -0.2089960661005551,
+  "oos_n": 382,
+  "beku_cagr": 0.41666618883702444,
+  "beku_mdd": -0.2529854253793512,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M38",
+  "nama": "Darvas Kotak",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "LOW10",
+   "ASAL",
+   42
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.23350418933472672,
+  "oos_mdd": -0.26241909858166446,
+  "oos_n": 403,
+  "beku_cagr": 0.1805987009411787,
+  "beku_mdd": -0.273902059814749,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M39",
+  "nama": "Radge Pecahan Bollinger 100 hari",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR4",
+   "SMA50",
+   63
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.1491266780853311,
+  "oos_mdd": -0.34545713925911736,
+  "oos_n": 3644,
+  "beku_cagr": 0.32739640715142926,
+  "beku_mdd": -0.2557203370521397,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M41",
+  "nama": "FW Penyatuan Mingguan",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "PCT15",
+   "SMA50",
+   42
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.20373056542009294,
+  "oos_mdd": -0.33567891380112325,
+  "oos_n": 1060,
+  "beku_cagr": -0.0035898591723330098,
+  "beku_mdd": -0.3627187860489133,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M44",
+  "nama": "Tapak Rata IBD",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR3",
+   "CHAN4",
+   0
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.024237039457378318,
+  "oos_mdd": -0.19293204571132383,
+  "oos_n": 313,
+  "beku_cagr": 0.10561787492552432,
+  "beku_mdd": -0.15057173724260187,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M46",
+  "nama": "Jurang Naik Boleh Beli (Buyable Gap Up)",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "PCT12",
+   "ASAL",
+   0
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.08301769829950145,
+  "oos_mdd": -0.2465708337714242,
+  "oos_n": 692,
+  "beku_cagr": 0.21683893074241034,
+  "beku_mdd": -0.26048772780920726,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M47",
+  "nama": "Holy Grail Raschke",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "LOW1",
+   "TIADA",
+   42
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.0670354923174421,
+  "oos_mdd": -0.2266544965397509,
+  "oos_n": 792,
+  "beku_cagr": 0.041409218346041055,
+  "beku_mdd": -0.1894227760290813,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M48",
+  "nama": "Cooper 1-2-3-4",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR3.5",
+   "CHAN3",
+   21
+  ],
+  "stabil": "3/3",
+  "oos_cagr": 0.15743337975153748,
+  "oos_mdd": -0.3896454805570372,
+  "oos_n": 1256,
+  "beku_cagr": 0.18090250491302995,
+  "beku_mdd": -0.21047308740074622,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M49",
+  "nama": "Ichimoku (Tutup Atas Awan + Tenkan Silang Kijun)",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "PCT15",
+   "ASAL",
+   63
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.04750688411673254,
+  "oos_mdd": -0.4168450256863726,
+  "oos_n": 5022,
+  "beku_cagr": 0.11817395323730362,
+  "beku_mdd": -0.2812896446549614,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M50",
+  "nama": "Elder Triple Screen",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "LOW10",
+   "ASAL",
+   63
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.05416522711494132,
+  "oos_mdd": -0.3494313326774068,
+  "oos_n": 6864,
+  "beku_cagr": 0.16128623385920515,
+  "beku_mdd": -0.2225303625567352,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M51",
+  "nama": "O'Neil Cawan & Pemegang",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "PCT15",
+   "CHAN4",
+   42
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.2015708225802253,
+  "oos_mdd": -0.10562939856444353,
+  "oos_n": 192,
+  "beku_cagr": 0.23288265197059088,
+  "beku_mdd": -0.18621684754619539,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M52",
+  "nama": "Radge Weekend Trend Trader",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR2",
+   "ASAL",
+   0
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.3565733900106707,
+  "oos_mdd": -0.2847147688131998,
+  "oos_n": 1840,
+  "beku_cagr": 0.3744721332543477,
+  "beku_mdd": -0.2430048038154239,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M54",
+  "nama": "IBD Power Trend",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "PCT6",
+   "EMA21",
+   0
+  ],
+  "stabil": "3/3",
+  "oos_cagr": 0.33306098580554666,
+  "oos_mdd": -0.31224306852459116,
+  "oos_n": 3519,
+  "beku_cagr": 0.3595218361230563,
+  "beku_mdd": -0.26825104088536467,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M55",
+  "nama": "Guppy GMMA",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR2",
+   "EMA21",
+   42
+  ],
+  "stabil": "3/3",
+  "oos_cagr": 0.2719275522331155,
+  "oos_mdd": -0.29585647683867,
+  "oos_n": 5463,
+  "beku_cagr": 0.2682404355432655,
+  "beku_mdd": -0.24269309139927586,
+  "lulus": true,
+  "boleh_guna": false
+ },
+ {
+  "id": "M56",
+  "nama": "Gray & Vogel Momentum Lancar (FIP)",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR3",
+   "ASAL",
+   63
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.08084724675312072,
+  "oos_mdd": -0.361837106080768,
+  "oos_n": 118,
+  "beku_cagr": 0.3990373577785593,
+  "beku_mdd": -0.5517405822371331,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M57",
+  "nama": "Landry Trend Knockout (TKO)",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "PCT12",
+   "TIADA",
+   63
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.20426608158366588,
+  "oos_mdd": -0.27871940525733163,
+  "oos_n": 3186,
+  "beku_cagr": 0.3567817762260679,
+  "beku_mdd": -0.43356469571109824,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M59",
+  "nama": "Anjakan Julat RSI",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "LOW10",
+   "ASAL",
+   21
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.19968341700821712,
+  "oos_mdd": -0.19432322795559331,
+  "oos_n": 1683,
+  "beku_cagr": 0.11955440305907228,
+  "beku_mdd": -0.2425948556314319,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M64",
+  "nama": "O'Neil Tiga Minggu Ketat",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "PCT10",
+   "TIADA",
+   42
+  ],
+  "stabil": "3/3",
+  "oos_cagr": -0.023056996951340447,
+  "oos_mdd": -0.27140095241916784,
+  "oos_n": 281,
+  "beku_cagr": 0.009996060186124645,
+  "beku_mdd": -0.2638754073763958,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M66",
+  "nama": "IBD Undur Pertama ke Purata 50 Hari",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR3",
+   "SMA50",
+   0
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.19782682610586488,
+  "oos_mdd": -0.332783547512406,
+  "oos_n": 5742,
+  "beku_cagr": 0.7860225829632228,
+  "beku_mdd": -0.4093131796403857,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M67",
+  "nama": "Rayner Teo: Ujian Ketiga pada Purata 50",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR3",
+   "CHAN2",
+   21
+  ],
+  "stabil": "1/3",
+  "oos_cagr": -0.03194314848671931,
+  "oos_mdd": -0.3520063403785185,
+  "oos_n": 919,
+  "beku_cagr": 0.05766549319727998,
+  "beku_mdd": -0.3488966157726059,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M68",
+  "nama": "Kell Base n' Break",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR2.5",
+   "ASAL",
+   42
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.02109364343393416,
+  "oos_mdd": -0.26203457137351427,
+  "oos_n": 1353,
+  "beku_cagr": 0.12851716270796842,
+  "beku_mdd": -0.2600928961872476,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M70",
+  "nama": "Pecahan Hari Dalam",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR3",
+   "SMA50",
+   42
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.07505968887200387,
+  "oos_mdd": -0.4929465495844194,
+  "oos_n": 5514,
+  "beku_cagr": 0.5960670051716253,
+  "beku_mdd": -0.29961364587395145,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M73",
+  "nama": "ADX(5) > 40 + Julat Terkecil 6 Hari",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ASAL",
+   "SMA50",
+   21
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.3837059742679263,
+  "oos_mdd": -0.2629048391725498,
+  "oos_n": 15553,
+  "beku_cagr": 0.22785031803137268,
+  "beku_mdd": -0.2699046634387241,
+  "lulus": true,
+  "boleh_guna": false
+ },
+ {
+  "id": "M74",
+  "nama": "Lulus Baharu Trend Template Minervini",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "PCT10",
+   "SMA50",
+   42
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.1548334022828195,
+  "oos_mdd": -0.2236602228780551,
+  "oos_n": 1648,
+  "beku_cagr": 0.36026037299792324,
+  "beku_mdd": -0.28469828506027295,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M76",
+  "nama": "Undercut & Rally pada Low Penting",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR1.5",
+   "TIADA",
+   42
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.2687808277073529,
+  "oos_mdd": -0.2713030378973017,
+  "oos_n": 1023,
+  "beku_cagr": 0.03235491466649143,
+  "beku_mdd": -0.23717405722969298,
+  "lulus": true,
+  "boleh_guna": false
+ },
+ {
+  "id": "M77",
+  "nama": "Undercut & Rally pada Purata Bergerak (MAU&R)",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR1.5",
+   "ASAL",
+   0
+  ],
+  "stabil": "3/3",
+  "oos_cagr": 0.2230885295610281,
+  "oos_mdd": -0.2835265579398093,
+  "oos_n": 1151,
+  "beku_cagr": 0.6248872361391182,
+  "beku_mdd": -0.33004221033028747,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M78",
+  "nama": "Alvarez Pecahan Mingguan DTAYS",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "LOW1",
+   "SMA50",
+   0
+  ],
+  "stabil": "3/3",
+  "oos_cagr": 0.16623495745144212,
+  "oos_mdd": -0.2891825408682056,
+  "oos_n": 1741,
+  "beku_cagr": 0.2515197770894877,
+  "beku_mdd": -0.21967718575670248,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M79",
+  "nama": "Radge: 20% Flipper",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR2",
+   "TIADA",
+   63
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.25721969929597965,
+  "oos_mdd": -0.3450328270093802,
+  "oos_n": 3749,
+  "beku_cagr": 0.39636355279151103,
+  "beku_mdd": -0.2306267093233475,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M80",
+  "nama": "Radge Saluran Purata Bergerak (MAC)",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR4",
+   "CHAN4",
+   10
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.16838286753444676,
+  "oos_mdd": -0.4213063641095939,
+  "oos_n": 5736,
+  "beku_cagr": 0.0451177131382281,
+  "beku_mdd": -0.40514519720351894,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M81",
+  "nama": "Bensdorp Long Trend High Momentum",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ASAL",
+   "SMA20",
+   63
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.37291849186827886,
+  "oos_mdd": -0.3182758473813522,
+  "oos_n": 18413,
+  "beku_cagr": 0.15147743581511897,
+  "beku_mdd": -0.2749040829850662,
+  "lulus": true,
+  "boleh_guna": false
+ },
+ {
+  "id": "M82",
+  "nama": "Arthur Hill Rotasi Sasaran 10%",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR3.5",
+   "ASAL",
+   63
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.1477352670760983,
+  "oos_mdd": -0.34458757588922306,
+  "oos_n": 19514,
+  "beku_cagr": 0.34913309151237537,
+  "beku_mdd": -0.2645289218903367,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M84",
+  "nama": "Jarak purata bergerak MAD 21/200",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR2",
+   "SMA50",
+   42
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.22362120162066534,
+  "oos_mdd": -0.3204138846040867,
+  "oos_n": 1007,
+  "beku_cagr": 0.3405709143580906,
+  "beku_mdd": -0.4332295563059967,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M87",
+  "nama": "IBD Tapak Menaik",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR3.5",
+   "CHAN4",
+   0
+  ],
+  "stabil": "3/3",
+  "oos_cagr": 0.04948175392591847,
+  "oos_mdd": -0.2789409285352863,
+  "oos_n": 196,
+  "beku_cagr": 0.18972364801131203,
+  "beku_mdd": -0.18705926911666992,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M88",
+  "nama": "O'Neil Shakeout +3",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "PCT10",
+   "ASAL",
+   42
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.13998095165048463,
+  "oos_mdd": -0.20256856989331784,
+  "oos_n": 883,
+  "beku_cagr": 0.1548584695537909,
+  "beku_mdd": -0.20553328275265814,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M89",
+  "nama": "Chande 65sma-3cc",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR3",
+   "ASAL",
+   0
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.25191302458254494,
+  "oos_mdd": -0.2827093969828198,
+  "oos_n": 2914,
+  "beku_cagr": 0.18835037660036646,
+  "beku_mdd": -0.2906840179575828,
+  "lulus": true,
+  "boleh_guna": false
+ },
+ {
+  "id": "M90",
+  "nama": "Pring KST",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "LOW5",
+   "TIADA",
+   63
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.23307899827068046,
+  "oos_mdd": -0.2630975699574606,
+  "oos_n": 3077,
+  "beku_cagr": 0.5533055551880184,
+  "beku_mdd": -0.3210273292948317,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M91",
+  "nama": "Stochastic Pop (Bernstein/Steckler)",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR3.5",
+   "ASAL",
+   42
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.16596358080351048,
+  "oos_mdd": -0.2070241838879321,
+  "oos_n": 888,
+  "beku_cagr": 0.273223767113955,
+  "beku_mdd": -0.22112317563066763,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M92",
+  "nama": "CCI-50",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "PCT10",
+   "SMA50",
+   21
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.17137010456620727,
+  "oos_mdd": -0.2747097666640371,
+  "oos_n": 8818,
+  "beku_cagr": 0.20421566557698823,
+  "beku_mdd": -0.2589534825402806,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M93",
+  "nama": "Bollinger Kaedah II: %b + MFI",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "PCT6",
+   "SMA20",
+   63
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.051018786432433405,
+  "oos_mdd": -0.30537470191883753,
+  "oos_n": 4699,
+  "beku_cagr": 0.23927236655977469,
+  "beku_mdd": -0.38009033501026157,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M94",
+  "nama": "Pecutan Momentum (Chen, Yu & Wang)",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   126
+  ],
+  "cadangan": [
+   "PCT12",
+   "CHAN4",
+   63
+  ],
+  "stabil": "3/3",
+  "oos_cagr": 0.06507457454279009,
+  "oos_mdd": -0.40155105897506715,
+  "oos_n": 608,
+  "beku_cagr": 0.568698182606052,
+  "beku_mdd": -0.3980587090921297,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M95",
+  "nama": "Nisbah Kebaharuan High 52 Minggu (Bhootra & Hur)",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR1.5",
+   "SMA20",
+   63
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.03676610705144001,
+  "oos_mdd": -0.2555548590006427,
+  "oos_n": 2236,
+  "beku_cagr": 0.524160705218814,
+  "beku_mdd": -0.28512348886258176,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M96",
+  "nama": "Momo India: Ranking Sharpe 3/6/12 bulan",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "PCT12",
+   "ASAL",
+   42
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.4245770184734612,
+  "oos_mdd": -0.21999479975399938,
+  "oos_n": 239,
+  "beku_cagr": 0.2647098862230495,
+  "beku_mdd": -0.4204965141993876,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M99",
+  "nama": "Three Line Break",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "PCT8",
+   "SMA50",
+   63
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.19475433404661358,
+  "oos_mdd": -0.20866830992823981,
+  "oos_n": 3623,
+  "beku_cagr": 0.2791232816435558,
+  "beku_mdd": -0.23745094823363722,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M100",
+  "nama": "Bulkowski Segi Empat & Segi Tiga Menaik",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "PCT15",
+   "CHAN3",
+   42
+  ],
+  "stabil": "3/3",
+  "oos_cagr": 0.06168555328668068,
+  "oos_mdd": -0.24033332203188462,
+  "oos_n": 1053,
+  "beku_cagr": 0.1029150974513664,
+  "beku_mdd": -0.21600522427098556,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M101",
+  "nama": "Bulkowski: Tiga lembah menaik",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "LOW10",
+   "CHAN4",
+   63
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.08426727969084347,
+  "oos_mdd": -0.2700468172535757,
+  "oos_n": 911,
+  "beku_cagr": 0.37019521885103024,
+  "beku_mdd": -0.5106758646957126,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M102",
+  "nama": "Stockbee SLTB",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "LOW10",
+   "SMA20",
+   42
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.3168776976032175,
+  "oos_mdd": -0.26566492244525575,
+  "oos_n": 7803,
+  "beku_cagr": 0.5039359733980611,
+  "beku_mdd": -0.38318252963906996,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M104",
+  "nama": "High Tight Flag / Power Play",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR1.5",
+   "CHAN4",
+   0
+  ],
+  "stabil": "3/3",
+  "oos_cagr": -0.023550472175911885,
+  "oos_mdd": -0.23688320477822566,
+  "oos_n": 89,
+  "beku_cagr": 0.018066026439327754,
+  "beku_mdd": -0.21630568681108564,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M105",
+  "nama": "Supertrend tulen",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ASAL",
+   "SMA50",
+   0
+  ],
+  "stabil": "3/3",
+  "oos_cagr": 0.1183194372122578,
+  "oos_mdd": -0.3537094432865576,
+  "oos_n": 5959,
+  "beku_cagr": 0.2833666134853754,
+  "beku_mdd": -0.23867710541954457,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M106",
+  "nama": "DMI Wilder",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR3.5",
+   "TIADA",
+   21
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.12804583171153427,
+  "oos_mdd": -0.301909651542144,
+  "oos_n": 2166,
+  "beku_cagr": 0.17589642376477377,
+  "beku_mdd": -0.21844938355509147,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M107",
+  "nama": "Golden Cross SMA50/200",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ASAL",
+   "CHAN4",
+   0
+  ],
+  "stabil": "3/3",
+  "oos_cagr": 0.21616998841979962,
+  "oos_mdd": -0.25444014432990225,
+  "oos_n": 1221,
+  "beku_cagr": 0.3740633531495332,
+  "beku_mdd": -0.3528471464188362,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M111",
+  "nama": "Sistem Volatiliti Wilder",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR3",
+   "SMA50",
+   0
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.29733676052596314,
+  "oos_mdd": -0.2843618408913592,
+  "oos_n": 4877,
+  "beku_cagr": 0.28481060868328134,
+  "beku_mdd": -0.23521798720990228,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M115",
+  "nama": "Bow Tie (Landry)",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   42
+  ],
+  "cadangan": [
+   "ASAL",
+   "ASAL",
+   42
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.020765562226728873,
+  "oos_mdd": -0.27832569156743237,
+  "oos_n": 346,
+  "beku_cagr": 0.10510838732681216,
+  "beku_mdd": -0.18826820597107052,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M116",
+  "nama": "2/20 EMA Breakout (Landry)",
+  "semasa": [
+   "PCT10",
+   "TIADA",
+   10
+  ],
+  "cadangan": [
+   "PCT10",
+   "TIADA",
+   10
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.201151516930149,
+  "oos_mdd": -0.31014614090525217,
+  "oos_n": 6765,
+  "beku_cagr": 0.23366801633022583,
+  "beku_mdd": -0.2680234046054836,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M117",
+  "nama": "Landry Pullback (high 2 bulan)",
+  "semasa": [
+   "ATR3",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR3",
+   "ASAL",
+   0
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.12258104665447722,
+  "oos_mdd": -0.33616161978590364,
+  "oos_n": 2386,
+  "beku_cagr": 0.05355031751817285,
+  "beku_mdd": -0.274247023371361,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M118",
+  "nama": "Expansion Pivot (Cooper)",
+  "semasa": [
+   "LOW5",
+   "SMA50",
+   0
+  ],
+  "cadangan": [
+   "LOW5",
+   "SMA50",
+   0
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.08299095753654129,
+  "oos_mdd": -0.3455331302757486,
+  "oos_n": 1613,
+  "beku_cagr": 0.2878820315339683,
+  "beku_mdd": -0.30999963699631095,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M119",
+  "nama": "180 Bullish (Cooper)",
+  "semasa": [
+   "ASAL",
+   "CHAN4",
+   42
+  ],
+  "cadangan": [
+   "ASAL",
+   "CHAN4",
+   42
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.34168896938240123,
+  "oos_mdd": -0.4535668368183271,
+  "oos_n": 3224,
+  "beku_cagr": 0.40639388428684864,
+  "beku_mdd": -0.258956781290685,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M120",
+  "nama": "Reversal New Highs",
+  "semasa": [
+   "ASAL",
+   "SMA50",
+   0
+  ],
+  "cadangan": [
+   "ASAL",
+   "SMA50",
+   0
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.2674875866285171,
+  "oos_mdd": -0.36984764943061554,
+  "oos_n": 324,
+  "beku_cagr": 0.14428072597866137,
+  "beku_mdd": -0.266016717779726,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M121",
+  "nama": "High 2 bull flag (Brooks)",
+  "semasa": [
+   "PCT15",
+   "ASAL",
+   63
+  ],
+  "cadangan": [
+   "PCT15",
+   "ASAL",
+   63
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.0610592318752996,
+  "oos_mdd": -0.3832002477899592,
+  "oos_n": 278,
+  "beku_cagr": 0.1584535242285694,
+  "beku_mdd": -0.29657113877262176,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M122",
+  "nama": "Moving Momentum (ChartSchool)",
+  "semasa": [
+   "LOW5",
+   "TIADA",
+   42
+  ],
+  "cadangan": [
+   "ATR1.5",
+   "SMA50",
+   0
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.12707563681561784,
+  "oos_mdd": -0.3042952064079041,
+  "oos_n": 3948,
+  "beku_cagr": 0.2429177195612784,
+  "beku_mdd": -0.21319599730587546,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M123",
+  "nama": "CCI Correction (Lambert, ChartSchool)",
+  "semasa": [
+   "LOW1",
+   "SMA50",
+   0
+  ],
+  "cadangan": [
+   "LOW1",
+   "SMA50",
+   0
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.10274475007155393,
+  "oos_mdd": -0.37881008949162354,
+  "oos_n": 4735,
+  "beku_cagr": 0.7319652968357957,
+  "beku_mdd": -0.31668922652303766,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M124",
+  "nama": "'Last' Stochastic Technique (ChartSchool)",
+  "semasa": [
+   "ATR2",
+   "CHAN3",
+   63
+  ],
+  "cadangan": [
+   "ATR2",
+   "CHAN3",
+   63
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.0574355269224327,
+  "oos_mdd": -0.28652190548549206,
+  "oos_n": 6433,
+  "beku_cagr": 0.26386587716180077,
+  "beku_mdd": -0.22255877472394126,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M125",
+  "nama": "2-Bar Breakout",
+  "semasa": [
+   "ATR2.5",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR2.5",
+   "ASAL",
+   0
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.2944662367182451,
+  "oos_mdd": -0.3997382620635581,
+  "oos_n": 16301,
+  "beku_cagr": 0.7379782153335499,
+  "beku_mdd": -0.5830763521486613,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M126",
+  "nama": "Hidden Smash Day (beli, Larry Williams)",
+  "semasa": [
+   "ATR3",
+   "SMA50",
+   0
+  ],
+  "cadangan": [
+   "ATR3",
+   "SMA50",
+   0
+  ],
+  "stabil": "3/3",
+  "oos_cagr": 0.09895723562480407,
+  "oos_mdd": -0.32149241741460055,
+  "oos_n": 612,
+  "beku_cagr": 0.6242895313536312,
+  "beku_mdd": -0.28112542925808204,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M127",
+  "nama": "Slingshot Bullish",
+  "semasa": [
+   "LOW1",
+   "CHAN4",
+   0
+  ],
+  "cadangan": [
+   "LOW1",
+   "CHAN4",
+   0
+  ],
+  "stabil": "2/3",
+  "oos_cagr": -0.009345071710930464,
+  "oos_mdd": -0.4534927123606861,
+  "oos_n": 1528,
+  "beku_cagr": 0.40032072507901906,
+  "beku_mdd": -0.38941575504104686,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M128",
+  "nama": "Inventory Retracement Bar (IRB, Rob Hoffman)",
+  "semasa": [
+   "PCT10",
+   "SMA20",
+   42
+  ],
+  "cadangan": [
+   "PCT10",
+   "SMA20",
+   42
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.09403514094732546,
+  "oos_mdd": -0.27112534397561594,
+  "oos_n": 3367,
+  "beku_cagr": 0.428686785388519,
+  "beku_mdd": -0.224027303233429,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M129",
+  "nama": "Wick Play",
+  "semasa": [
+   "LOW10",
+   "TIADA",
+   63
+  ],
+  "cadangan": [
+   "LOW10",
+   "TIADA",
+   63
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.08289796455835208,
+  "oos_mdd": -0.35535332639462824,
+  "oos_n": 877,
+  "beku_cagr": 0.20686208828684993,
+  "beku_mdd": -0.2852281399457727,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M130",
+  "nama": "多方炮 (dua lilin hijau mengapit satu merah)",
+  "semasa": [
+   "ATR3.5",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ATR3.5",
+   "ASAL",
+   0
+  ],
+  "stabil": "3/3",
+  "oos_cagr": 0.15905993910254135,
+  "oos_mdd": -0.2967377489755615,
+  "oos_n": 223,
+  "beku_cagr": 0.2813774479976223,
+  "beku_mdd": -0.66556915160633,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M131",
+  "nama": "Ross Hook (Joe Ross)",
+  "semasa": [
+   "ATR2",
+   "TIADA",
+   63
+  ],
+  "cadangan": [
+   "ATR2",
+   "TIADA",
+   63
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.203561152177411,
+  "oos_mdd": -0.19086783290928777,
+  "oos_n": 3886,
+  "beku_cagr": 0.23270165856844582,
+  "beku_mdd": -0.27543735331075436,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M132",
+  "nama": "Ascending Scallop (Bulkowski)",
+  "semasa": [
+   "ATR4",
+   "CHAN4",
+   42
+  ],
+  "cadangan": [
+   "ATR4",
+   "CHAN4",
+   42
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.0375970088396973,
+  "oos_mdd": -0.36572753122152,
+  "oos_n": 1217,
+  "beku_cagr": 0.21742799996137463,
+  "beku_mdd": -0.22806878738460745,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M133",
+  "nama": "Bull Hook (Crabel)",
+  "semasa": [
+   "ATR2",
+   "SMA50",
+   21
+  ],
+  "cadangan": [
+   "ATR2",
+   "SMA50",
+   21
+  ],
+  "stabil": "3/3",
+  "oos_cagr": 0.01366075975387604,
+  "oos_mdd": -0.2776901988552585,
+  "oos_n": 1065,
+  "beku_cagr": 0.1975269060921374,
+  "beku_mdd": -0.1617245201155283,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M134",
+  "nama": "First Kiss After Daylight (Landry)",
+  "semasa": [
+   "ATR2",
+   "CHAN4",
+   0
+  ],
+  "cadangan": [
+   "ATR2",
+   "CHAN4",
+   0
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.17919368117998258,
+  "oos_mdd": -0.2840828551965491,
+  "oos_n": 1052,
+  "beku_cagr": 0.3330890416842156,
+  "beku_mdd": -0.22319519736599858,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M135",
+  "nama": "3rd Watch",
+  "semasa": [
+   "LOW10",
+   "SMA50",
+   63
+  ],
+  "cadangan": [
+   "LOW10",
+   "SMA50",
+   63
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.09358446716815094,
+  "oos_mdd": -0.29515459979637715,
+  "oos_n": 368,
+  "beku_cagr": 0.1547978895072295,
+  "beku_mdd": -0.2940919606759874,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M136",
+  "nama": "Short/Intermediate-term Low (Larry Williams)",
+  "semasa": [
+   "PCT10",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "PCT10",
+   "ASAL",
+   0
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.3642727215084294,
+  "oos_mdd": -0.345348054518236,
+  "oos_n": 13570,
+  "beku_cagr": 0.764057319864808,
+  "beku_mdd": -0.50061432625393,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M137",
+  "nama": "Livermore System",
+  "semasa": [
+   "ATR2.5",
+   "CHAN4",
+   0
+  ],
+  "cadangan": [
+   "ATR2.5",
+   "CHAN4",
+   0
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.36035381399298294,
+  "oos_mdd": -0.2533543022323145,
+  "oos_n": 2911,
+  "beku_cagr": 0.33958228267471524,
+  "beku_mdd": -0.3397953999645218,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M138",
+  "nama": "直升机空中加油 (Helikopter isi minyak di udara)",
+  "semasa": [
+   "ATR4",
+   "TIADA",
+   63
+  ],
+  "cadangan": [
+   "ATR4",
+   "TIADA",
+   63
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.029432058904112823,
+  "oos_mdd": -0.08107965754651536,
+  "oos_n": 96,
+  "beku_cagr": 0.13151633033674015,
+  "beku_mdd": -0.1908822016817292,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M139",
+  "nama": "均线首次粘合向上发散 (MA berhimpun kali pertama, berkipas naik)",
+  "semasa": [
+   "PCT15",
+   "TIADA",
+   21
+  ],
+  "cadangan": [
+   "PCT15",
+   "TIADA",
+   21
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.15221068283182793,
+  "oos_mdd": -0.20371998533386548,
+  "oos_n": 2108,
+  "beku_cagr": 0.2085693391759007,
+  "beku_mdd": -0.20761913889611494,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M140",
+  "nama": "猎豹出击 (Serangan Cheetah)",
+  "semasa": [
+   "ATR3",
+   "SMA50",
+   63
+  ],
+  "cadangan": [
+   "ATR3",
+   "SMA50",
+   63
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.28477118793876555,
+  "oos_mdd": -0.527342004488878,
+  "oos_n": 529,
+  "beku_cagr": 0.24706637888036775,
+  "beku_mdd": -0.2798604244305334,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M141",
+  "nama": "First Thrust (Landry)",
+  "semasa": [
+   "ATR2.5",
+   "ASAL",
+   63
+  ],
+  "cadangan": [
+   "ATR2.5",
+   "TIADA",
+   63
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.17868002832950758,
+  "oos_mdd": -0.21410977980017187,
+  "oos_n": 285,
+  "beku_cagr": 0.19012894194463947,
+  "beku_mdd": -0.2265146130614646,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M142",
+  "nama": "Pecahan volum dari dasar (底部放量)",
+  "semasa": [
+   "ATR3.5",
+   "CHAN4",
+   0
+  ],
+  "cadangan": [
+   "ATR3.5",
+   "CHAN4",
+   0
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.24210004726411483,
+  "oos_mdd": -0.2009152620580933,
+  "oos_n": 773,
+  "beku_cagr": 0.5259768912203986,
+  "beku_mdd": -0.32861237301090873,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M143",
+  "nama": "장대양봉 이후 눌림목 / 5일선 매매 (Undur ke MA5 selepas lilin naik panjang)",
+  "semasa": [
+   "ATR3.5",
+   "CHAN4",
+   21
+  ],
+  "cadangan": [
+   "ATR3.5",
+   "CHAN4",
+   21
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.03962136330580468,
+  "oos_mdd": -0.18616778995687144,
+  "oos_n": 439,
+  "beku_cagr": 0.1231667777752663,
+  "beku_mdd": -0.13998356190267092,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M144",
+  "nama": "Screw Bar",
+  "semasa": [
+   "ATR4",
+   "SMA50",
+   0
+  ],
+  "cadangan": [
+   "ATR4",
+   "SMA50",
+   0
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.2608273893778048,
+  "oos_mdd": -0.4338755313026521,
+  "oos_n": 134,
+  "beku_cagr": 0.2584303258407854,
+  "beku_mdd": -0.28914859620934774,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M145",
+  "nama": "Yum-Yum Continuation",
+  "semasa": [
+   "LOW10",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "LOW10",
+   "ASAL",
+   0
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.012403205892220326,
+  "oos_mdd": -0.3922283528783057,
+  "oos_n": 3352,
+  "beku_cagr": 0.2733474144243131,
+  "beku_mdd": -0.4181237129640184,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M146",
+  "nama": "3-Bar Momentum Pattern",
+  "semasa": [
+   "PCT6",
+   "SMA50",
+   0
+  ],
+  "cadangan": [
+   "PCT6",
+   "SMA50",
+   0
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.03021209895590604,
+  "oos_mdd": -0.2998848799236812,
+  "oos_n": 1096,
+  "beku_cagr": 0.5362899368654046,
+  "beku_mdd": -0.3222401500544998,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M147",
+  "nama": "Improved Three-Bar Pullback",
+  "semasa": [
+   "PCT15",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "PCT15",
+   "ASAL",
+   0
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.16930281595548546,
+  "oos_mdd": -0.2598791245163179,
+  "oos_n": 1884,
+  "beku_cagr": 0.16266534653412879,
+  "beku_mdd": -0.2030381039022433,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M148",
+  "nama": "Natural Number Method",
+  "semasa": [
+   "PCT6",
+   "EMA10",
+   42
+  ],
+  "cadangan": [
+   "PCT6",
+   "EMA10",
+   42
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.1060636952633589,
+  "oos_mdd": -0.28946677524849085,
+  "oos_n": 3086,
+  "beku_cagr": 0.21090577122137422,
+  "beku_mdd": -0.28230003881285204,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M149",
+  "nama": "3-Step Pullback",
+  "semasa": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "ASAL",
+   "ASAL",
+   0
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.2565819613767,
+  "oos_mdd": -0.27373541961700165,
+  "oos_n": 3016,
+  "beku_cagr": 0.16080992389966298,
+  "beku_mdd": -0.4525315706469907,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M150",
+  "nama": "Trend Bar Failure (Brooks)",
+  "semasa": [
+   "PCT12",
+   "SMA20",
+   21
+  ],
+  "cadangan": [
+   "PCT12",
+   "SMA20",
+   21
+  ],
+  "stabil": "3/3",
+  "oos_cagr": 0.20753123790371686,
+  "oos_mdd": -0.33446634975837497,
+  "oos_n": 1736,
+  "beku_cagr": 0.32803652675179173,
+  "beku_mdd": -0.19806547118701034,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M151",
+  "nama": "Outside Bar Failure",
+  "semasa": [
+   "ATR1.5",
+   "CHAN4",
+   0
+  ],
+  "cadangan": [
+   "ATR1.5",
+   "CHAN4",
+   0
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.07797010623516099,
+  "oos_mdd": -0.3980787693353238,
+  "oos_n": 1880,
+  "beku_cagr": 0.317161771447547,
+  "beku_mdd": -0.22733311534478529,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M152",
+  "nama": "Spike & Ledge",
+  "semasa": [
+   "PCT15",
+   "ASAL",
+   42
+  ],
+  "cadangan": [
+   "PCT15",
+   "ASAL",
+   42
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.08585859850966382,
+  "oos_mdd": -0.3922985058659031,
+  "oos_n": 1457,
+  "beku_cagr": 0.203720495198342,
+  "beku_mdd": -0.2816909008437384,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M153",
+  "nama": "Range Leader",
+  "semasa": [
+   "PCT12",
+   "CHAN2",
+   10
+  ],
+  "cadangan": [
+   "PCT12",
+   "CHAN2",
+   10
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.24515568805574595,
+  "oos_mdd": -0.30899149803441417,
+  "oos_n": 13289,
+  "beku_cagr": 0.2708712419378907,
+  "beku_mdd": -0.23797529504452009,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M154",
+  "nama": "HOLP (High of Low Period)",
+  "semasa": [
+   "ATR2.5",
+   "ASAL",
+   42
+  ],
+  "cadangan": [
+   "ATR2.5",
+   "ASAL",
+   42
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.0489924671823454,
+  "oos_mdd": -0.2848296293344963,
+  "oos_n": 2093,
+  "beku_cagr": 0.29135941614109306,
+  "beku_mdd": -0.20234777255801728,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M155",
+  "nama": "Market Cycle Strategy",
+  "semasa": [
+   "ATR3",
+   "TIADA",
+   21
+  ],
+  "cadangan": [
+   "ATR3",
+   "TIADA",
+   21
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.17575150330754918,
+  "oos_mdd": -0.38475946729338173,
+  "oos_n": 11079,
+  "beku_cagr": 0.16927452972705193,
+  "beku_mdd": -0.3620370328475522,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M156",
+  "nama": "Single Penetration (DiNapoli)",
+  "semasa": [
+   "ATR3",
+   "TIADA",
+   10
+  ],
+  "cadangan": [
+   "ATR3",
+   "TIADA",
+   10
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.1468060500434778,
+  "oos_mdd": -0.2700316830896544,
+  "oos_n": 5382,
+  "beku_cagr": 0.3939500661475954,
+  "beku_mdd": -0.3284154875268275,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M157",
+  "nama": "Consolidation Pivot Breakout (versi angka)",
+  "semasa": [
+   "PCT6",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "PCT6",
+   "TIADA",
+   63
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.11908999671431131,
+  "oos_mdd": -0.25439370078984835,
+  "oos_n": 472,
+  "beku_cagr": 0.09556346549577399,
+  "beku_mdd": -0.31596283721323504,
+  "lulus": true,
+  "boleh_guna": true
+ },
+ {
+  "id": "M158",
+  "nama": "Doubly Adaptive Profit Targets",
+  "semasa": [
+   "PCT12",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "PCT12",
+   "ASAL",
+   0
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.15171072110524064,
+  "oos_mdd": -0.39313412441071804,
+  "oos_n": 6099,
+  "beku_cagr": 0.4085554211567728,
+  "beku_mdd": -0.3225270935025294,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M159",
+  "nama": "Heikin-Ashi Trend",
+  "semasa": [
+   "PCT15",
+   "SMA20",
+   10
+  ],
+  "cadangan": [
+   "PCT15",
+   "SMA20",
+   10
+  ],
+  "stabil": "2/3",
+  "oos_cagr": 0.28546774547130194,
+  "oos_mdd": -0.25485338054535744,
+  "oos_n": 27266,
+  "beku_cagr": 0.49803695095206235,
+  "beku_mdd": -0.2645596218897729,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M160",
+  "nama": "Measured Move Up",
+  "semasa": [
+   "LOW10",
+   "EMA21",
+   42
+  ],
+  "cadangan": [
+   "LOW10",
+   "EMA21",
+   42
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.25551337126801177,
+  "oos_mdd": -0.3681573750798405,
+  "oos_n": 3317,
+  "beku_cagr": 0.5052404500174716,
+  "beku_mdd": -0.24423156243201005,
+  "lulus": false,
+  "boleh_guna": false
+ },
+ {
+  "id": "M161",
+  "nama": "EMA 10/21 + Supertrend (10,3)",
+  "semasa": [
+   "PCT15",
+   "ASAL",
+   0
+  ],
+  "cadangan": [
+   "PCT15",
+   "ASAL",
+   0
+  ],
+  "stabil": "1/3",
+  "oos_cagr": 0.13307842301592432,
+  "oos_mdd": -0.25932182393722114,
+  "oos_n": 9679,
+  "beku_cagr": 0.2841740311974834,
+  "beku_mdd": -0.3120732615759443,
+  "lulus": false,
+  "boleh_guna": false
+ }
+]
