@@ -12,7 +12,7 @@ Tempoh: 2026-10-16 hingga 2026-12-31 (53 sesi). SPY dalam tempoh sama: -6.44% (r
 | RAWAK_10 — Rawak (kawalan) | -6.52 | -14.39 | 10 | 11 | 0 | -17.01 |
 | GABUNGAN_10 — Gabungan kaedah beku | -6.09 | -9.59 | 3 | 49 | 14 | -1.74 |
 | TOP1_10 — Kaedah #1 sahaja | +4.31 | -7.29 | 8 | 60 | 0 | -1.87 |
-| RAWAK_KAEDAH_10 — Kaedah rawak (kawalan gabungan) | -4.98 | -16.96 | 10 | 12 | 8 | -12.70 |
+| RAWAK_KAEDAH_10 — Kaedah rawak (kawalan gabungan) | -5.04 | -16.96 | 10 | 12 | 8 | -12.70 |
 | RISIKO_10 — RS pasaran tertinggi, saiz berskala risiko | -0.14 | -6.04 | 10 | 11 | 9 | -11.79 |
 
 ## RS_10 — posisi dipegang
@@ -73,7 +73,7 @@ Tempoh: 2026-10-16 hingga 2026-12-31 (53 sesi). SPY dalam tempoh sama: -6.44% (r
 | ALLE | M111 |  | 2026-10-22 | 170.00 | 180.20 | +6.00 |
 | ICLR | M111 |  | 2026-10-22 | 180.09 | 211.68 | +17.54 |
 | DASH | M11 |  | 2026-11-05 | 190.71 | 173.28 | -9.14 |
-| ADP | M11 |  | 2026-11-17 | 309.87 | 321.51 | +3.76 |
+| ADP | M11 |  | 2026-11-17 | 309.87 | 317.76 | +2.55 |
 | AXON | M11 | 7 | 2026-11-20 | 303.81 | 423.08 | +39.26 |
 | PANW | M148 | 93 | 2026-11-20 | 359.04 | 514.17 | +43.21 |
 | TGLS | M11 | 67 | 2026-11-23 | 48.10 | 52.20 | +8.52 |
@@ -102,7 +102,7 @@ Tempoh: 2026-10-16 hingga 2026-12-31 (53 sesi). SPY dalam tempoh sama: -6.44% (r
 |---|---|---|---|---|
 | GABUNGAN_10 | M70 (4, kaedah), M03 (3, henti), M18 (3, kaedah) | 49 | -6.09 | -5.61 |
 | TOP1_10 | M70 (10, kaedah) | 49 | +4.31 | -5.61 |
-| RAWAK_KAEDAH_10 | M11 (4, henti), M111 (3, henti), M148 (3, henti) | 49 | -4.98 | -5.61 |
+| RAWAK_KAEDAH_10 | M11 (4, henti), M111 (3, henti), M148 (3, henti) | 49 | -5.04 | -5.61 |
 
 Penilaian adil memerlukan sekurang-kurangnya 6–12 bulan (KAJIAN_PORTFOLIO.md). Kelebihan yang dicari: RS_10 mengatasi RAWAK_10 dan SPY dengan MDD yang setanding; GABUNGAN_10 mengatasi TOP1_10, RAWAK_KAEDAH_10 dan SPY.
 
@@ -118,7 +118,7 @@ Jalur: min 0.8777 | p10 0.9091 | median 0.9601 | p90 1.0463 | maks 1.1205
 |---|---|---|---|
 | GABUNGAN_10 | 0.9391 | 25 | tidak |
 | RAWAK_10 | 0.9348 | 20 | tidak |
-| RAWAK_KAEDAH_10 | 0.9502 | 35 | tidak |
+| RAWAK_KAEDAH_10 | 0.9496 | 35 | tidak |
 | RISIKO_10 | 0.9986 | 75 | tidak |
 | RS_10 | 0.9631 | 55 | tidak |
 | TOP1_10 | 1.0431 | 90 | tidak |
