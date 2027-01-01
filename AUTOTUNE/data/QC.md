@@ -1,6 +1,6 @@
 # QC data AUTOTUNE
 
-- Tarikan: 2027-01-01T05:27Z; julat bar 2009-01-02 hingga 2026-12-31
+- Tarikan: 2027-01-01T11:28Z; julat bar 2009-01-02 hingga 2026-12-31
 - Calon: 5334; dimuat turun (ada data, termasuk SPY/QQQ): 5334; gagal: 2
 - Bar dibuang (harga <=0/NaN/high<low): 6622
 - Ticker ditanda (>5 hari |pulangan|>50%, dikeluarkan): 614 (cth AACG, AASE, ABAT, ABTS, ABVC, ACB, ACCS, ACON)
