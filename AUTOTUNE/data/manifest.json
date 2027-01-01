@@ -1,114 +1,114 @@
 {
  "tag": "autotune-data",
- "tarikan": "2026-10-17T13:59Z",
- "n_ticker": 3227,
+ "tarikan": "2027-01-01T05:27Z",
+ "n_ticker": 3209,
  "tarikh_mula": "2009-01-02",
- "tarikh_akhir": "2026-10-16",
+ "tarikh_akhir": "2026-12-31",
  "fail": [
   {
    "nama": "harga_2009.parquet",
-   "bait": 9480661,
-   "sha256": "83ec745089474c9fd207032890e11a4657eb7cb263ec4f2819c7b88c01c06258"
+   "bait": 9412883,
+   "sha256": "0ff7bb395918b3c7eb59fff6ca2853496ab5410e8c77a1be1bfd5ad17a80f643"
   },
   {
    "nama": "harga_2010.parquet",
-   "bait": 9609647,
-   "sha256": "f41ed48fd6cfc506b4b35fd5f920030fc6bf77c06a28e1895bfe4270dc021c18"
+   "bait": 9545320,
+   "sha256": "61be5147d30ae73ab38356f9cae2cca08e2d375e2400206aecb1127942aa7bf9"
   },
   {
    "nama": "harga_2011.parquet",
-   "bait": 9848068,
-   "sha256": "aa0e09230b3431fd0a8b10764272f053a718ad76bece636905d2d35fc5b90a3b"
+   "bait": 9793029,
+   "sha256": "ed3993c6fee82b8bbc1a10f88343fa91db60b8c182af30279edba2b377515044"
   },
   {
    "nama": "harga_2012.parquet",
-   "bait": 9898065,
-   "sha256": "ad590f8bf10a41c9affc017eeade0b2321ca8e5569023ee4d101d1d4ab9b5fe1"
+   "bait": 9827601,
+   "sha256": "9c9ae56f27f8e2399f6eb3ffcaacd23229b8feeabbeb77bbdb595da9a75dec5a"
   },
   {
    "nama": "harga_2013.parquet",
-   "bait": 10226583,
-   "sha256": "6b71e94804f17b6720f50d59b5b7e3ab61e73c53966aa7351c794f77aeceb17b"
+   "bait": 10147976,
+   "sha256": "ed0dd008bfb05007f1873752af8e2b59114d8f76a432f51d3f6ea9e652583dbb"
   },
   {
    "nama": "harga_2014.parquet",
-   "bait": 10636827,
-   "sha256": "9e598615d0b4fbed89a8065edec0ba1f23eac4ad3cc3f02f09e104514f93b854"
+   "bait": 10548743,
+   "sha256": "52b3d5568f21d33426e1ab391c029afc956a586cb865e899365dbf5cd97793c3"
   },
   {
    "nama": "harga_2015.parquet",
-   "bait": 11028356,
-   "sha256": "5b937cda2080a7502debc844bae50d371d4599f324ea882093eebe36d5c38889"
+   "bait": 10945331,
+   "sha256": "9916baf3afebfd956c192eace2fcc1fdb89cc6d64b0017ee482bfbbb89dda817"
   },
   {
    "nama": "harga_2016.parquet",
-   "bait": 11307261,
-   "sha256": "23c29399b8944a9ce908fe6b784ee64871635dd4fc27d2f164807a0385c7f09d"
+   "bait": 11209590,
+   "sha256": "9b4a9bc863b19b9d523577a7cc92000a681192262713a198b898ad1a704bf075"
   },
   {
    "nama": "harga_2017.parquet",
-   "bait": 11497351,
-   "sha256": "aa8b8a429eb879a00da37222ce7219205fc802f874602235b908331440cc63e0"
+   "bait": 11401227,
+   "sha256": "2b7a55cf1410d1325a141ad5ddd0c737571cf33458f97a7a70a91b73aef574c8"
   },
   {
    "nama": "harga_2018.parquet",
-   "bait": 12060540,
-   "sha256": "cf416ef02292ed8c03c5b30c0166a394c79e2bfc20d3268e5e4ed2cf1d6c1199"
+   "bait": 11953310,
+   "sha256": "806d006e5296303a34f12d71e4ba22ef0a2e81d8923f84e5d737c868f0f68879"
   },
   {
    "nama": "harga_2019.parquet",
-   "bait": 12536034,
-   "sha256": "9baeaf39ce0d2b62fc8767601a53f480c8a83fb14fa758474319b9e09d6cef15"
+   "bait": 12422032,
+   "sha256": "6822ea7d928d553d456406daaeebb101827e071d13be04d8c5c07671c053b1b6"
   },
   {
    "nama": "harga_2020.parquet",
-   "bait": 13243595,
-   "sha256": "9197ef77b46f14e3b7c2a4a16806ffdb64334a062da39565562b00e5bdf33367"
+   "bait": 13119651,
+   "sha256": "0e7c93c1aea47a2ff296df3aac576f20472bd9c7f6d3215ef32261b7625c0111"
   },
   {
    "nama": "harga_2021.parquet",
-   "bait": 14064257,
-   "sha256": "ba8ef6dbc4d25f55337b48a26750a24e2a0b4340ff69bd2c3b2ffc385e0b43b4"
+   "bait": 13934458,
+   "sha256": "960d76e83c58cc4b132b022396476d869708f43092c37dfdece2934130cfc673"
   },
   {
    "nama": "harga_2022.parquet",
-   "bait": 14305234,
-   "sha256": "8bc90bdaad06aac064f065f6d2e2438e546606ac7555f1b7c1425812ebe5260d"
+   "bait": 14176510,
+   "sha256": "d71f394e5867378da736ed6b21a6fca339efb4c064a265844bf2d8af8cfa3e16"
   },
   {
    "nama": "harga_2023.parquet",
-   "bait": 14254390,
-   "sha256": "eded916270657e4c82365704c49eada7fc27c4ed0b784b583c214fdd95be4a3f"
+   "bait": 14133064,
+   "sha256": "a14865377e6e1064b0e979daa92f4070ec7dd0f20a74ff637506342c2e0700f2"
   },
   {
    "nama": "harga_2024.parquet",
-   "bait": 14499799,
-   "sha256": "d4d8d5c2502db575f4c2187d3dacfe6e974bc419deee6c35c2a186e5872e8952"
+   "bait": 14386939,
+   "sha256": "3b2c57771addbe893b57469eeb46e2e7ec4a162e1382b91053c85d2124011113"
   },
   {
    "nama": "harga_2025.parquet",
-   "bait": 14657859,
-   "sha256": "f0a264ed3517fcb3b0f92f8b66463c40e4654210fad6187372abcaaca43ef72e"
+   "bait": 14586855,
+   "sha256": "814fad9b90670371c7ec06814f4cb4bcf439721d8420808d1d1f6db30da43857"
   },
   {
    "nama": "harga_2026.parquet",
-   "bait": 11420931,
-   "sha256": "faf6c354f37cadb578ed14bb0ebafb492270e54e5586f6199552ef5f90d9618e"
+   "bait": 14363584,
+   "sha256": "d26badfc41625d5958032ab09a44110041d11a8ba7cb5c91309f01c7b4ecd52b"
   },
   {
    "nama": "idx.parquet",
-   "bait": 291766,
-   "sha256": "a190a58e60584790260bccccac60c020bfcff72611e35b97b9a18a8ae36d0cfe"
+   "bait": 295037,
+   "sha256": "d2eb7a17868f1ac23396ea90b0ded0b8d4f37e2fa536ca44d868e79743bfc9d6"
   },
   {
    "nama": "qc.csv",
-   "bait": 251229,
-   "sha256": "104dc0286b9513ee1ca934161ff5ab8f388470dc88d4f79efeed1c77ec7a8f7d"
+   "bait": 249214,
+   "sha256": "d189780caf2bb2a39990032da7b38c8e8aafa0fe2d73163ad490d4a94120aa77"
   },
   {
    "nama": "universe.parquet",
-   "bait": 707626,
-   "sha256": "5fa90885f394b39b4f584e101449fd370e37d78fd9dfe96f3a7851c5f0478fe6"
+   "bait": 695437,
+   "sha256": "71cd653ea372c22649e4795dd93859258e9df81520650996a0caf440c141dda4"
   }
  ]
 }
