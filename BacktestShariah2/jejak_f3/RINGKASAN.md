@@ -1,6 +1,6 @@
 # Papertrade Top 100 setup "Setiap minggu" (maya; BUKAN keputusan wang sebenar)
 
-> **Status keputusan (kad skor, harga 2026-12-30):** TERBUKTI 0 · CALON 0 · BELUM CUKUP 120 · GAGAL 110 · NEGATIF 0. Rejim QQQ OFF sejak 2026-12-30. Hanya **TERBUKTI** layak untuk wang sebenar (`laporan/KAD_SKOR.md`); nombor dalam laporan ini BUKAN keputusan dan tidak boleh dibaca sebagai pangkat untuk wang sebenar.
+> **Status keputusan (kad skor, harga 2026-12-31):** TERBUKTI 0 · CALON 0 · BELUM CUKUP 113 · GAGAL 117 · NEGATIF 0. Rejim QQQ OFF sejak 2026-12-30. Hanya **TERBUKTI** layak untuk wang sebenar (`laporan/KAD_SKOR.md`); nombor dalam laporan ini BUKAN keputusan dan tidak boleh dibaca sebagai pangkat untuk wang sebenar.
 
 Dijana `kajian/carian_setup/cs_hadapan25.py`; harga hingga 20261231. Peraturan: `kajian/SPEC_CARIAN_SETUP.md pindaan 4 Dis 2026 (al)`. Tiada order. **Jangan sunting.**
 
