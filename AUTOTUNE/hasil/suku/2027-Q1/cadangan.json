@@ -1,0 +1,7191 @@
+{
+ "suku": "2027-Q1",
+ "kajian": 13,
+ "nota": "cadangan sahaja; perlu kelulusan pengguna",
+ "n_kaedah": 134,
+ "kira": {
+  "UBAH": 127,
+  "KEKAL": 2,
+  "KEKAL (tiada calon lulus)": 5
+ },
+ "kaedah": [
+  {
+   "kaedah": "M01",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_30": 22,
+    "rsi_13": 21,
+    "sd_kali_2": 1.021374,
+    "r13_ambang_25": 31
+   },
+   "param_lama": {
+    "rolling_30": 45,
+    "rsi_13": 24,
+    "sd_kali_2": 1.964541,
+    "r13_ambang_25": 34
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.158298,
+   "mdd_baru": -0.257852,
+   "cagr_lama": 0.334478,
+   "mdd_lama": -0.216472,
+   "cagr_asal": 0.055632,
+   "mdd_asal": -0.293358,
+   "ubah": {
+    "r13_ambang_25": [
+     34,
+     31
+    ],
+    "rolling_30": [
+     45,
+     22
+    ],
+    "rsi_13": [
+     24,
+     21
+    ],
+    "sd_kali_2": [
+     1.964541,
+     1.021374
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.334478,
+   "mdd_rujuk": -0.216472,
+   "rujuk": "k13",
+   "delta_cagr": -0.17618
+  },
+  {
+   "kaedah": "M02",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "tmax": 38,
+    "r": 3.497908,
+    "s200_kali_0_99": 0.712512,
+    "rolling_200": 262,
+    "ewm_span_9": 18,
+    "ewm_span_12": 15
+   },
+   "param_lama": {
+    "tmax": 35,
+    "r": 4.000849,
+    "s200_kali_0_99": 0.624054,
+    "rolling_200": 202,
+    "ewm_span_9": 17,
+    "ewm_span_12": 21
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.396516,
+   "mdd_baru": -0.223846,
+   "cagr_lama": 0.414102,
+   "mdd_lama": -0.239228,
+   "cagr_asal": -0.017039,
+   "mdd_asal": -0.264854,
+   "ubah": {
+    "ewm_span_12": [
+     21,
+     15
+    ],
+    "ewm_span_9": [
+     17,
+     18
+    ],
+    "r": [
+     4.000849,
+     3.497908
+    ],
+    "rolling_200": [
+     202,
+     262
+    ],
+    "s200_kali_0_99": [
+     0.624054,
+     0.712512
+    ],
+    "tmax": [
+     35,
+     38
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.414102,
+   "mdd_rujuk": -0.239228,
+   "rujuk": "k13",
+   "delta_cagr": -0.017586000000000046
+  },
+  {
+   "kaedah": "M03",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "sd_kali_2": 1.901634,
+    "rolling_20": 32,
+    "rsi_14": 28,
+    "l_kali_0_99": 0.629765
+   },
+   "param_lama": {
+    "sd_kali_2": 1.998343,
+    "rolling_20": 37,
+    "rsi_14": 27,
+    "l_kali_0_99": 0.768419
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.326271,
+   "mdd_baru": -0.155361,
+   "cagr_lama": 0.219834,
+   "mdd_lama": -0.151624,
+   "cagr_asal": -0.152662,
+   "mdd_asal": -0.463991,
+   "ubah": {
+    "l_kali_0_99": [
+     0.768419,
+     0.629765
+    ],
+    "rolling_20": [
+     37,
+     32
+    ],
+    "rsi_14": [
+     27,
+     28
+    ],
+    "sd_kali_2": [
+     1.998343,
+     1.901634
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.219834,
+   "mdd_rujuk": -0.151624,
+   "rujuk": "k13",
+   "delta_cagr": 0.10643699999999998
+  },
+  {
+   "kaedah": "M04",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_50": 25,
+    "l_kali_0_99": 0.801064,
+    "rolling_11": 19,
+    "rolling_20": 37,
+    "sd_kali_2": 2.971223,
+    "sd_kali_4": 3.98698
+   },
+   "param_lama": {
+    "rolling_50": 32,
+    "l_kali_0_99": 0.833752,
+    "rolling_11": 18,
+    "rolling_20": 28,
+    "sd_kali_2": 2.884894,
+    "sd_kali_4": 2.855674
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.101778,
+   "mdd_baru": -0.286758,
+   "cagr_lama": 0.329916,
+   "mdd_lama": -0.237924,
+   "cagr_asal": 0.024038,
+   "mdd_asal": -0.416974,
+   "ubah": {
+    "l_kali_0_99": [
+     0.833752,
+     0.801064
+    ],
+    "rolling_11": [
+     18,
+     19
+    ],
+    "rolling_20": [
+     28,
+     37
+    ],
+    "rolling_50": [
+     32,
+     25
+    ],
+    "sd_kali_2": [
+     2.884894,
+     2.971223
+    ],
+    "sd_kali_4": [
+     2.855674,
+     3.98698
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.329916,
+   "mdd_rujuk": -0.237924,
+   "rujuk": "k13",
+   "delta_cagr": -0.228138
+  },
+  {
+   "kaedah": "M05",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "q2_ambang_5": 3,
+    "p_q2_ambang_5_ambang_40": 53,
+    "p2_ambang_5": 2,
+    "p_p2_ambang_5_ambang_40": 28,
+    "rolling_200": 297,
+    "ewm_span_12": 18
+   },
+   "param_lama": {
+    "q2_ambang_5": 4,
+    "p_q2_ambang_5_ambang_40": 33,
+    "p2_ambang_5": 3,
+    "p_p2_ambang_5_ambang_40": 24,
+    "rolling_200": 295,
+    "ewm_span_12": 17
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.282877,
+   "mdd_baru": -0.156538,
+   "cagr_lama": 0.38,
+   "mdd_lama": -0.215383,
+   "cagr_asal": -0.157069,
+   "mdd_asal": -0.456366,
+   "ubah": {
+    "ewm_span_12": [
+     17,
+     18
+    ],
+    "p2_ambang_5": [
+     3,
+     2
+    ],
+    "p_p2_ambang_5_ambang_40": [
+     24,
+     28
+    ],
+    "p_q2_ambang_5_ambang_40": [
+     33,
+     53
+    ],
+    "q2_ambang_5": [
+     4,
+     3
+    ],
+    "rolling_200": [
+     295,
+     297
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.38,
+   "mdd_rujuk": -0.215383,
+   "rujuk": "k13",
+   "delta_cagr": -0.09712300000000001
+  },
+  {
+   "kaedah": "M06",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_15": 11,
+    "rolling_50": 88,
+    "lb3_kali_0_99": 0.548353,
+    "bm_kali_0_92": 0.46779,
+    "cl_kali_0_2": 0.192676,
+    "cl_kali_0_4": 0.217636
+   },
+   "param_lama": {
+    "rolling_15": 13,
+    "rolling_50": 88,
+    "lb3_kali_0_99": 0.68185,
+    "bm_kali_0_92": 0.636294,
+    "cl_kali_0_2": 0.231171,
+    "cl_kali_0_4": 0.445835
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.350649,
+   "mdd_baru": -0.24936,
+   "cagr_lama": 0.509235,
+   "mdd_lama": -0.28438,
+   "cagr_asal": -0.06062,
+   "mdd_asal": -0.376231,
+   "ubah": {
+    "bm_kali_0_92": [
+     0.636294,
+     0.46779
+    ],
+    "cl_kali_0_2": [
+     0.231171,
+     0.192676
+    ],
+    "cl_kali_0_4": [
+     0.445835,
+     0.217636
+    ],
+    "lb3_kali_0_99": [
+     0.68185,
+     0.548353
+    ],
+    "rolling_15": [
+     13,
+     11
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.509235,
+   "mdd_rujuk": -0.28438,
+   "rujuk": "k13",
+   "delta_cagr": -0.158586
+  },
+  {
+   "kaedah": "M07",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_20": 39,
+    "run_ambang_0_3": 0.440902,
+    "adr_ambang_0_04": 0.034098,
+    "rolling_10": 19,
+    "adr_kali_3": 2.027112,
+    "s10_kali_1_01": 1.358965
+   },
+   "param_lama": {
+    "rolling_20": 24,
+    "run_ambang_0_3": 0.415787,
+    "adr_ambang_0_04": 0.032101,
+    "rolling_10": 15,
+    "adr_kali_3": 1.686958,
+    "s10_kali_1_01": 1.262195
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.356473,
+   "mdd_baru": -0.262241,
+   "cagr_lama": 0.263344,
+   "mdd_lama": -0.148154,
+   "cagr_asal": 0.001803,
+   "mdd_asal": -0.328391,
+   "ubah": {
+    "adr_ambang_0_04": [
+     0.032101,
+     0.034098
+    ],
+    "adr_kali_3": [
+     1.686958,
+     2.027112
+    ],
+    "rolling_10": [
+     15,
+     19
+    ],
+    "rolling_20": [
+     24,
+     39
+    ],
+    "run_ambang_0_3": [
+     0.415787,
+     0.440902
+    ],
+    "s10_kali_1_01": [
+     1.262195,
+     1.358965
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.263344,
+   "mdd_rujuk": -0.148154,
+   "rujuk": "k13",
+   "delta_cagr": 0.09312899999999996
+  },
+  {
+   "kaedah": "M08",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_20": 23,
+    "l_kali_0_99": 0.771481,
+    "rolling_6": 10,
+    "s20_kali_1_05": 0.947685,
+    "rolling_10": 19,
+    "sl20_ambang_0_01": 0.01325
+   },
+   "param_lama": {
+    "rolling_20": 23,
+    "l_kali_0_99": 0.771481,
+    "rolling_6": 10,
+    "s20_kali_1_05": 0.947685,
+    "rolling_10": 19,
+    "sl20_ambang_0_01": 0.01325
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.035625,
+   "mdd_baru": -0.095178,
+   "cagr_lama": 0.033988,
+   "mdd_lama": -0.095703,
+   "cagr_asal": -0.015904,
+   "mdd_asal": -0.357483,
+   "ubah": {},
+   "tindakan": "KEKAL",
+   "cagr_rujuk": 0.033988,
+   "mdd_rujuk": -0.095703,
+   "rujuk": "k13",
+   "delta_cagr": 0.0016369999999999996
+  },
+  {
+   "kaedah": "M09",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "a200_kali_2": 1.733973,
+    "rolling_20": 40,
+    "dl_ambang_30": 33,
+    "a14_kali_0_5": 0.669824,
+    "bahagi_2": 2.856356,
+    "bahagi_2_bahagi_11": 7.077249
+   },
+   "param_lama": {
+    "a200_kali_2": 1.391441,
+    "rolling_20": 19,
+    "dl_ambang_30": 16,
+    "a14_kali_0_5": 0.676732,
+    "bahagi_2": 2.654231,
+    "bahagi_2_bahagi_11": 8.681636
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.276038,
+   "mdd_baru": -0.17201,
+   "cagr_lama": 0.341082,
+   "mdd_lama": -0.164144,
+   "cagr_asal": 0.038924,
+   "mdd_asal": -0.175239,
+   "ubah": {
+    "a14_kali_0_5": [
+     0.676732,
+     0.669824
+    ],
+    "a200_kali_2": [
+     1.391441,
+     1.733973
+    ],
+    "bahagi_2": [
+     2.654231,
+     2.856356
+    ],
+    "bahagi_2_bahagi_11": [
+     8.681636,
+     7.077249
+    ],
+    "dl_ambang_30": [
+     16,
+     33
+    ],
+    "rolling_20": [
+     19,
+     40
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.341082,
+   "mdd_rujuk": -0.164144,
+   "rujuk": "k13",
+   "delta_cagr": -0.06504399999999999
+  },
+  {
+   "kaedah": "M10",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "e125_kali_0_99": 0.737667,
+    "ewm_span_125": 204,
+    "rolling_11": 8,
+    "cci_20": 17,
+    "ewm_span_60": 43,
+    "ewm_span_250": 400
+   },
+   "param_lama": {
+    "e125_kali_0_99": 0.815405,
+    "ewm_span_125": 223,
+    "rolling_11": 22,
+    "cci_20": 14,
+    "ewm_span_60": 80,
+    "ewm_span_250": 309
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.244166,
+   "mdd_baru": -0.246168,
+   "cagr_lama": 0.377696,
+   "mdd_lama": -0.297545,
+   "cagr_asal": 0.156968,
+   "mdd_asal": -0.358295,
+   "ubah": {
+    "cci_20": [
+     14,
+     17
+    ],
+    "e125_kali_0_99": [
+     0.815405,
+     0.737667
+    ],
+    "ewm_span_125": [
+     223,
+     204
+    ],
+    "ewm_span_250": [
+     309,
+     400
+    ],
+    "ewm_span_60": [
+     80,
+     43
+    ],
+    "rolling_11": [
+     22,
+     8
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.377696,
+   "mdd_rujuk": -0.297545,
+   "rujuk": "k13",
+   "delta_cagr": -0.13352999999999998
+  },
+  {
+   "kaedah": "M11",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_50": 35,
+    "l_kali_0_99": 0.989729,
+    "rolling_11": 13,
+    "rolling_7": 10,
+    "rolling_20": 23
+   },
+   "param_lama": {
+    "rolling_50": 62,
+    "l_kali_0_99": 0.674056,
+    "rolling_11": 21,
+    "rolling_7": 12,
+    "rolling_20": 17
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.153324,
+   "mdd_baru": -0.266872,
+   "cagr_lama": 0.222372,
+   "mdd_lama": -0.289029,
+   "cagr_asal": -0.035822,
+   "mdd_asal": -0.362731,
+   "ubah": {
+    "l_kali_0_99": [
+     0.674056,
+     0.989729
+    ],
+    "rolling_11": [
+     21,
+     13
+    ],
+    "rolling_20": [
+     17,
+     23
+    ],
+    "rolling_50": [
+     62,
+     35
+    ],
+    "rolling_7": [
+     12,
+     10
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.222372,
+   "mdd_rujuk": -0.289029,
+   "rujuk": "k13",
+   "delta_cagr": -0.069048
+  },
+  {
+   "kaedah": "M12",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "psar_a0_0_02": 0.010003,
+    "psar_da_0_02": 0.018345,
+    "psar_amax_0_2": 0.292993,
+    "rolling_50": 48
+   },
+   "param_lama": {
+    "psar_a0_0_02": 0.012342,
+    "psar_da_0_02": 0.024161,
+    "psar_amax_0_2": 0.131901,
+    "rolling_50": 80
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.240757,
+   "mdd_baru": -0.299823,
+   "cagr_lama": 0.252629,
+   "mdd_lama": -0.293374,
+   "cagr_asal": -0.064347,
+   "mdd_asal": -0.441297,
+   "ubah": {
+    "psar_a0_0_02": [
+     0.012342,
+     0.010003
+    ],
+    "psar_amax_0_2": [
+     0.131901,
+     0.292993
+    ],
+    "psar_da_0_02": [
+     0.024161,
+     0.018345
+    ],
+    "rolling_50": [
+     80,
+     48
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.252629,
+   "mdd_rujuk": -0.293374,
+   "rujuk": "k13",
+   "delta_cagr": -0.011871999999999994
+  },
+  {
+   "kaedah": "M13",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": false,
+   "param_baru": {
+    "k": 6
+   },
+   "param_lama": {
+    "k": 6
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.053977,
+   "mdd_baru": -0.366759,
+   "cagr_lama": 0.099886,
+   "mdd_lama": -0.25095,
+   "cagr_asal": -0.148886,
+   "mdd_asal": -0.451882,
+   "ubah": {},
+   "tindakan": "KEKAL",
+   "cagr_rujuk": 0.099886,
+   "mdd_rujuk": -0.25095,
+   "rujuk": "k13",
+   "delta_cagr": -0.045909000000000005
+  },
+  {
+   "kaedah": "M14",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_50": 53,
+    "shift_2": 3
+   },
+   "param_lama": {
+    "rolling_50": 56,
+    "shift_2": 4
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.058883,
+   "mdd_baru": -0.267964,
+   "cagr_lama": 0.155326,
+   "mdd_lama": -0.232051,
+   "cagr_asal": -0.162658,
+   "mdd_asal": -0.427692,
+   "ubah": {
+    "rolling_50": [
+     56,
+     53
+    ],
+    "shift_2": [
+     4,
+     3
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.155326,
+   "mdd_rujuk": -0.232051,
+   "rujuk": "k13",
+   "delta_cagr": -0.096443
+  },
+  {
+   "kaedah": "M15",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_20": 24,
+    "atrw_14": 24,
+    "h_kali_0_382": 0.464132
+   },
+   "param_lama": {
+    "rolling_20": 26,
+    "atrw_14": 20,
+    "h_kali_0_382": 0.503404
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.219589,
+   "mdd_baru": -0.266567,
+   "cagr_lama": 0.33275,
+   "mdd_lama": -0.270066,
+   "cagr_asal": -0.106195,
+   "mdd_asal": -0.314756,
+   "ubah": {
+    "atrw_14": [
+     20,
+     24
+    ],
+    "h_kali_0_382": [
+     0.503404,
+     0.464132
+    ],
+    "rolling_20": [
+     26,
+     24
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.33275,
+   "mdd_rujuk": -0.270066,
+   "rujuk": "k13",
+   "delta_cagr": -0.11316099999999998
+  },
+  {
+   "kaedah": "M18",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "ema_a1_21": 37,
+    "ema_a1_9": 14,
+    "rr_ambang_2": 1
+   },
+   "param_lama": {
+    "ema_a1_21": 35,
+    "ema_a1_9": 14,
+    "rr_ambang_2": 1
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.096344,
+   "mdd_baru": -0.222876,
+   "cagr_lama": 0.123549,
+   "mdd_lama": -0.255463,
+   "cagr_asal": -0.142371,
+   "mdd_asal": -0.456072,
+   "ubah": {
+    "ema_a1_21": [
+     35,
+     37
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.123549,
+   "mdd_rujuk": -0.255463,
+   "rujuk": "k13",
+   "delta_cagr": -0.027205000000000007
+  },
+  {
+   "kaedah": "M19",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "tmax": 37,
+    "rolling_20": 40,
+    "l_kali_0_99": 0.760167,
+    "shift_2": 2,
+    "shift_3": 6
+   },
+   "param_lama": {
+    "tmax": 39,
+    "rolling_20": 30,
+    "l_kali_0_99": 0.625384,
+    "shift_2": 2,
+    "shift_3": 2
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.171135,
+   "mdd_baru": -0.241887,
+   "cagr_lama": 0.253289,
+   "mdd_lama": -0.195023,
+   "cagr_asal": 0.032474,
+   "mdd_asal": -0.279727,
+   "ubah": {
+    "l_kali_0_99": [
+     0.625384,
+     0.760167
+    ],
+    "rolling_20": [
+     30,
+     40
+    ],
+    "shift_3": [
+     2,
+     6
+    ],
+    "tmax": [
+     39,
+     37
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.253289,
+   "mdd_rujuk": -0.195023,
+   "rujuk": "k13",
+   "delta_cagr": -0.08215399999999998
+  },
+  {
+   "kaedah": "M20",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "tmax": 32,
+    "l_kali_0_99": 0.88881,
+    "ema_a1_10": 7,
+    "ema_a1_15": 14,
+    "c_kali_2": 1.346814
+   },
+   "param_lama": {
+    "tmax": 32,
+    "l_kali_0_99": 0.724952,
+    "ema_a1_10": 20,
+    "ema_a1_15": 22,
+    "c_kali_2": 1.311734
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.203152,
+   "mdd_baru": -0.23559,
+   "cagr_lama": 0.262669,
+   "mdd_lama": -0.168695,
+   "cagr_asal": -0.179894,
+   "mdd_asal": -0.454777,
+   "ubah": {
+    "c_kali_2": [
+     1.311734,
+     1.346814
+    ],
+    "ema_a1_10": [
+     20,
+     7
+    ],
+    "ema_a1_15": [
+     22,
+     14
+    ],
+    "l_kali_0_99": [
+     0.724952,
+     0.88881
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.262669,
+   "mdd_rujuk": -0.168695,
+   "rujuk": "k13",
+   "delta_cagr": -0.05951699999999999
+  },
+  {
+   "kaedah": "M21",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_20": 34,
+    "rolling_50": 75,
+    "atr_14": 13,
+    "run_ambang_0_3": 0.241498,
+    "o_ambang_0_05": 0.038218,
+    "c_ambang_0_75": 0.671748
+   },
+   "param_lama": {
+    "rolling_20": 34,
+    "rolling_50": 100,
+    "atr_14": 9,
+    "run_ambang_0_3": 0.357057,
+    "o_ambang_0_05": 0.03467,
+    "c_ambang_0_75": 0.386665
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.249558,
+   "mdd_baru": -0.213424,
+   "cagr_lama": 0.283679,
+   "mdd_lama": -0.202793,
+   "cagr_asal": 0.062345,
+   "mdd_asal": -0.292608,
+   "ubah": {
+    "atr_14": [
+     9,
+     13
+    ],
+    "c_ambang_0_75": [
+     0.386665,
+     0.671748
+    ],
+    "o_ambang_0_05": [
+     0.03467,
+     0.038218
+    ],
+    "rolling_50": [
+     100,
+     75
+    ],
+    "run_ambang_0_3": [
+     0.357057,
+     0.241498
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.283679,
+   "mdd_rujuk": -0.202793,
+   "rujuk": "k13",
+   "delta_cagr": -0.03412100000000001
+  },
+  {
+   "kaedah": "M22",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_10": 6,
+    "ema_a1_10": 12,
+    "ema_a1_20": 25,
+    "vr_ambang_3": 3,
+    "rolling_20": 30,
+    "rolling_50": 67
+   },
+   "param_lama": {
+    "rolling_10": 5,
+    "ema_a1_10": 13,
+    "ema_a1_20": 40,
+    "vr_ambang_3": 2,
+    "rolling_20": 27,
+    "rolling_50": 26
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": -0.008537,
+   "mdd_baru": -0.104114,
+   "cagr_lama": 0.01428,
+   "mdd_lama": -0.099786,
+   "cagr_asal": -0.030519,
+   "mdd_asal": -0.111864,
+   "ubah": {
+    "ema_a1_10": [
+     13,
+     12
+    ],
+    "ema_a1_20": [
+     40,
+     25
+    ],
+    "rolling_10": [
+     5,
+     6
+    ],
+    "rolling_20": [
+     27,
+     30
+    ],
+    "rolling_50": [
+     26,
+     67
+    ],
+    "vr_ambang_3": [
+     2,
+     3
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.01428,
+   "mdd_rujuk": -0.099786,
+   "rujuk": "k13",
+   "delta_cagr": -0.022816999999999997
+  },
+  {
+   "kaedah": "M23",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_20": 19,
+    "rolling_126": 195,
+    "rolling_50": 29,
+    "vs50_kali_1_5": 1.966936
+   },
+   "param_lama": {
+    "rolling_20": 33,
+    "rolling_126": 205,
+    "rolling_50": 100,
+    "vs50_kali_1_5": 1.935542
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.468928,
+   "mdd_baru": -0.218466,
+   "cagr_lama": 0.463376,
+   "mdd_lama": -0.239257,
+   "cagr_asal": 0.113785,
+   "mdd_asal": -0.275651,
+   "ubah": {
+    "rolling_126": [
+     205,
+     195
+    ],
+    "rolling_20": [
+     33,
+     19
+    ],
+    "rolling_50": [
+     100,
+     29
+    ],
+    "vs50_kali_1_5": [
+     1.935542,
+     1.966936
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.463376,
+   "mdd_rujuk": -0.239257,
+   "rujuk": "k13",
+   "delta_cagr": 0.005552000000000001
+  },
+  {
+   "kaedah": "M24",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": false,
+   "param_baru": {
+    "k": 3,
+    "rolling_200": 138
+   },
+   "param_lama": {
+    "k": 4,
+    "rolling_200": 132
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": -0.016663,
+   "mdd_baru": -0.260767,
+   "cagr_lama": -0.002055,
+   "mdd_lama": -0.238417,
+   "cagr_asal": -0.04391,
+   "mdd_asal": -0.256593,
+   "ubah": {
+    "k": [
+     4,
+     3
+    ],
+    "rolling_200": [
+     132,
+     138
+    ]
+   },
+   "tindakan": "KEKAL (tiada calon lulus)",
+   "cagr_rujuk": -0.002055,
+   "mdd_rujuk": -0.238417,
+   "rujuk": "k13",
+   "delta_cagr": -0.014608000000000001
+  },
+  {
+   "kaedah": "M25",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "tmax": 14,
+    "n": 33,
+    "low_kali_0_99": 0.612608,
+    "max_a1_11": 12,
+    "rolling_20": 26,
+    "vs20_kali_0_7": 0.815836
+   },
+   "param_lama": {
+    "tmax": 15,
+    "n": 40,
+    "low_kali_0_99": 0.689105,
+    "max_a1_11": 11,
+    "rolling_20": 32,
+    "vs20_kali_0_7": 0.536937
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.099333,
+   "mdd_baru": -0.259444,
+   "cagr_lama": 0.103421,
+   "mdd_lama": -0.192933,
+   "cagr_asal": -0.209327,
+   "mdd_asal": -0.565138,
+   "ubah": {
+    "low_kali_0_99": [
+     0.689105,
+     0.612608
+    ],
+    "max_a1_11": [
+     11,
+     12
+    ],
+    "n": [
+     40,
+     33
+    ],
+    "rolling_20": [
+     32,
+     26
+    ],
+    "tmax": [
+     15,
+     14
+    ],
+    "vs20_kali_0_7": [
+     0.536937,
+     0.815836
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.103421,
+   "mdd_rujuk": -0.192933,
+   "rujuk": "k13",
+   "delta_cagr": -0.004087999999999994
+  },
+  {
+   "kaedah": "M26",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "pivot_k_3": 4,
+    "l_kali_0_99": 0.739222,
+    "atrw_14": 24
+   },
+   "param_lama": {
+    "pivot_k_3": 6,
+    "l_kali_0_99": 0.766518,
+    "atrw_14": 18
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.242712,
+   "mdd_baru": -0.201536,
+   "cagr_lama": 0.231204,
+   "mdd_lama": -0.250314,
+   "cagr_asal": -0.137738,
+   "mdd_asal": -0.448198,
+   "ubah": {
+    "atrw_14": [
+     18,
+     24
+    ],
+    "l_kali_0_99": [
+     0.766518,
+     0.739222
+    ],
+    "pivot_k_3": [
+     6,
+     4
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.231204,
+   "mdd_rujuk": -0.250314,
+   "rujuk": "k13",
+   "delta_cagr": 0.011508000000000018
+  },
+  {
+   "kaedah": "M27",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_20": 32,
+    "pivot_k_3": 5,
+    "a14_kali_0_5": 0.271006,
+    "atr_14": 16,
+    "np_ambang_2": 3,
+    "rolling_50": 97
+   },
+   "param_lama": {
+    "rolling_20": 34,
+    "pivot_k_3": 5,
+    "a14_kali_0_5": 0.277386,
+    "atr_14": 8,
+    "np_ambang_2": 3,
+    "rolling_50": 90
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.188498,
+   "mdd_baru": -0.187765,
+   "cagr_lama": 0.299081,
+   "mdd_lama": -0.181467,
+   "cagr_asal": -0.056049,
+   "mdd_asal": -0.430479,
+   "ubah": {
+    "a14_kali_0_5": [
+     0.277386,
+     0.271006
+    ],
+    "atr_14": [
+     8,
+     16
+    ],
+    "rolling_20": [
+     34,
+     32
+    ],
+    "rolling_50": [
+     90,
+     97
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.299081,
+   "mdd_rujuk": -0.181467,
+   "rujuk": "k13",
+   "delta_cagr": -0.11058299999999999
+  },
+  {
+   "kaedah": "M28",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "tmax": 19,
+    "rolling_20": 31,
+    "l_kali_0_99": 0.581078,
+    "ambang": 3.960966,
+    "atrw_14": 27,
+    "l_kali_1_01": 0.952624
+   },
+   "param_lama": {
+    "tmax": 14,
+    "rolling_20": 31,
+    "l_kali_0_99": 0.79557,
+    "ambang": 1.851135,
+    "atrw_14": 7,
+    "l_kali_1_01": 0.854793
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.319481,
+   "mdd_baru": -0.230973,
+   "cagr_lama": 0.251191,
+   "mdd_lama": -0.085908,
+   "cagr_asal": -0.125665,
+   "mdd_asal": -0.393559,
+   "ubah": {
+    "ambang": [
+     1.851135,
+     3.960966
+    ],
+    "atrw_14": [
+     7,
+     27
+    ],
+    "l_kali_0_99": [
+     0.79557,
+     0.581078
+    ],
+    "l_kali_1_01": [
+     0.854793,
+     0.952624
+    ],
+    "tmax": [
+     14,
+     19
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.251191,
+   "mdd_rujuk": -0.085908,
+   "rujuk": "k13",
+   "delta_cagr": 0.06829000000000002
+  },
+  {
+   "kaedah": "M29",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "r75_ambang_50": 37,
+    "rolling_6": 12,
+    "p1": 99,
+    "p2": 185,
+    "p3": 383,
+    "rsi_75": 125
+   },
+   "param_lama": {
+    "r75_ambang_50": 26,
+    "rolling_6": 12,
+    "p1": 72,
+    "p2": 81,
+    "p3": 455,
+    "rsi_75": 69
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.26849,
+   "mdd_baru": -0.243786,
+   "cagr_lama": 0.23682,
+   "mdd_lama": -0.168558,
+   "cagr_asal": -0.119418,
+   "mdd_asal": -0.429558,
+   "ubah": {
+    "p1": [
+     72,
+     99
+    ],
+    "p2": [
+     81,
+     185
+    ],
+    "p3": [
+     455,
+     383
+    ],
+    "r75_ambang_50": [
+     26,
+     37
+    ],
+    "rsi_75": [
+     69,
+     125
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.23682,
+   "mdd_rujuk": -0.168558,
+   "rujuk": "k13",
+   "delta_cagr": 0.031670000000000004
+  },
+  {
+   "kaedah": "M30",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_50": 35,
+    "l_kali_0_99": 0.552996,
+    "rolling_11": 14,
+    "rolling_20": 14,
+    "atrw_14": 20,
+    "rolling_10": 10
+   },
+   "param_lama": {
+    "rolling_50": 59,
+    "l_kali_0_99": 0.911979,
+    "rolling_11": 7,
+    "rolling_20": 13,
+    "atrw_14": 11,
+    "rolling_10": 6
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.229178,
+   "mdd_baru": -0.261982,
+   "cagr_lama": 0.382038,
+   "mdd_lama": -0.198301,
+   "cagr_asal": -0.083382,
+   "mdd_asal": -0.363845,
+   "ubah": {
+    "atrw_14": [
+     11,
+     20
+    ],
+    "l_kali_0_99": [
+     0.911979,
+     0.552996
+    ],
+    "rolling_10": [
+     6,
+     10
+    ],
+    "rolling_11": [
+     7,
+     14
+    ],
+    "rolling_20": [
+     13,
+     14
+    ],
+    "rolling_50": [
+     59,
+     35
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.382038,
+   "mdd_rujuk": -0.198301,
+   "rujuk": "k13",
+   "delta_cagr": -0.15286
+  },
+  {
+   "kaedah": "M31",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_20": 24,
+    "sd_kali_2": 2.424134,
+    "rolling_10": 11,
+    "shift_5": 10
+   },
+   "param_lama": {
+    "rolling_20": 15,
+    "sd_kali_2": 2.420415,
+    "rolling_10": 11,
+    "shift_5": 8
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.439752,
+   "mdd_baru": -0.262506,
+   "cagr_lama": 0.363872,
+   "mdd_lama": -0.206703,
+   "cagr_asal": 0.372367,
+   "mdd_asal": -0.227088,
+   "ubah": {
+    "rolling_20": [
+     15,
+     24
+    ],
+    "sd_kali_2": [
+     2.420415,
+     2.424134
+    ],
+    "shift_5": [
+     8,
+     10
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.363872,
+   "mdd_rujuk": -0.206703,
+   "rujuk": "k13",
+   "delta_cagr": 0.07588
+  },
+  {
+   "kaedah": "M32",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_20": 15,
+    "r_ambang_0_02": 0.010608,
+    "r_ambang_0_04": 0.042034,
+    "rolling_50": 34,
+    "h_kali_0_8": 0.851348,
+    "rolling_3": 6
+   },
+   "param_lama": {
+    "rolling_20": 26,
+    "r_ambang_0_02": 0.028938,
+    "r_ambang_0_04": 0.0489,
+    "rolling_50": 25,
+    "h_kali_0_8": 0.831463,
+    "rolling_3": 5
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.438374,
+   "mdd_baru": -0.230704,
+   "cagr_lama": 0.395014,
+   "mdd_lama": -0.235619,
+   "cagr_asal": 0.17737,
+   "mdd_asal": -0.289914,
+   "ubah": {
+    "h_kali_0_8": [
+     0.831463,
+     0.851348
+    ],
+    "r_ambang_0_02": [
+     0.028938,
+     0.010608
+    ],
+    "r_ambang_0_04": [
+     0.0489,
+     0.042034
+    ],
+    "rolling_20": [
+     26,
+     15
+    ],
+    "rolling_3": [
+     5,
+     6
+    ],
+    "rolling_50": [
+     25,
+     34
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.395014,
+   "mdd_rujuk": -0.235619,
+   "rujuk": "k13",
+   "delta_cagr": 0.04336000000000001
+  },
+  {
+   "kaedah": "M33",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "supertrend_10": 11,
+    "supertrend_k_3_0": 3.430972,
+    "rolling_20": 10,
+    "high_ambang_0_25": 0.327021
+   },
+   "param_lama": {
+    "supertrend_10": 13,
+    "supertrend_k_3_0": 4.183838,
+    "rolling_20": 14,
+    "high_ambang_0_25": 0.173122
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.27078,
+   "mdd_baru": -0.216645,
+   "cagr_lama": 0.1731,
+   "mdd_lama": -0.185844,
+   "cagr_asal": 0.011438,
+   "mdd_asal": -0.372004,
+   "ubah": {
+    "high_ambang_0_25": [
+     0.173122,
+     0.327021
+    ],
+    "rolling_20": [
+     14,
+     10
+    ],
+    "supertrend_10": [
+     13,
+     11
+    ],
+    "supertrend_k_3_0": [
+     4.183838,
+     3.430972
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.1731,
+   "mdd_rujuk": -0.185844,
+   "rujuk": "k13",
+   "delta_cagr": 0.09768000000000002
+  },
+  {
+   "kaedah": "M34",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_10": 20,
+    "rolling_50": 80,
+    "sd_kali_2": 1.687824,
+    "a20_kali_1_5": 1.14001,
+    "bahagi_20": 30,
+    "shift_5": 10
+   },
+   "param_lama": {
+    "rolling_10": 19,
+    "rolling_50": 61,
+    "sd_kali_2": 1.366329,
+    "a20_kali_1_5": 1.543047,
+    "bahagi_20": 37,
+    "shift_5": 4
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.287499,
+   "mdd_baru": -0.236882,
+   "cagr_lama": 0.365921,
+   "mdd_lama": -0.201769,
+   "cagr_asal": -0.046489,
+   "mdd_asal": -0.483221,
+   "ubah": {
+    "a20_kali_1_5": [
+     1.543047,
+     1.14001
+    ],
+    "bahagi_20": [
+     37,
+     30
+    ],
+    "rolling_10": [
+     19,
+     20
+    ],
+    "rolling_50": [
+     61,
+     80
+    ],
+    "sd_kali_2": [
+     1.366329,
+     1.687824
+    ],
+    "shift_5": [
+     4,
+     10
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.365921,
+   "mdd_rujuk": -0.201769,
+   "rujuk": "k13",
+   "delta_cagr": -0.07842199999999999
+  },
+  {
+   "kaedah": "M35",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_10": 14,
+    "s10_kali_1_02": 0.955372,
+    "rolling_50": 55,
+    "rolling_200": 286
+   },
+   "param_lama": {
+    "rolling_10": 18,
+    "s10_kali_1_02": 0.939126,
+    "rolling_50": 41,
+    "rolling_200": 309
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.151016,
+   "mdd_baru": -0.205654,
+   "cagr_lama": 0.118803,
+   "mdd_lama": -0.198845,
+   "cagr_asal": -0.107969,
+   "mdd_asal": -0.491516,
+   "ubah": {
+    "rolling_10": [
+     18,
+     14
+    ],
+    "rolling_200": [
+     309,
+     286
+    ],
+    "rolling_50": [
+     41,
+     55
+    ],
+    "s10_kali_1_02": [
+     0.939126,
+     0.955372
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.118803,
+   "mdd_rujuk": -0.198845,
+   "rujuk": "k13",
+   "delta_cagr": 0.032213000000000006
+  },
+  {
+   "kaedah": "M36",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "out_kali_19": 21.251011,
+    "n_20": 35,
+    "n_kali_2": 1.691305,
+    "rolling_50": 81,
+    "rolling_55": 68
+   },
+   "param_lama": {
+    "out_kali_19": 24.534928,
+    "n_20": 35,
+    "n_kali_2": 1.98622,
+    "rolling_50": 79,
+    "rolling_55": 66
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.438214,
+   "mdd_baru": -0.257235,
+   "cagr_lama": 0.527361,
+   "mdd_lama": -0.193797,
+   "cagr_asal": -0.088624,
+   "mdd_asal": -0.330012,
+   "ubah": {
+    "n_kali_2": [
+     1.98622,
+     1.691305
+    ],
+    "out_kali_19": [
+     24.534928,
+     21.251011
+    ],
+    "rolling_50": [
+     79,
+     81
+    ],
+    "rolling_55": [
+     66,
+     68
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.527361,
+   "mdd_rujuk": -0.193797,
+   "rujuk": "k13",
+   "delta_cagr": -0.08914699999999998
+  },
+  {
+   "kaedah": "M37",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_4": 6,
+    "vol4_kali_2": 2.494524,
+    "rolling_30": 45,
+    "rolling_10": 6,
+    "rolling_26": 23,
+    "rolling_52": 66
+   },
+   "param_lama": {
+    "rolling_4": 8,
+    "vol4_kali_2": 2.542525,
+    "rolling_30": 45,
+    "rolling_10": 8,
+    "rolling_26": 28,
+    "rolling_52": 59
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.212864,
+   "mdd_baru": -0.238078,
+   "cagr_lama": 0.284573,
+   "mdd_lama": -0.21325,
+   "cagr_asal": 0.028629,
+   "mdd_asal": -0.327764,
+   "ubah": {
+    "rolling_10": [
+     8,
+     6
+    ],
+    "rolling_26": [
+     28,
+     23
+    ],
+    "rolling_4": [
+     8,
+     6
+    ],
+    "rolling_52": [
+     59,
+     66
+    ],
+    "vol4_kali_2": [
+     2.542525,
+     2.494524
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.284573,
+   "mdd_rujuk": -0.21325,
+   "rujuk": "k13",
+   "delta_cagr": -0.07170900000000002
+  },
+  {
+   "kaedah": "M38",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "n_sah": 4,
+    "rolling_52": 66
+   },
+   "param_lama": {
+    "n_sah": 3,
+    "rolling_52": 52
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.185146,
+   "mdd_baru": -0.257923,
+   "cagr_lama": 0.297761,
+   "mdd_lama": -0.225612,
+   "cagr_asal": 0.161784,
+   "mdd_asal": -0.390796,
+   "ubah": {
+    "n_sah": [
+     3,
+     4
+    ],
+    "rolling_52": [
+     52,
+     66
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.297761,
+   "mdd_rujuk": -0.225612,
+   "rujuk": "k13",
+   "delta_cagr": -0.11261499999999999
+  },
+  {
+   "kaedah": "M39",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "c_kali_0_85": 0.502503,
+    "sd_kali_2": 2.288461
+   },
+   "param_lama": {
+    "c_kali_0_85": 0.65406,
+    "sd_kali_2": 2.936705
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.518777,
+   "mdd_baru": -0.289343,
+   "cagr_lama": 0.312162,
+   "mdd_lama": -0.285556,
+   "cagr_asal": 0.231207,
+   "mdd_asal": -0.271876,
+   "ubah": {
+    "c_kali_0_85": [
+     0.65406,
+     0.502503
+    ],
+    "sd_kali_2": [
+     2.936705,
+     2.288461
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.312162,
+   "mdd_rujuk": -0.285556,
+   "rujuk": "k13",
+   "delta_cagr": 0.20661500000000005
+  },
+  {
+   "kaedah": "M40",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "skor_90": 173,
+    "rma_atr_kali_3": 2.731758,
+    "nb_kali_0_2": 0.108562,
+    "rma_atr_20": 38,
+    "rolling_90": 96,
+    "c_ambang_0_15": 0.139177
+   },
+   "param_lama": {
+    "skor_90": 174,
+    "rma_atr_kali_3": 2.860219,
+    "nb_kali_0_2": 0.264786,
+    "rma_atr_20": 40,
+    "rolling_90": 140,
+    "c_ambang_0_15": 0.116913
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.167883,
+   "mdd_baru": -0.170217,
+   "cagr_lama": 0.16561,
+   "mdd_lama": -0.129551,
+   "cagr_asal": 0.071262,
+   "mdd_asal": -0.209596,
+   "ubah": {
+    "c_ambang_0_15": [
+     0.116913,
+     0.139177
+    ],
+    "nb_kali_0_2": [
+     0.264786,
+     0.108562
+    ],
+    "rma_atr_20": [
+     40,
+     38
+    ],
+    "rma_atr_kali_3": [
+     2.860219,
+     2.731758
+    ],
+    "rolling_90": [
+     140,
+     96
+    ],
+    "skor_90": [
+     174,
+     173
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.16561,
+   "mdd_rujuk": -0.129551,
+   "rujuk": "k13",
+   "delta_cagr": 0.0022729999999999972
+  },
+  {
+   "kaedah": "M41",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_6": 5,
+    "ema_sma_9": 16,
+    "c_ambang_0_2": 0.17177,
+    "ema_sma_12": 8,
+    "ema_sma_26": 27,
+    "volume_kali_1_3": 1.399338
+   },
+   "param_lama": {
+    "rolling_6": 6,
+    "ema_sma_9": 13,
+    "c_ambang_0_2": 0.286821,
+    "ema_sma_12": 15,
+    "ema_sma_26": 48,
+    "volume_kali_1_3": 0.975861
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.371691,
+   "mdd_baru": -0.175185,
+   "cagr_lama": 0.453077,
+   "mdd_lama": -0.270796,
+   "cagr_asal": 0.089646,
+   "mdd_asal": -0.325768,
+   "ubah": {
+    "c_ambang_0_2": [
+     0.286821,
+     0.17177
+    ],
+    "ema_sma_12": [
+     15,
+     8
+    ],
+    "ema_sma_26": [
+     48,
+     27
+    ],
+    "ema_sma_9": [
+     13,
+     16
+    ],
+    "rolling_6": [
+     6,
+     5
+    ],
+    "volume_kali_1_3": [
+     0.975861,
+     1.399338
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.453077,
+   "mdd_rujuk": -0.270796,
+   "rujuk": "k13",
+   "delta_cagr": -0.08138600000000001
+  },
+  {
+   "kaedah": "M44",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "open_kali_0_92": 0.716504,
+    "iloc_kali_0_92": 0.941209,
+    "rolling_50": 91,
+    "rolling_25": 24,
+    "t_ambang_0_15": 0.21383,
+    "t_tambah_0_1": 0.128273
+   },
+   "param_lama": {
+    "open_kali_0_92": 0.762012,
+    "iloc_kali_0_92": 0.832888,
+    "rolling_50": 97,
+    "rolling_25": 17,
+    "t_ambang_0_15": 0.125993,
+    "t_tambah_0_1": 0.06366
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.337802,
+   "mdd_baru": -0.206336,
+   "cagr_lama": 0.234715,
+   "mdd_lama": -0.225389,
+   "cagr_asal": 0.05949,
+   "mdd_asal": -0.198793,
+   "ubah": {
+    "iloc_kali_0_92": [
+     0.832888,
+     0.941209
+    ],
+    "open_kali_0_92": [
+     0.762012,
+     0.716504
+    ],
+    "rolling_25": [
+     17,
+     24
+    ],
+    "rolling_50": [
+     97,
+     91
+    ],
+    "t_ambang_0_15": [
+     0.125993,
+     0.21383
+    ],
+    "t_tambah_0_1": [
+     0.06366,
+     0.128273
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.234715,
+   "mdd_rujuk": -0.225389,
+   "rujuk": "k13",
+   "delta_cagr": 0.10308699999999998
+  },
+  {
+   "kaedah": "M45",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "hari_sejak_max_ambang_21": 18,
+    "rma_atr_kali_3": 1.719558,
+    "rma_atr_14": 12,
+    "shift_126": 70
+   },
+   "param_lama": {
+    "hari_sejak_max_ambang_21": 31,
+    "rma_atr_kali_3": 1.508469,
+    "rma_atr_14": 13,
+    "shift_126": 139
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": -0.018418,
+   "mdd_baru": -0.228675,
+   "cagr_lama": 0.011295,
+   "mdd_lama": -0.21581,
+   "cagr_asal": -0.098938,
+   "mdd_asal": -0.318056,
+   "ubah": {
+    "hari_sejak_max_ambang_21": [
+     31,
+     18
+    ],
+    "rma_atr_14": [
+     13,
+     12
+    ],
+    "rma_atr_kali_3": [
+     1.508469,
+     1.719558
+    ],
+    "shift_126": [
+     139,
+     70
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.011295,
+   "mdd_rujuk": -0.21581,
+   "rujuk": "k13",
+   "delta_cagr": -0.029713
+  },
+  {
+   "kaedah": "M46",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_50": 50,
+    "atr_40": 21,
+    "rolling_200": 348,
+    "vol50_kali_1_5": 1.523293,
+    "a40_kali_0_75": 0.945831,
+    "shift_31": 52
+   },
+   "param_lama": {
+    "rolling_50": 31,
+    "atr_40": 74,
+    "rolling_200": 169,
+    "vol50_kali_1_5": 2.202616,
+    "a40_kali_0_75": 0.448335,
+    "shift_31": 46
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.188149,
+   "mdd_baru": -0.202202,
+   "cagr_lama": 0.311094,
+   "mdd_lama": -0.187088,
+   "cagr_asal": 0.048944,
+   "mdd_asal": -0.323305,
+   "ubah": {
+    "a40_kali_0_75": [
+     0.448335,
+     0.945831
+    ],
+    "atr_40": [
+     74,
+     21
+    ],
+    "rolling_200": [
+     169,
+     348
+    ],
+    "rolling_50": [
+     31,
+     50
+    ],
+    "shift_31": [
+     46,
+     52
+    ],
+    "vol50_kali_1_5": [
+     2.202616,
+     1.523293
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.311094,
+   "mdd_rujuk": -0.187088,
+   "rujuk": "k13",
+   "delta_cagr": -0.12294499999999997
+  },
+  {
+   "kaedah": "M47",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "adx_ambang_30": 40,
+    "adx_14": 14,
+    "ewm_span_20": 28,
+    "rolling_20": 22
+   },
+   "param_lama": {
+    "adx_ambang_30": 40,
+    "adx_14": 15,
+    "ewm_span_20": 29,
+    "rolling_20": 15
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.11542,
+   "mdd_baru": -0.070056,
+   "cagr_lama": 0.074886,
+   "mdd_lama": -0.092943,
+   "cagr_asal": -0.163861,
+   "mdd_asal": -0.453207,
+   "ubah": {
+    "adx_14": [
+     15,
+     14
+    ],
+    "ewm_span_20": [
+     29,
+     28
+    ],
+    "rolling_20": [
+     15,
+     22
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.074886,
+   "mdd_rujuk": -0.092943,
+   "rujuk": "k13",
+   "delta_cagr": 0.040534
+  },
+  {
+   "kaedah": "M48",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "wilder_14": 8,
+    "rolling_50": 99,
+    "rolling_3": 4,
+    "rendah_ambang_2": 1,
+    "adx_ambang_30": 39,
+    "high_tambah_0_125": 0.105315
+   },
+   "param_lama": {
+    "wilder_14": 8,
+    "rolling_50": 97,
+    "rolling_3": 5,
+    "rendah_ambang_2": 2,
+    "adx_ambang_30": 29,
+    "high_tambah_0_125": 0.104369
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.404314,
+   "mdd_baru": -0.209046,
+   "cagr_lama": 0.383659,
+   "mdd_lama": -0.166176,
+   "cagr_asal": -0.078998,
+   "mdd_asal": -0.487192,
+   "ubah": {
+    "adx_ambang_30": [
+     29,
+     39
+    ],
+    "high_tambah_0_125": [
+     0.104369,
+     0.105315
+    ],
+    "rendah_ambang_2": [
+     2,
+     1
+    ],
+    "rolling_3": [
+     5,
+     4
+    ],
+    "rolling_50": [
+     97,
+     99
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.383659,
+   "mdd_rujuk": -0.166176,
+   "rujuk": "k13",
+   "delta_cagr": 0.020655000000000034
+  },
+  {
+   "kaedah": "M49",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_9": 17,
+    "rolling_26": 38,
+    "rolling_52": 82,
+    "shift_26": 44
+   },
+   "param_lama": {
+    "rolling_9": 17,
+    "rolling_26": 39,
+    "rolling_52": 28,
+    "shift_26": 46
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.199906,
+   "mdd_baru": -0.287107,
+   "cagr_lama": 0.156279,
+   "mdd_lama": -0.256609,
+   "cagr_asal": -0.046461,
+   "mdd_asal": -0.459479,
+   "ubah": {
+    "rolling_26": [
+     39,
+     38
+    ],
+    "rolling_52": [
+     28,
+     82
+    ],
+    "shift_26": [
+     46,
+     44
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.156279,
+   "mdd_rujuk": -0.256609,
+   "rujuk": "k13",
+   "delta_cagr": 0.043627
+  },
+  {
+   "kaedah": "M50",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_50": 58,
+    "ewm_span_12": 24,
+    "ewm_span_26": 15,
+    "ewm_span_9": 10,
+    "ewm_span_2": 4
+   },
+   "param_lama": {
+    "rolling_50": 47,
+    "ewm_span_12": 20,
+    "ewm_span_26": 16,
+    "ewm_span_9": 6,
+    "ewm_span_2": 4
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.191471,
+   "mdd_baru": -0.271109,
+   "cagr_lama": 0.377394,
+   "mdd_lama": -0.216969,
+   "cagr_asal": 0.082106,
+   "mdd_asal": -0.371341,
+   "ubah": {
+    "ewm_span_12": [
+     20,
+     24
+    ],
+    "ewm_span_26": [
+     16,
+     15
+    ],
+    "ewm_span_9": [
+     6,
+     10
+    ],
+    "rolling_50": [
+     47,
+     58
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.377394,
+   "mdd_rujuk": -0.216969,
+   "rujuk": "k13",
+   "delta_cagr": -0.185923
+  },
+  {
+   "kaedah": "M51",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_50": 47,
+    "c_kali_0_92": 0.679045,
+    "bo_kali_0_92": 0.760798,
+    "dalam_max": 0.536202,
+    "panjang_ambang_35": 39,
+    "panjang_ambang_35_ambang_325": 173
+   },
+   "param_lama": {
+    "rolling_50": 52,
+    "c_kali_0_92": 0.866647,
+    "bo_kali_0_92": 0.806379,
+    "dalam_max": 0.403872,
+    "panjang_ambang_35": 40,
+    "panjang_ambang_35_ambang_325": 182
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.029559,
+   "mdd_baru": -0.193646,
+   "cagr_lama": 0.150627,
+   "mdd_lama": -0.173801,
+   "cagr_asal": -0.033865,
+   "mdd_asal": -0.215477,
+   "ubah": {
+    "bo_kali_0_92": [
+     0.806379,
+     0.760798
+    ],
+    "c_kali_0_92": [
+     0.866647,
+     0.679045
+    ],
+    "dalam_max": [
+     0.403872,
+     0.536202
+    ],
+    "panjang_ambang_35": [
+     40,
+     39
+    ],
+    "panjang_ambang_35_ambang_325": [
+     182,
+     173
+    ],
+    "rolling_50": [
+     52,
+     47
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.150627,
+   "mdd_rujuk": -0.173801,
+   "rujuk": "k13",
+   "delta_cagr": -0.12106800000000001
+  },
+  {
+   "kaedah": "M52",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "c_kali_0_6": 0.811142,
+    "bo_kali_0_6": 0.554623,
+    "rolling_50": 41,
+    "rolling_10": 20,
+    "roc_ambang_0_3": 0.177225,
+    "rolling_20": 38
+   },
+   "param_lama": {
+    "c_kali_0_6": 0.817578,
+    "bo_kali_0_6": 0.32466,
+    "rolling_50": 33,
+    "rolling_10": 17,
+    "roc_ambang_0_3": 0.165429,
+    "rolling_20": 34
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.107886,
+   "mdd_baru": -0.27415,
+   "cagr_lama": 0.383086,
+   "mdd_lama": -0.290659,
+   "cagr_asal": -0.060273,
+   "mdd_asal": -0.507956,
+   "ubah": {
+    "bo_kali_0_6": [
+     0.32466,
+     0.554623
+    ],
+    "c_kali_0_6": [
+     0.817578,
+     0.811142
+    ],
+    "roc_ambang_0_3": [
+     0.165429,
+     0.177225
+    ],
+    "rolling_10": [
+     17,
+     20
+    ],
+    "rolling_20": [
+     34,
+     38
+    ],
+    "rolling_50": [
+     33,
+     41
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.383086,
+   "mdd_rujuk": -0.290659,
+   "rujuk": "k13",
+   "delta_cagr": -0.2752
+  },
+  {
+   "kaedah": "M54",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rma_atr_kali_2": 1.442319,
+    "rma_atr_14": 23,
+    "rolling_50": 80,
+    "ewm_span_21": 32,
+    "rolling_10": 19,
+    "rolling_5": 8
+   },
+   "param_lama": {
+    "rma_atr_kali_2": 1.226811,
+    "rma_atr_14": 16,
+    "rolling_50": 82,
+    "ewm_span_21": 39,
+    "rolling_10": 19,
+    "rolling_5": 4
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.368938,
+   "mdd_baru": -0.248437,
+   "cagr_lama": 0.55578,
+   "mdd_lama": -0.247999,
+   "cagr_asal": -0.123386,
+   "mdd_asal": -0.371645,
+   "ubah": {
+    "ewm_span_21": [
+     39,
+     32
+    ],
+    "rma_atr_14": [
+     16,
+     23
+    ],
+    "rma_atr_kali_2": [
+     1.226811,
+     1.442319
+    ],
+    "rolling_5": [
+     4,
+     8
+    ],
+    "rolling_50": [
+     82,
+     80
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.55578,
+   "mdd_rujuk": -0.247999,
+   "rujuk": "k13",
+   "delta_cagr": -0.18684200000000006
+  },
+  {
+   "kaedah": "M55",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_4": 6,
+    "rolling_3": 4,
+    "shift_10": 10
+   },
+   "param_lama": {
+    "rolling_4": 7,
+    "rolling_3": 6,
+    "shift_10": 7
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.175281,
+   "mdd_baru": -0.246358,
+   "cagr_lama": 0.279092,
+   "mdd_lama": -0.242593,
+   "cagr_asal": 0.066607,
+   "mdd_asal": -0.315247,
+   "ubah": {
+    "rolling_3": [
+     6,
+     4
+    ],
+    "rolling_4": [
+     7,
+     6
+    ],
+    "shift_10": [
+     7,
+     10
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.279092,
+   "mdd_rujuk": -0.242593,
+   "rujuk": "k13",
+   "delta_cagr": -0.10381100000000001
+  },
+  {
+   "kaedah": "M56",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "open_kali_0_8": 0.667735,
+    "shift_21": 23
+   },
+   "param_lama": {
+    "open_kali_0_8": 0.806419,
+    "shift_21": 29
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.05808,
+   "mdd_baru": -0.282679,
+   "cagr_lama": 0.09165,
+   "mdd_lama": -0.250157,
+   "cagr_asal": 0.027961,
+   "mdd_asal": -0.252706,
+   "ubah": {
+    "open_kali_0_8": [
+     0.806419,
+     0.667735
+    ],
+    "shift_21": [
+     29,
+     23
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.09165,
+   "mdd_rujuk": -0.250157,
+   "rujuk": "k13",
+   "delta_cagr": -0.033569999999999996
+  },
+  {
+   "kaedah": "M57",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_50": 81,
+    "c_ambang_0_15": 0.134371,
+    "rolling_10": 13,
+    "rolling_63": 55,
+    "aliran_lag_2": 3,
+    "shift_63": 61
+   },
+   "param_lama": {
+    "rolling_50": 71,
+    "c_ambang_0_15": 0.196247,
+    "rolling_10": 15,
+    "rolling_63": 57,
+    "aliran_lag_2": 3,
+    "shift_63": 64
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.408201,
+   "mdd_baru": -0.278358,
+   "cagr_lama": 0.355924,
+   "mdd_lama": -0.275203,
+   "cagr_asal": 0.107951,
+   "mdd_asal": -0.422479,
+   "ubah": {
+    "c_ambang_0_15": [
+     0.196247,
+     0.134371
+    ],
+    "rolling_10": [
+     15,
+     13
+    ],
+    "rolling_50": [
+     71,
+     81
+    ],
+    "rolling_63": [
+     57,
+     55
+    ],
+    "shift_63": [
+     64,
+     61
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.355924,
+   "mdd_rujuk": -0.275203,
+   "rujuk": "k13",
+   "delta_cagr": 0.05227699999999996
+  },
+  {
+   "kaedah": "M59",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "r_ambang_40": 44,
+    "rma_atr_kali_3": 4.2699,
+    "rma_atr_14": 16,
+    "rsi_14": 16,
+    "lb": 41,
+    "bawah": 57
+   },
+   "param_lama": {
+    "r_ambang_40": 51,
+    "rma_atr_kali_3": 2.14918,
+    "rma_atr_14": 13,
+    "rsi_14": 21,
+    "lb": 123,
+    "bawah": 36
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.253992,
+   "mdd_baru": -0.186183,
+   "cagr_lama": 0.242322,
+   "mdd_lama": -0.281035,
+   "cagr_asal": 0.04667,
+   "mdd_asal": -0.407342,
+   "ubah": {
+    "bawah": [
+     36,
+     57
+    ],
+    "lb": [
+     123,
+     41
+    ],
+    "r_ambang_40": [
+     51,
+     44
+    ],
+    "rma_atr_14": [
+     13,
+     16
+    ],
+    "rma_atr_kali_3": [
+     2.14918,
+     4.2699
+    ],
+    "rsi_14": [
+     21,
+     16
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.242322,
+   "mdd_rujuk": -0.281035,
+   "rujuk": "k13",
+   "delta_cagr": 0.011669999999999986
+  },
+  {
+   "kaedah": "M64",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "c_ambang_0_2": 0.16303,
+    "concat_tambah_0_1": 0.142797,
+    "sah": 15,
+    "piv_kali_0_92": 0.570719,
+    "rolling_50": 94
+   },
+   "param_lama": {
+    "c_ambang_0_2": 0.170264,
+    "concat_tambah_0_1": 0.095992,
+    "sah": 11,
+    "piv_kali_0_92": 0.563784,
+    "rolling_50": 94
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.289614,
+   "mdd_baru": -0.216115,
+   "cagr_lama": 0.468275,
+   "mdd_lama": -0.114006,
+   "cagr_asal": 0.047729,
+   "mdd_asal": -0.231623,
+   "ubah": {
+    "c_ambang_0_2": [
+     0.170264,
+     0.16303
+    ],
+    "concat_tambah_0_1": [
+     0.095992,
+     0.142797
+    ],
+    "piv_kali_0_92": [
+     0.563784,
+     0.570719
+    ],
+    "sah": [
+     11,
+     15
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.468275,
+   "mdd_rujuk": -0.114006,
+   "rujuk": "k13",
+   "delta_cagr": -0.17866100000000001
+  },
+  {
+   "kaedah": "M66",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_4": 2,
+    "rolling_50": 78,
+    "akhir_999": 575,
+    "s50_kali_1_02": 1.292891,
+    "shift_10": 17
+   },
+   "param_lama": {
+    "rolling_4": 3,
+    "rolling_50": 76,
+    "akhir_999": 1445,
+    "s50_kali_1_02": 1.251394,
+    "shift_10": 18
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.426748,
+   "mdd_baru": -0.24136,
+   "cagr_lama": 0.369521,
+   "mdd_lama": -0.169541,
+   "cagr_asal": -0.077436,
+   "mdd_asal": -0.446913,
+   "ubah": {
+    "akhir_999": [
+     1445,
+     575
+    ],
+    "rolling_4": [
+     3,
+     2
+    ],
+    "rolling_50": [
+     76,
+     78
+    ],
+    "s50_kali_1_02": [
+     1.251394,
+     1.292891
+    ],
+    "shift_10": [
+     18,
+     17
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.369521,
+   "mdd_rujuk": -0.169541,
+   "rujuk": "k13",
+   "delta_cagr": 0.05722700000000003
+  },
+  {
+   "kaedah": "M67",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rma_atr_14": 16,
+    "a_kali_2": 2.080253,
+    "ewm_span_50": 86,
+    "b_ambang_3": 3,
+    "rolling_200": 396,
+    "ewm_span_20": 32
+   },
+   "param_lama": {
+    "rma_atr_14": 15,
+    "a_kali_2": 2.033928,
+    "ewm_span_50": 48,
+    "b_ambang_3": 3,
+    "rolling_200": 292,
+    "ewm_span_20": 32
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.060906,
+   "mdd_baru": -0.271607,
+   "cagr_lama": 0.181302,
+   "mdd_lama": -0.192707,
+   "cagr_asal": -0.005979,
+   "mdd_asal": -0.325979,
+   "ubah": {
+    "a_kali_2": [
+     2.033928,
+     2.080253
+    ],
+    "ewm_span_50": [
+     48,
+     86
+    ],
+    "rma_atr_14": [
+     15,
+     16
+    ],
+    "rolling_200": [
+     292,
+     396
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.181302,
+   "mdd_rujuk": -0.192707,
+   "rujuk": "k13",
+   "delta_cagr": -0.12039599999999999
+  },
+  {
+   "kaedah": "M68",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "n": 17,
+    "rolling_50": 99,
+    "pangsi_ambang_0_12": 0.130367,
+    "pangsi_ambang_0_2": 0.125205,
+    "ewm_span_10": 15,
+    "ewm_span_20": 38
+   },
+   "param_lama": {
+    "n": 11,
+    "rolling_50": 94,
+    "pangsi_ambang_0_12": 0.135926,
+    "pangsi_ambang_0_2": 0.266903,
+    "ewm_span_10": 19,
+    "ewm_span_20": 25
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.251224,
+   "mdd_baru": -0.127688,
+   "cagr_lama": 0.284589,
+   "mdd_lama": -0.276878,
+   "cagr_asal": 0.104523,
+   "mdd_asal": -0.252773,
+   "ubah": {
+    "ewm_span_10": [
+     19,
+     15
+    ],
+    "ewm_span_20": [
+     25,
+     38
+    ],
+    "n": [
+     11,
+     17
+    ],
+    "pangsi_ambang_0_12": [
+     0.135926,
+     0.130367
+    ],
+    "pangsi_ambang_0_2": [
+     0.266903,
+     0.125205
+    ],
+    "rolling_50": [
+     94,
+     99
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.284589,
+   "mdd_rujuk": -0.276878,
+   "rujuk": "k13",
+   "delta_cagr": -0.03336499999999998
+  },
+  {
+   "kaedah": "M70",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": false,
+   "param_baru": {
+    "rolling_50": 32,
+    "rolling_200": 392,
+    "ewm_span_10": 12,
+    "ewm_span_21": 18
+   },
+   "param_lama": {
+    "rolling_50": 81,
+    "rolling_200": 400,
+    "ewm_span_10": 9,
+    "ewm_span_21": 12
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": -0.023396,
+   "mdd_baru": -0.307254,
+   "cagr_lama": 0.16964,
+   "mdd_lama": -0.33363,
+   "cagr_asal": -0.202095,
+   "mdd_asal": -0.58157,
+   "ubah": {
+    "ewm_span_10": [
+     9,
+     12
+    ],
+    "ewm_span_21": [
+     12,
+     18
+    ],
+    "rolling_200": [
+     400,
+     392
+    ],
+    "rolling_50": [
+     81,
+     32
+    ]
+   },
+   "tindakan": "KEKAL (tiada calon lulus)",
+   "cagr_rujuk": 0.16964,
+   "mdd_rujuk": -0.33363,
+   "rujuk": "k13",
+   "delta_cagr": -0.193036
+  },
+  {
+   "kaedah": "M73",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "adx_5": 9,
+    "adx_ambang_40": 50,
+    "rolling_5": 5
+   },
+   "param_lama": {
+    "adx_5": 9,
+    "adx_ambang_40": 57,
+    "rolling_5": 4
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.124517,
+   "mdd_baru": -0.195163,
+   "cagr_lama": 0.173049,
+   "mdd_lama": -0.167716,
+   "cagr_asal": 0.01466,
+   "mdd_asal": -0.491947,
+   "ubah": {
+    "adx_ambang_40": [
+     57,
+     50
+    ],
+    "rolling_5": [
+     4,
+     5
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.173049,
+   "mdd_rujuk": -0.167716,
+   "rujuk": "k13",
+   "delta_cagr": -0.048532000000000006
+  },
+  {
+   "kaedah": "M74",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_50": 26,
+    "rma_atr_kali_1_5": 1.468136,
+    "rma_atr_14": 9,
+    "rolling_150": 274,
+    "rolling_200": 373,
+    "l252_kali_1_3": 1.169122
+   },
+   "param_lama": {
+    "rolling_50": 28,
+    "rma_atr_kali_1_5": 1.832481,
+    "rma_atr_14": 24,
+    "rolling_150": 162,
+    "rolling_200": 367,
+    "l252_kali_1_3": 0.978137
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.139701,
+   "mdd_baru": -0.261509,
+   "cagr_lama": 0.293248,
+   "mdd_lama": -0.229728,
+   "cagr_asal": 0.050836,
+   "mdd_asal": -0.226932,
+   "ubah": {
+    "l252_kali_1_3": [
+     0.978137,
+     1.169122
+    ],
+    "rma_atr_14": [
+     24,
+     9
+    ],
+    "rma_atr_kali_1_5": [
+     1.832481,
+     1.468136
+    ],
+    "rolling_150": [
+     162,
+     274
+    ],
+    "rolling_200": [
+     367,
+     373
+    ],
+    "rolling_50": [
+     28,
+     26
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.293248,
+   "mdd_rujuk": -0.229728,
+   "rujuk": "k13",
+   "delta_cagr": -0.15354700000000002
+  },
+  {
+   "kaedah": "M76",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_3": 3,
+    "n": 52,
+    "rp_kali_1_05": 1.086075,
+    "rolling_200": 206,
+    "clv_ambang_0_6": 0.87176
+   },
+   "param_lama": {
+    "rolling_3": 2,
+    "n": 60,
+    "rp_kali_1_05": 0.720018,
+    "rolling_200": 193,
+    "clv_ambang_0_6": 0.388535
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.252078,
+   "mdd_baru": -0.251991,
+   "cagr_lama": 0.225899,
+   "mdd_lama": -0.269378,
+   "cagr_asal": -0.036771,
+   "mdd_asal": -0.399147,
+   "ubah": {
+    "clv_ambang_0_6": [
+     0.388535,
+     0.87176
+    ],
+    "n": [
+     60,
+     52
+    ],
+    "rolling_200": [
+     193,
+     206
+    ],
+    "rolling_3": [
+     2,
+     3
+    ],
+    "rp_kali_1_05": [
+     0.720018,
+     1.086075
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.225899,
+   "mdd_rujuk": -0.269378,
+   "rujuk": "k13",
+   "delta_cagr": 0.026179000000000036
+  },
+  {
+   "kaedah": "M77",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_50": 100,
+    "rolling_200": 204,
+    "rolling_20": 12,
+    "rolling_5": 10,
+    "clv_ambang_0_6": 0.584996,
+    "shift_10": 9
+   },
+   "param_lama": {
+    "rolling_50": 99,
+    "rolling_200": 105,
+    "rolling_20": 11,
+    "rolling_5": 7,
+    "clv_ambang_0_6": 0.384223,
+    "shift_10": 17
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.430908,
+   "mdd_baru": -0.226575,
+   "cagr_lama": 0.351381,
+   "mdd_lama": -0.258626,
+   "cagr_asal": 0.037358,
+   "mdd_asal": -0.469449,
+   "ubah": {
+    "clv_ambang_0_6": [
+     0.384223,
+     0.584996
+    ],
+    "rolling_20": [
+     11,
+     12
+    ],
+    "rolling_200": [
+     105,
+     204
+    ],
+    "rolling_5": [
+     7,
+     10
+    ],
+    "rolling_50": [
+     99,
+     100
+    ],
+    "shift_10": [
+     17,
+     9
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.351381,
+   "mdd_rujuk": -0.258626,
+   "rujuk": "k13",
+   "delta_cagr": 0.07952700000000001
+  },
+  {
+   "kaedah": "M78",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "k_atr": 3,
+    "open_kali_0_92": 0.942314,
+    "rolling_21": 25,
+    "dv21_ambang_15000000_0": 10413854.087318,
+    "rolling_19": 20,
+    "r20_ambang_0_3": 0.233716
+   },
+   "param_lama": {
+    "k_atr": 8,
+    "open_kali_0_92": 0.945813,
+    "rolling_21": 20,
+    "dv21_ambang_15000000_0": 18422062.184723,
+    "rolling_19": 12,
+    "r20_ambang_0_3": 0.414571
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.136527,
+   "mdd_baru": -0.268085,
+   "cagr_lama": 0.412848,
+   "mdd_lama": -0.289283,
+   "cagr_asal": 0.017878,
+   "mdd_asal": -0.323726,
+   "ubah": {
+    "dv21_ambang_15000000_0": [
+     18422062.184723,
+     10413854.087318
+    ],
+    "k_atr": [
+     8,
+     3
+    ],
+    "open_kali_0_92": [
+     0.945813,
+     0.942314
+    ],
+    "r20_ambang_0_3": [
+     0.414571,
+     0.233716
+    ],
+    "rolling_19": [
+     12,
+     20
+    ],
+    "rolling_21": [
+     20,
+     25
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.412848,
+   "mdd_rujuk": -0.289283,
+   "rujuk": "k13",
+   "delta_cagr": -0.276321
+  },
+  {
+   "kaedah": "M79",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "a": 0.15
+   },
+   "param_lama": {
+    "a": 0.150674
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.100304,
+   "mdd_baru": -0.282393,
+   "cagr_lama": 0.326019,
+   "mdd_lama": -0.261112,
+   "cagr_asal": 0.100304,
+   "mdd_asal": -0.282393,
+   "ubah": {
+    "a": [
+     0.150674,
+     0.15
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.326019,
+   "mdd_rujuk": -0.261112,
+   "rujuk": "k13",
+   "delta_cagr": -0.225715
+  },
+  {
+   "kaedah": "M80",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rma_atr_kali_3": 4.257186,
+    "rolling_8": 7,
+    "rma_atr_14": 12,
+    "rolling_5": 10,
+    "n_atas_ambang_5": 7,
+    "rolling_10": 11
+   },
+   "param_lama": {
+    "rma_atr_kali_3": 3.870802,
+    "rolling_8": 5,
+    "rma_atr_14": 7,
+    "rolling_5": 10,
+    "n_atas_ambang_5": 8,
+    "rolling_10": 14
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.196191,
+   "mdd_baru": -0.242235,
+   "cagr_lama": 0.239281,
+   "mdd_lama": -0.199755,
+   "cagr_asal": 0.097395,
+   "mdd_asal": -0.38831,
+   "ubah": {
+    "n_atas_ambang_5": [
+     8,
+     7
+    ],
+    "rma_atr_14": [
+     7,
+     12
+    ],
+    "rma_atr_kali_3": [
+     3.870802,
+     4.257186
+    ],
+    "rolling_10": [
+     14,
+     11
+    ],
+    "rolling_8": [
+     5,
+     7
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.239281,
+   "mdd_rujuk": -0.199755,
+   "rujuk": "k13",
+   "delta_cagr": -0.04308999999999999
+  },
+  {
+   "kaedah": "M81",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "a20_kali_3": 3.545485,
+    "tt_kali_0_75": 0.851807,
+    "rma_atr_20": 25,
+    "close_ambang_5": 7,
+    "nilai20_ambang_50000000": 34828047,
+    "rolling_25": 39
+   },
+   "param_lama": {
+    "a20_kali_3": 4.364525,
+    "tt_kali_0_75": 0.926367,
+    "rma_atr_20": 13,
+    "close_ambang_5": 6,
+    "nilai20_ambang_50000000": 74880127,
+    "rolling_25": 31
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.487779,
+   "mdd_baru": -0.289759,
+   "cagr_lama": 0.534565,
+   "mdd_lama": -0.281959,
+   "cagr_asal": 0.110677,
+   "mdd_asal": -0.501194,
+   "ubah": {
+    "a20_kali_3": [
+     4.364525,
+     3.545485
+    ],
+    "close_ambang_5": [
+     6,
+     7
+    ],
+    "nilai20_ambang_50000000": [
+     74880127,
+     34828047
+    ],
+    "rma_atr_20": [
+     13,
+     25
+    ],
+    "rolling_25": [
+     31,
+     39
+    ],
+    "tt_kali_0_75": [
+     0.926367,
+     0.851807
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.534565,
+   "mdd_rujuk": -0.281959,
+   "rujuk": "k13",
+   "delta_cagr": -0.04678599999999994
+  },
+  {
+   "kaedah": "M82",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "e_kali_1_1": 1.479559,
+    "sma20_ambang_5000000": 4829221,
+    "sma20_ambang_10": 5,
+    "rolling_250": 228,
+    "rolling_20": 39,
+    "sd250_ambang_20": 24
+   },
+   "param_lama": {
+    "e_kali_1_1": 1.64025,
+    "sma20_ambang_5000000": 6473943,
+    "sma20_ambang_10": 11,
+    "rolling_250": 153,
+    "rolling_20": 38,
+    "sd250_ambang_20": 24
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.386677,
+   "mdd_baru": -0.258318,
+   "cagr_lama": 0.371318,
+   "mdd_lama": -0.293164,
+   "cagr_asal": 0.086585,
+   "mdd_asal": -0.323209,
+   "ubah": {
+    "e_kali_1_1": [
+     1.64025,
+     1.479559
+    ],
+    "rolling_20": [
+     38,
+     39
+    ],
+    "rolling_250": [
+     153,
+     228
+    ],
+    "sma20_ambang_10": [
+     11,
+     5
+    ],
+    "sma20_ambang_5000000": [
+     6473943,
+     4829221
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.371318,
+   "mdd_rujuk": -0.293164,
+   "rujuk": "k13",
+   "delta_cagr": 0.015359000000000012
+  },
+  {
+   "kaedah": "M84",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": false,
+   "param_baru": {
+    "rma_atr_kali_3": 1.547089,
+    "rma_atr_14": 28,
+    "rolling_21": 11,
+    "rolling_200": 117,
+    "close_ambang_5": 3,
+    "rolling_50": 40
+   },
+   "param_lama": {
+    "rma_atr_kali_3": 1.677201,
+    "rma_atr_14": 27,
+    "rolling_21": 10,
+    "rolling_200": 166,
+    "close_ambang_5": 5,
+    "rolling_50": 39
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.122573,
+   "mdd_baru": -0.320145,
+   "cagr_lama": 0.301687,
+   "mdd_lama": -0.349156,
+   "cagr_asal": -0.085104,
+   "mdd_asal": -0.408145,
+   "ubah": {
+    "close_ambang_5": [
+     5,
+     3
+    ],
+    "rma_atr_14": [
+     27,
+     28
+    ],
+    "rma_atr_kali_3": [
+     1.677201,
+     1.547089
+    ],
+    "rolling_200": [
+     166,
+     117
+    ],
+    "rolling_21": [
+     10,
+     11
+    ],
+    "rolling_50": [
+     39,
+     40
+    ]
+   },
+   "tindakan": "KEKAL (tiada calon lulus)",
+   "cagr_rujuk": 0.301687,
+   "mdd_rujuk": -0.349156,
+   "rujuk": "k13",
+   "delta_cagr": -0.179114
+  },
+  {
+   "kaedah": "M87",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "open_kali_0_92": 0.847993,
+    "rolling_50": 85,
+    "p3_tambah_0_1": 0.115318,
+    "p_i_ambang_45_ambang_80": 94,
+    "p_d_ambang_0_1_ambang_0_2": 0.183025,
+    "hr_kali_0_9": 0.883634
+   },
+   "param_lama": {
+    "open_kali_0_92": 0.765863,
+    "rolling_50": 81,
+    "p3_tambah_0_1": 0.115427,
+    "p_i_ambang_45_ambang_80": 62,
+    "p_d_ambang_0_1_ambang_0_2": 0.200918,
+    "hr_kali_0_9": 0.897652
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.335978,
+   "mdd_baru": -0.195399,
+   "cagr_lama": 0.25576,
+   "mdd_lama": -0.255341,
+   "cagr_asal": 0.062493,
+   "mdd_asal": -0.267734,
+   "ubah": {
+    "hr_kali_0_9": [
+     0.897652,
+     0.883634
+    ],
+    "open_kali_0_92": [
+     0.765863,
+     0.847993
+    ],
+    "p3_tambah_0_1": [
+     0.115427,
+     0.115318
+    ],
+    "p_d_ambang_0_1_ambang_0_2": [
+     0.200918,
+     0.183025
+    ],
+    "p_i_ambang_45_ambang_80": [
+     62,
+     94
+    ],
+    "rolling_50": [
+     81,
+     85
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.25576,
+   "mdd_rujuk": -0.255341,
+   "rujuk": "k13",
+   "delta_cagr": 0.08021800000000001
+  },
+  {
+   "kaedah": "M88",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "bm_kali_0_92": 0.91023,
+    "rolling_20": 40,
+    "l1_kali_1_1": 0.923152,
+    "d2_tolak_40": 26,
+    "d2_tolak_5": 6,
+    "l1_kali_0_9": 0.880048
+   },
+   "param_lama": {
+    "bm_kali_0_92": 0.542932,
+    "rolling_20": 33,
+    "l1_kali_1_1": 1.234509,
+    "d2_tolak_40": 76,
+    "d2_tolak_5": 2,
+    "l1_kali_0_9": 0.779022
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.322286,
+   "mdd_baru": -0.264143,
+   "cagr_lama": 0.394389,
+   "mdd_lama": -0.265307,
+   "cagr_asal": 0.151553,
+   "mdd_asal": -0.313756,
+   "ubah": {
+    "bm_kali_0_92": [
+     0.542932,
+     0.91023
+    ],
+    "d2_tolak_40": [
+     76,
+     26
+    ],
+    "d2_tolak_5": [
+     2,
+     6
+    ],
+    "l1_kali_0_9": [
+     0.779022,
+     0.880048
+    ],
+    "l1_kali_1_1": [
+     1.234509,
+     0.923152
+    ],
+    "rolling_20": [
+     33,
+     40
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.394389,
+   "mdd_rujuk": -0.265307,
+   "rujuk": "k13",
+   "delta_cagr": -0.07210299999999997
+  },
+  {
+   "kaedah": "M89",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rma_atr_kali_2": 1.203669,
+    "rma_atr_14": 16,
+    "rolling_14": 17,
+    "rolling_65": 110,
+    "shift_3": 5,
+    "shift_10": 9
+   },
+   "param_lama": {
+    "rma_atr_kali_2": 2.770164,
+    "rma_atr_14": 15,
+    "rolling_14": 12,
+    "rolling_65": 110,
+    "shift_3": 5,
+    "shift_10": 9
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.433706,
+   "mdd_baru": -0.181951,
+   "cagr_lama": 0.581682,
+   "mdd_lama": -0.173328,
+   "cagr_asal": -0.018214,
+   "mdd_asal": -0.368469,
+   "ubah": {
+    "rma_atr_14": [
+     15,
+     16
+    ],
+    "rma_atr_kali_2": [
+     2.770164,
+     1.203669
+    ],
+    "rolling_14": [
+     12,
+     17
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.581682,
+   "mdd_rujuk": -0.173328,
+   "rujuk": "k13",
+   "delta_cagr": -0.14797600000000005
+  },
+  {
+   "kaedah": "M90",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rma_atr_kali_2": 2.869375,
+    "rma_atr_14": 24,
+    "rolling_50": 34,
+    "rolling_10": 9,
+    "roc_kali_4": 4.330283,
+    "roc_kali_3": 2.362075
+   },
+   "param_lama": {
+    "rma_atr_kali_2": 2.242683,
+    "rma_atr_14": 24,
+    "rolling_50": 54,
+    "rolling_10": 15,
+    "roc_kali_4": 2.895619,
+    "roc_kali_3": 4.447727
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.330856,
+   "mdd_baru": -0.213395,
+   "cagr_lama": 0.294232,
+   "mdd_lama": -0.25372,
+   "cagr_asal": -0.203149,
+   "mdd_asal": -0.496736,
+   "ubah": {
+    "rma_atr_kali_2": [
+     2.242683,
+     2.869375
+    ],
+    "roc_kali_3": [
+     4.447727,
+     2.362075
+    ],
+    "roc_kali_4": [
+     2.895619,
+     4.330283
+    ],
+    "rolling_10": [
+     15,
+     9
+    ],
+    "rolling_50": [
+     54,
+     34
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.294232,
+   "mdd_rujuk": -0.25372,
+   "rujuk": "k13",
+   "delta_cagr": 0.03662399999999999
+  },
+  {
+   "kaedah": "M91",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "s14_ambang_50": 30,
+    "rolling_10": 15,
+    "where_a1_50_0": 28.425227,
+    "rolling_3": 3,
+    "sto_14": 24,
+    "s14_ambang_80": 77
+   },
+   "param_lama": {
+    "s14_ambang_50": 32,
+    "rolling_10": 13,
+    "where_a1_50_0": 70.113273,
+    "rolling_3": 5,
+    "sto_14": 24,
+    "s14_ambang_80": 65
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.646418,
+   "mdd_baru": -0.203446,
+   "cagr_lama": 0.416107,
+   "mdd_lama": -0.197596,
+   "cagr_asal": 0.20357,
+   "mdd_asal": -0.291352,
+   "ubah": {
+    "rolling_10": [
+     13,
+     15
+    ],
+    "rolling_3": [
+     5,
+     3
+    ],
+    "s14_ambang_50": [
+     32,
+     30
+    ],
+    "s14_ambang_80": [
+     65,
+     77
+    ],
+    "where_a1_50_0": [
+     70.113273,
+     28.425227
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.416107,
+   "mdd_rujuk": -0.197596,
+   "rujuk": "k13",
+   "delta_cagr": 0.23031100000000004
+  },
+  {
+   "kaedah": "M92",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rma_atr_kali_2": 2.311408,
+    "rma_atr_14": 22,
+    "cci_50": 74
+   },
+   "param_lama": {
+    "rma_atr_kali_2": 2.021946,
+    "rma_atr_14": 17,
+    "cci_50": 98
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.235681,
+   "mdd_baru": -0.295967,
+   "cagr_lama": 0.049122,
+   "mdd_lama": -0.280556,
+   "cagr_asal": -0.180485,
+   "mdd_asal": -0.455277,
+   "ubah": {
+    "cci_50": [
+     98,
+     74
+    ],
+    "rma_atr_14": [
+     17,
+     22
+    ],
+    "rma_atr_kali_2": [
+     2.021946,
+     2.311408
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.049122,
+   "mdd_rujuk": -0.280556,
+   "rujuk": "k13",
+   "delta_cagr": 0.186559
+  },
+  {
+   "kaedah": "M93",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "psar_step_0_02": 0.028131,
+    "psar_mx_0_2": 0.291939,
+    "pb_ambang_0_2": 0.117724,
+    "mfi_ambang_20": 18,
+    "rolling_20": 32,
+    "sd_kali_2": 2.41161
+   },
+   "param_lama": {
+    "psar_step_0_02": 0.02641,
+    "psar_mx_0_2": 0.168382,
+    "pb_ambang_0_2": 0.200591,
+    "mfi_ambang_20": 25,
+    "rolling_20": 33,
+    "sd_kali_2": 1.292384
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.337015,
+   "mdd_baru": -0.291776,
+   "cagr_lama": 0.326332,
+   "mdd_lama": -0.292036,
+   "cagr_asal": -0.106198,
+   "mdd_asal": -0.433582,
+   "ubah": {
+    "mfi_ambang_20": [
+     25,
+     18
+    ],
+    "pb_ambang_0_2": [
+     0.200591,
+     0.117724
+    ],
+    "psar_mx_0_2": [
+     0.168382,
+     0.291939
+    ],
+    "psar_step_0_02": [
+     0.02641,
+     0.028131
+    ],
+    "rolling_20": [
+     33,
+     32
+    ],
+    "sd_kali_2": [
+     1.292384,
+     2.41161
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.326332,
+   "mdd_rujuk": -0.292036,
+   "rujuk": "k13",
+   "delta_cagr": 0.010682999999999998
+  },
+  {
+   "kaedah": "M94",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": false,
+   "param_baru": {
+    "rank_ambang_0_8": 0.835261,
+    "shift_21": 21
+   },
+   "param_lama": {
+    "rank_ambang_0_8": 0.595266,
+    "shift_21": 38
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.34774,
+   "mdd_baru": -0.439084,
+   "cagr_lama": 0.770178,
+   "mdd_lama": -0.355478,
+   "cagr_asal": 0.298655,
+   "mdd_asal": -0.45235,
+   "ubah": {
+    "rank_ambang_0_8": [
+     0.595266,
+     0.835261
+    ],
+    "shift_21": [
+     38,
+     21
+    ]
+   },
+   "tindakan": "KEKAL (tiada calon lulus)",
+   "cagr_rujuk": 0.770178,
+   "mdd_rujuk": -0.355478,
+   "rujuk": "k13",
+   "delta_cagr": -0.42243800000000004
+  },
+  {
+   "kaedah": "M95",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rma_atr_kali_2": 2.545499,
+    "rma_atr_14": 7,
+    "rolling_50": 87,
+    "hshp_ambang_21": 25,
+    "pth_ambang_0_85": 0.700647,
+    "rolling_20": 13
+   },
+   "param_lama": {
+    "rma_atr_kali_2": 2.803108,
+    "rma_atr_14": 7,
+    "rolling_50": 96,
+    "hshp_ambang_21": 30,
+    "pth_ambang_0_85": 0.93047,
+    "rolling_20": 19
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.051087,
+   "mdd_baru": -0.252664,
+   "cagr_lama": 0.194957,
+   "mdd_lama": -0.264482,
+   "cagr_asal": 0.006609,
+   "mdd_asal": -0.288079,
+   "ubah": {
+    "hshp_ambang_21": [
+     30,
+     25
+    ],
+    "pth_ambang_0_85": [
+     0.93047,
+     0.700647
+    ],
+    "rma_atr_kali_2": [
+     2.803108,
+     2.545499
+    ],
+    "rolling_20": [
+     19,
+     13
+    ],
+    "rolling_50": [
+     96,
+     87
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.194957,
+   "mdd_rujuk": -0.264482,
+   "rujuk": "k13",
+   "delta_cagr": -0.14387
+  },
+  {
+   "kaedah": "M96",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "atr_kali_3": 2.493538,
+    "atr_14": 26,
+    "s_bahagi_3": 4.093594,
+    "c_ambang_0_05": 0.033325,
+    "c_kali_0_75": 0.854186,
+    "rolling_200": 152
+   },
+   "param_lama": {
+    "atr_kali_3": 2.385167,
+    "atr_14": 27,
+    "s_bahagi_3": 4.199316,
+    "c_ambang_0_05": 0.033499,
+    "c_kali_0_75": 0.927681,
+    "rolling_200": 229
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.105513,
+   "mdd_baru": -0.28444,
+   "cagr_lama": 0.242933,
+   "mdd_lama": -0.186812,
+   "cagr_asal": 0.125122,
+   "mdd_asal": -0.365614,
+   "ubah": {
+    "atr_14": [
+     27,
+     26
+    ],
+    "atr_kali_3": [
+     2.385167,
+     2.493538
+    ],
+    "c_ambang_0_05": [
+     0.033499,
+     0.033325
+    ],
+    "c_kali_0_75": [
+     0.927681,
+     0.854186
+    ],
+    "rolling_200": [
+     229,
+     152
+    ],
+    "s_bahagi_3": [
+     4.199316,
+     4.093594
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.242933,
+   "mdd_rujuk": -0.186812,
+   "rujuk": "k13",
+   "delta_cagr": -0.13742000000000001
+  },
+  {
+   "kaedah": "M99",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "h_ambang_3": 4,
+    "n_balik": 2,
+    "rolling_200": 242
+   },
+   "param_lama": {
+    "h_ambang_3": 4,
+    "n_balik": 2,
+    "rolling_200": 253
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.455002,
+   "mdd_baru": -0.24064,
+   "cagr_lama": 0.519575,
+   "mdd_lama": -0.221898,
+   "cagr_asal": 0.011849,
+   "mdd_asal": -0.401555,
+   "ubah": {
+    "rolling_200": [
+     253,
+     242
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.519575,
+   "mdd_rujuk": -0.221898,
+   "rujuk": "k13",
+   "delta_cagr": -0.06457299999999999
+  },
+  {
+   "kaedah": "M100",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "w": 71,
+    "np_ambang_2": 1,
+    "b_kali_1_03": 0.796302,
+    "p_w_tambah_63": 106,
+    "np_ambang_5": 2,
+    "np_ambang_3": 4
+   },
+   "param_lama": {
+    "w": 55,
+    "np_ambang_2": 3,
+    "b_kali_1_03": 1.019342,
+    "p_w_tambah_63": 120,
+    "np_ambang_5": 4,
+    "np_ambang_3": 3
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.147777,
+   "mdd_baru": -0.22729,
+   "cagr_lama": 0.245998,
+   "mdd_lama": -0.106143,
+   "cagr_asal": 0.080212,
+   "mdd_asal": -0.240276,
+   "ubah": {
+    "b_kali_1_03": [
+     1.019342,
+     0.796302
+    ],
+    "np_ambang_2": [
+     3,
+     1
+    ],
+    "np_ambang_3": [
+     3,
+     4
+    ],
+    "np_ambang_5": [
+     4,
+     2
+    ],
+    "p_w_tambah_63": [
+     120,
+     106
+    ],
+    "w": [
+     55,
+     71
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.245998,
+   "mdd_rujuk": -0.106143,
+   "rujuk": "k13",
+   "delta_cagr": -0.098221
+  },
+  {
+   "kaedah": "M101",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "lc_kali_0_99": 0.96959,
+    "rolling_50": 87
+   },
+   "param_lama": {
+    "lc_kali_0_99": 0.982529,
+    "rolling_50": 52
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.28975,
+   "mdd_baru": -0.221504,
+   "cagr_lama": 0.356987,
+   "mdd_lama": -0.285512,
+   "cagr_asal": 0.252672,
+   "mdd_asal": -0.2131,
+   "ubah": {
+    "lc_kali_0_99": [
+     0.982529,
+     0.96959
+    ],
+    "rolling_50": [
+     52,
+     87
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.356987,
+   "mdd_rujuk": -0.285512,
+   "rujuk": "k13",
+   "delta_cagr": -0.06723699999999999
+  },
+  {
+   "kaedah": "M102",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rolling_50": 88,
+    "rolling_3": 6,
+    "rolling_7": 4,
+    "rolling_65": 64,
+    "r_ambang_0_02": 0.011174,
+    "ti65_ambang_1_05": 1.501382
+   },
+   "param_lama": {
+    "rolling_50": 95,
+    "rolling_3": 2,
+    "rolling_7": 5,
+    "rolling_65": 129,
+    "r_ambang_0_02": 0.01134,
+    "ti65_ambang_1_05": 1.357067
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.208234,
+   "mdd_baru": -0.284755,
+   "cagr_lama": 0.255612,
+   "mdd_lama": -0.316123,
+   "cagr_asal": 0.069949,
+   "mdd_asal": -0.357722,
+   "ubah": {
+    "r_ambang_0_02": [
+     0.01134,
+     0.011174
+    ],
+    "rolling_3": [
+     2,
+     6
+    ],
+    "rolling_50": [
+     95,
+     88
+    ],
+    "rolling_65": [
+     129,
+     64
+    ],
+    "rolling_7": [
+     5,
+     4
+    ],
+    "ti65_ambang_1_05": [
+     1.357067,
+     1.501382
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.255612,
+   "mdd_rujuk": -0.316123,
+   "rujuk": "k13",
+   "delta_cagr": -0.047378
+  },
+  {
+   "kaedah": "M104",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rr_kali_0_99": 0.834856,
+    "close_kali_0_88": 0.69854,
+    "rolling_50": 30,
+    "l_max": 18,
+    "tiang_min": 0.290565,
+    "l_min": 9
+   },
+   "param_lama": {
+    "rr_kali_0_99": 0.618013,
+    "close_kali_0_88": 0.728601,
+    "rolling_50": 25,
+    "l_max": 16,
+    "tiang_min": 0.277128,
+    "l_min": 10
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.357445,
+   "mdd_baru": -0.216322,
+   "cagr_lama": 0.394392,
+   "mdd_lama": -0.179804,
+   "cagr_asal": 0.028784,
+   "mdd_asal": -0.225444,
+   "ubah": {
+    "close_kali_0_88": [
+     0.728601,
+     0.69854
+    ],
+    "l_max": [
+     16,
+     18
+    ],
+    "l_min": [
+     10,
+     9
+    ],
+    "rolling_50": [
+     25,
+     30
+    ],
+    "rr_kali_0_99": [
+     0.618013,
+     0.834856
+    ],
+    "tiang_min": [
+     0.277128,
+     0.290565
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.394392,
+   "mdd_rujuk": -0.179804,
+   "rujuk": "k13",
+   "delta_cagr": -0.03694700000000001
+  },
+  {
+   "kaedah": "M105",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "n": 6,
+    "m": 4.392008,
+    "close_kali_0_88": 0.526066
+   },
+   "param_lama": {
+    "n": 16,
+    "m": 3.320169,
+    "close_kali_0_88": 0.562964
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.266274,
+   "mdd_baru": -0.234914,
+   "cagr_lama": 0.271948,
+   "mdd_lama": -0.255198,
+   "cagr_asal": 0.001778,
+   "mdd_asal": -0.368573,
+   "ubah": {
+    "close_kali_0_88": [
+     0.562964,
+     0.526066
+    ],
+    "m": [
+     3.320169,
+     4.392008
+    ],
+    "n": [
+     16,
+     6
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.271948,
+   "mdd_rujuk": -0.255198,
+   "rujuk": "k13",
+   "delta_cagr": -0.005674000000000012
+  },
+  {
+   "kaedah": "M106",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "dmi_14": 16,
+    "a14_kali_2": 1.906852,
+    "adx_kali_13": 18.010304,
+    "adx_ambang_25": 32
+   },
+   "param_lama": {
+    "dmi_14": 8,
+    "a14_kali_2": 2.733631,
+    "adx_kali_13": 10.780659,
+    "adx_ambang_25": 17
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.106077,
+   "mdd_baru": -0.275245,
+   "cagr_lama": 0.032857,
+   "mdd_lama": -0.05641,
+   "cagr_asal": -0.038024,
+   "mdd_asal": -0.335746,
+   "ubah": {
+    "a14_kali_2": [
+     2.733631,
+     1.906852
+    ],
+    "adx_ambang_25": [
+     17,
+     32
+    ],
+    "adx_kali_13": [
+     10.780659,
+     18.010304
+    ],
+    "dmi_14": [
+     8,
+     16
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.032857,
+   "mdd_rujuk": -0.05641,
+   "rujuk": "k13",
+   "delta_cagr": 0.07322000000000001
+  },
+  {
+   "kaedah": "M107",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "rma_atr_kali_3": 4.391859,
+    "rma_atr_14": 18,
+    "rolling_200": 171,
+    "rolling_50": 95
+   },
+   "param_lama": {
+    "rma_atr_kali_3": 3.902721,
+    "rma_atr_14": 13,
+    "rolling_200": 164,
+    "rolling_50": 93
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.313192,
+   "mdd_baru": -0.174331,
+   "cagr_lama": 0.372227,
+   "mdd_lama": -0.22587,
+   "cagr_asal": -0.086139,
+   "mdd_asal": -0.363566,
+   "ubah": {
+    "rma_atr_14": [
+     13,
+     18
+    ],
+    "rma_atr_kali_3": [
+     3.902721,
+     4.391859
+    ],
+    "rolling_200": [
+     164,
+     171
+    ],
+    "rolling_50": [
+     93,
+     95
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.372227,
+   "mdd_rujuk": -0.22587,
+   "rujuk": "k13",
+   "delta_cagr": -0.05903499999999995
+  },
+  {
+   "kaedah": "M111",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "close_kali_0_88": 0.796525,
+    "m": 3.830318,
+    "n": 6,
+    "sistem_mula_199": 108,
+    "rolling_50": 87
+   },
+   "param_lama": {
+    "close_kali_0_88": 0.527171,
+    "m": 4.388951,
+    "n": 9,
+    "sistem_mula_199": 161,
+    "rolling_50": 55
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.34621,
+   "mdd_baru": -0.283903,
+   "cagr_lama": 0.239011,
+   "mdd_lama": -0.242256,
+   "cagr_asal": 0.07259,
+   "mdd_asal": -0.248431,
+   "ubah": {
+    "close_kali_0_88": [
+     0.527171,
+     0.796525
+    ],
+    "m": [
+     4.388951,
+     3.830318
+    ],
+    "n": [
+     9,
+     6
+    ],
+    "rolling_50": [
+     55,
+     87
+    ],
+    "sistem_mula_199": [
+     161,
+     108
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.239011,
+   "mdd_rujuk": -0.242256,
+   "rujuk": "k13",
+   "delta_cagr": 0.10719900000000002
+  },
+  {
+   "kaedah": "M115",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "tmax": 34,
+    "had_henti": 0.869451,
+    "ema_20": 36,
+    "between_3": 4,
+    "between_a1_5": 8,
+    "sma_10": 19
+   },
+   "param_lama": {
+    "tmax": 37,
+    "had_henti": 0.773681,
+    "ema_20": 31,
+    "between_3": 4,
+    "between_a1_5": 9,
+    "sma_10": 19
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.139527,
+   "mdd_baru": -0.087213,
+   "cagr_lama": 0.180908,
+   "mdd_lama": -0.187109,
+   "cagr_asal": -0.083795,
+   "mdd_asal": -0.293821,
+   "ubah": {
+    "between_a1_5": [
+     9,
+     8
+    ],
+    "ema_20": [
+     31,
+     36
+    ],
+    "had_henti": [
+     0.773681,
+     0.869451
+    ],
+    "tmax": [
+     37,
+     34
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.180908,
+   "mdd_rujuk": -0.187109,
+   "rujuk": "k13",
+   "delta_cagr": -0.041381
+  },
+  {
+   "kaedah": "M116",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "tmax": 20,
+    "henti_pct": 8.120931,
+    "had_henti": 0.902933,
+    "ema_20": 36,
+    "shift_2": 3
+   },
+   "param_lama": {
+    "tmax": 18,
+    "henti_pct": 12.204481,
+    "had_henti": 0.865819,
+    "ema_20": 26,
+    "shift_2": 3
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.086125,
+   "mdd_baru": -0.296034,
+   "cagr_lama": 0.260149,
+   "mdd_lama": -0.237603,
+   "cagr_asal": -0.070735,
+   "mdd_asal": -0.438772,
+   "ubah": {
+    "ema_20": [
+     26,
+     36
+    ],
+    "had_henti": [
+     0.865819,
+     0.902933
+    ],
+    "henti_pct": [
+     12.204481,
+     8.120931
+    ],
+    "tmax": [
+     18,
+     20
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.260149,
+   "mdd_rujuk": -0.237603,
+   "rujuk": "k13",
+   "delta_cagr": -0.174024
+  },
+  {
+   "kaedah": "M117",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "henti_atr": 4.355247,
+    "had_henti": 0.455544,
+    "c_ambang_0_04": 0.03059,
+    "lp_ambang_2": 3,
+    "p_lp_ambang_2_ambang_7": 10,
+    "rolling_42": 57
+   },
+   "param_lama": {
+    "henti_atr": 3.877341,
+    "had_henti": 0.592355,
+    "c_ambang_0_04": 0.049773,
+    "lp_ambang_2": 3,
+    "p_lp_ambang_2_ambang_7": 6,
+    "rolling_42": 50
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.307864,
+   "mdd_baru": -0.255809,
+   "cagr_lama": 0.486955,
+   "mdd_lama": -0.168607,
+   "cagr_asal": -0.051032,
+   "mdd_asal": -0.331261,
+   "ubah": {
+    "c_ambang_0_04": [
+     0.049773,
+     0.03059
+    ],
+    "had_henti": [
+     0.592355,
+     0.455544
+    ],
+    "henti_atr": [
+     3.877341,
+     4.355247
+    ],
+    "p_lp_ambang_2_ambang_7": [
+     6,
+     10
+    ],
+    "rolling_42": [
+     50,
+     57
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.486955,
+   "mdd_rujuk": -0.168607,
+   "rujuk": "k13",
+   "delta_cagr": -0.179091
+  },
+  {
+   "kaedah": "M118",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "henti_low": 9,
+    "keluar_sma": 81,
+    "had_henti": 0.869735,
+    "sma_50": 54,
+    "rolling_9": 12
+   },
+   "param_lama": {
+    "henti_low": 10,
+    "keluar_sma": 96,
+    "had_henti": 0.667113,
+    "sma_50": 52,
+    "rolling_9": 17
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.249674,
+   "mdd_baru": -0.187551,
+   "cagr_lama": 0.341338,
+   "mdd_lama": -0.161355,
+   "cagr_asal": 0.057746,
+   "mdd_asal": -0.269659,
+   "ubah": {
+    "had_henti": [
+     0.667113,
+     0.869735
+    ],
+    "henti_low": [
+     10,
+     9
+    ],
+    "keluar_sma": [
+     96,
+     81
+    ],
+    "rolling_9": [
+     17,
+     12
+    ],
+    "sma_50": [
+     52,
+     54
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.341338,
+   "mdd_rujuk": -0.161355,
+   "rujuk": "k13",
+   "delta_cagr": -0.09166399999999997
+  },
+  {
+   "kaedah": "M119",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "tmax": 51,
+    "keluar_chan": 3.445862,
+    "keluar_chan_tinggi": 21,
+    "keluar_chan_atr": 39,
+    "sma_50": 86,
+    "pos_ambang_0_25": 0.230829
+   },
+   "param_lama": {
+    "tmax": 32,
+    "keluar_chan": 5.543572,
+    "keluar_chan_tinggi": 41,
+    "keluar_chan_atr": 40,
+    "sma_50": 50,
+    "pos_ambang_0_25": 0.349052
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.059044,
+   "mdd_baru": -0.265116,
+   "cagr_lama": 0.269632,
+   "mdd_lama": -0.281021,
+   "cagr_asal": -0.014524,
+   "mdd_asal": -0.384034,
+   "ubah": {
+    "keluar_chan": [
+     5.543572,
+     3.445862
+    ],
+    "keluar_chan_atr": [
+     40,
+     39
+    ],
+    "keluar_chan_tinggi": [
+     41,
+     21
+    ],
+    "pos_ambang_0_25": [
+     0.349052,
+     0.230829
+    ],
+    "sma_50": [
+     50,
+     86
+    ],
+    "tmax": [
+     32,
+     51
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.269632,
+   "mdd_rujuk": -0.281021,
+   "rujuk": "k13",
+   "delta_cagr": -0.210588
+  },
+  {
+   "kaedah": "M120",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "keluar_sma": 94,
+    "had_henti": 0.942816,
+    "c_ambang_30": 43,
+    "rolling_60": 114,
+    "rolling_5": 4
+   },
+   "param_lama": {
+    "keluar_sma": 96,
+    "had_henti": 0.92868,
+    "c_ambang_30": 32,
+    "rolling_60": 41,
+    "rolling_5": 9
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.088932,
+   "mdd_baru": -0.181846,
+   "cagr_lama": 0.189326,
+   "mdd_lama": -0.176911,
+   "cagr_asal": -0.077023,
+   "mdd_asal": -0.380559,
+   "ubah": {
+    "c_ambang_30": [
+     32,
+     43
+    ],
+    "had_henti": [
+     0.92868,
+     0.942816
+    ],
+    "keluar_sma": [
+     96,
+     94
+    ],
+    "rolling_5": [
+     9,
+     4
+    ],
+    "rolling_60": [
+     41,
+     114
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.189326,
+   "mdd_rujuk": -0.176911,
+   "rujuk": "k13",
+   "delta_cagr": -0.100394
+  },
+  {
+   "kaedah": "M121",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "henti_pct": 15.137548,
+    "had_henti": 0.727692,
+    "ema_20": 16,
+    "kira_ambang_2": 2,
+    "pos_ambang_0_75": 0.486703
+   },
+   "param_lama": {
+    "henti_pct": 22.457048,
+    "had_henti": 0.861446,
+    "ema_20": 14,
+    "kira_ambang_2": 2,
+    "pos_ambang_0_75": 0.532098
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.254502,
+   "mdd_baru": -0.288928,
+   "cagr_lama": 0.273135,
+   "mdd_lama": -0.2911,
+   "cagr_asal": 0.094923,
+   "mdd_asal": -0.271039,
+   "ubah": {
+    "ema_20": [
+     14,
+     16
+    ],
+    "had_henti": [
+     0.861446,
+     0.727692
+    ],
+    "henti_pct": [
+     22.457048,
+     15.137548
+    ],
+    "pos_ambang_0_75": [
+     0.532098,
+     0.486703
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.273135,
+   "mdd_rujuk": -0.2911,
+   "rujuk": "k13",
+   "delta_cagr": -0.01863300000000001
+  },
+  {
+   "kaedah": "M122",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "tmax": 46,
+    "henti_low": 5,
+    "had_henti": 0.447386,
+    "macd_hist_a_12": 24,
+    "macd_hist_b_26": 42,
+    "macd_hist_s_9": 13
+   },
+   "param_lama": {
+    "tmax": 53,
+    "henti_low": 4,
+    "had_henti": 0.944606,
+    "macd_hist_a_12": 9,
+    "macd_hist_b_26": 38,
+    "macd_hist_s_9": 11
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.275718,
+   "mdd_baru": -0.199398,
+   "cagr_lama": 0.287412,
+   "mdd_lama": -0.159361,
+   "cagr_asal": -0.006278,
+   "mdd_asal": -0.315298,
+   "ubah": {
+    "had_henti": [
+     0.944606,
+     0.447386
+    ],
+    "henti_low": [
+     4,
+     5
+    ],
+    "macd_hist_a_12": [
+     9,
+     24
+    ],
+    "macd_hist_b_26": [
+     38,
+     42
+    ],
+    "macd_hist_s_9": [
+     11,
+     13
+    ],
+    "tmax": [
+     53,
+     46
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.287412,
+   "mdd_rujuk": -0.159361,
+   "rujuk": "k13",
+   "delta_cagr": -0.011693999999999982
+  },
+  {
+   "kaedah": "M123",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "henti_low": 2,
+    "keluar_sma": 70,
+    "had_henti": 0.445029,
+    "cci_20": 17
+   },
+   "param_lama": {
+    "henti_low": 1,
+    "keluar_sma": 74,
+    "had_henti": 0.796999,
+    "cci_20": 30
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.273933,
+   "mdd_baru": -0.293512,
+   "cagr_lama": 0.215249,
+   "mdd_lama": -0.29003,
+   "cagr_asal": 0.001402,
+   "mdd_asal": -0.410027,
+   "ubah": {
+    "cci_20": [
+     30,
+     17
+    ],
+    "had_henti": [
+     0.796999,
+     0.445029
+    ],
+    "henti_low": [
+     1,
+     2
+    ],
+    "keluar_sma": [
+     74,
+     70
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.215249,
+   "mdd_rujuk": -0.29003,
+   "rujuk": "k13",
+   "delta_cagr": 0.058683999999999986
+  },
+  {
+   "kaedah": "M124",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "henti_atr": 1.055062,
+    "keluar_chan": 4.41171,
+    "keluar_chan_tinggi": 37,
+    "keluar_chan_atr": 20,
+    "stoch_k_39": 47,
+    "stoch_k_d_3": 4
+   },
+   "param_lama": {
+    "henti_atr": 2.042636,
+    "keluar_chan": 3.064422,
+    "keluar_chan_tinggi": 32,
+    "keluar_chan_atr": 35,
+    "stoch_k_39": 50,
+    "stoch_k_d_3": 3
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.168864,
+   "mdd_baru": -0.255322,
+   "cagr_lama": 0.235061,
+   "mdd_lama": -0.268422,
+   "cagr_asal": 0.199876,
+   "mdd_asal": -0.312667,
+   "ubah": {
+    "henti_atr": [
+     2.042636,
+     1.055062
+    ],
+    "keluar_chan": [
+     3.064422,
+     4.41171
+    ],
+    "keluar_chan_atr": [
+     35,
+     20
+    ],
+    "keluar_chan_tinggi": [
+     32,
+     37
+    ],
+    "stoch_k_39": [
+     50,
+     47
+    ],
+    "stoch_k_d_3": [
+     3,
+     4
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.235061,
+   "mdd_rujuk": -0.268422,
+   "rujuk": "k13",
+   "delta_cagr": -0.066197
+  },
+  {
+   "kaedah": "M125",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "henti_atr": 3.081242,
+    "had_henti": 0.744661,
+    "shift_2": 2,
+    "shift_3": 6
+   },
+   "param_lama": {
+    "henti_atr": 3.591868,
+    "had_henti": 0.928357,
+    "shift_2": 2,
+    "shift_3": 6
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.253369,
+   "mdd_baru": -0.230195,
+   "cagr_lama": 0.203836,
+   "mdd_lama": -0.288215,
+   "cagr_asal": -0.106224,
+   "mdd_asal": -0.52792,
+   "ubah": {
+    "had_henti": [
+     0.928357,
+     0.744661
+    ],
+    "henti_atr": [
+     3.591868,
+     3.081242
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.203836,
+   "mdd_rujuk": -0.288215,
+   "rujuk": "k13",
+   "delta_cagr": 0.04953300000000002
+  },
+  {
+   "kaedah": "M126",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "henti_atr": 3.064971,
+    "keluar_sma": 94,
+    "had_henti": 0.689249,
+    "sma_50": 91,
+    "pos_ambang_0_25": 0.132449,
+    "rolling_20": 37
+   },
+   "param_lama": {
+    "henti_atr": 2.900853,
+    "keluar_sma": 84,
+    "had_henti": 0.826438,
+    "sma_50": 86,
+    "pos_ambang_0_25": 0.13473,
+    "rolling_20": 40
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.301503,
+   "mdd_baru": -0.126022,
+   "cagr_lama": 0.327578,
+   "mdd_lama": -0.149733,
+   "cagr_asal": 0.088135,
+   "mdd_asal": -0.231885,
+   "ubah": {
+    "had_henti": [
+     0.826438,
+     0.689249
+    ],
+    "henti_atr": [
+     2.900853,
+     3.064971
+    ],
+    "keluar_sma": [
+     84,
+     94
+    ],
+    "pos_ambang_0_25": [
+     0.13473,
+     0.132449
+    ],
+    "rolling_20": [
+     40,
+     37
+    ],
+    "sma_50": [
+     86,
+     91
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.327578,
+   "mdd_rujuk": -0.149733,
+   "rujuk": "k13",
+   "delta_cagr": -0.02607499999999996
+  },
+  {
+   "kaedah": "M127",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "henti_low": 2,
+    "keluar_chan": 2.238301,
+    "keluar_chan_tinggi": 29,
+    "keluar_chan_atr": 21,
+    "rolling_42": 24,
+    "shift_2": 4
+   },
+   "param_lama": {
+    "henti_low": 2,
+    "keluar_chan": 3.493607,
+    "keluar_chan_tinggi": 25,
+    "keluar_chan_atr": 28,
+    "rolling_42": 32,
+    "shift_2": 3
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.164486,
+   "mdd_baru": -0.19699,
+   "cagr_lama": 0.2864,
+   "mdd_lama": -0.260037,
+   "cagr_asal": 0.062091,
+   "mdd_asal": -0.324917,
+   "ubah": {
+    "keluar_chan": [
+     3.493607,
+     2.238301
+    ],
+    "keluar_chan_atr": [
+     28,
+     21
+    ],
+    "keluar_chan_tinggi": [
+     25,
+     29
+    ],
+    "rolling_42": [
+     32,
+     24
+    ],
+    "shift_2": [
+     3,
+     4
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.2864,
+   "mdd_rujuk": -0.260037,
+   "rujuk": "k13",
+   "delta_cagr": -0.121914
+  },
+  {
+   "kaedah": "M128",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "tmax": 48,
+    "henti_pct": 12.245561,
+    "keluar_sma": 40,
+    "had_henti": 0.714094,
+    "h_ambang_0_45": 0.575151,
+    "sma_50": 72
+   },
+   "param_lama": {
+    "tmax": 39,
+    "henti_pct": 8.095143,
+    "keluar_sma": 38,
+    "had_henti": 0.701205,
+    "h_ambang_0_45": 0.552489,
+    "sma_50": 60
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.147028,
+   "mdd_baru": -0.287181,
+   "cagr_lama": 0.232935,
+   "mdd_lama": -0.211111,
+   "cagr_asal": -0.066635,
+   "mdd_asal": -0.3768,
+   "ubah": {
+    "h_ambang_0_45": [
+     0.552489,
+     0.575151
+    ],
+    "had_henti": [
+     0.701205,
+     0.714094
+    ],
+    "henti_pct": [
+     8.095143,
+     12.245561
+    ],
+    "keluar_sma": [
+     38,
+     40
+    ],
+    "sma_50": [
+     60,
+     72
+    ],
+    "tmax": [
+     39,
+     48
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.232935,
+   "mdd_rujuk": -0.211111,
+   "rujuk": "k13",
+   "delta_cagr": -0.08590700000000001
+  },
+  {
+   "kaedah": "M129",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "henti_low": 18,
+    "had_henti": 0.810401,
+    "sma_50": 27,
+    "h_ambang_0_4": 0.217129,
+    "shift_20": 24
+   },
+   "param_lama": {
+    "henti_low": 15,
+    "had_henti": 0.769493,
+    "sma_50": 51,
+    "h_ambang_0_4": 0.304069,
+    "shift_20": 12
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.205347,
+   "mdd_baru": -0.240047,
+   "cagr_lama": 0.392554,
+   "mdd_lama": -0.148118,
+   "cagr_asal": -3.2e-05,
+   "mdd_asal": -0.241958,
+   "ubah": {
+    "h_ambang_0_4": [
+     0.304069,
+     0.217129
+    ],
+    "had_henti": [
+     0.769493,
+     0.810401
+    ],
+    "henti_low": [
+     15,
+     18
+    ],
+    "shift_20": [
+     12,
+     24
+    ],
+    "sma_50": [
+     51,
+     27
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.392554,
+   "mdd_rujuk": -0.148118,
+   "rujuk": "k13",
+   "delta_cagr": -0.187207
+  },
+  {
+   "kaedah": "M130",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "henti_atr": 4.679849,
+    "had_henti": 0.838439,
+    "rolling_3": 3,
+    "sma_10": 7,
+    "rolling_20": 15,
+    "pb_kali_1_5": 1.645678
+   },
+   "param_lama": {
+    "henti_atr": 2.44401,
+    "had_henti": 0.828212,
+    "rolling_3": 4,
+    "sma_10": 15,
+    "rolling_20": 10,
+    "pb_kali_1_5": 2.064061
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.312685,
+   "mdd_baru": -0.158584,
+   "cagr_lama": 0.279621,
+   "mdd_lama": -0.221142,
+   "cagr_asal": 0.100211,
+   "mdd_asal": -0.250223,
+   "ubah": {
+    "had_henti": [
+     0.828212,
+     0.838439
+    ],
+    "henti_atr": [
+     2.44401,
+     4.679849
+    ],
+    "pb_kali_1_5": [
+     2.064061,
+     1.645678
+    ],
+    "rolling_20": [
+     10,
+     15
+    ],
+    "rolling_3": [
+     4,
+     3
+    ],
+    "sma_10": [
+     15,
+     7
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.279621,
+   "mdd_rujuk": -0.221142,
+   "rujuk": "k13",
+   "delta_cagr": 0.03306399999999998
+  },
+  {
+   "kaedah": "M131",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "henti_atr": 2.958256,
+    "had_henti": 0.864067
+   },
+   "param_lama": {
+    "henti_atr": 2.901505,
+    "had_henti": 0.87087
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.132841,
+   "mdd_baru": -0.265271,
+   "cagr_lama": 0.081033,
+   "mdd_lama": -0.264841,
+   "cagr_asal": -0.005129,
+   "mdd_asal": -0.394054,
+   "ubah": {
+    "had_henti": [
+     0.87087,
+     0.864067
+    ],
+    "henti_atr": [
+     2.901505,
+     2.958256
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.081033,
+   "mdd_rujuk": -0.264841,
+   "rujuk": "k13",
+   "delta_cagr": 0.05180799999999999
+  },
+  {
+   "kaedah": "M132",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "tmax": 54,
+    "henti_atr": 5.282391,
+    "keluar_chan": 4.029449,
+    "keluar_chan_tinggi": 15,
+    "t_tolak_5": 3,
+    "t_tolak_60": 104
+   },
+   "param_lama": {
+    "tmax": 57,
+    "henti_atr": 2.61818,
+    "keluar_chan": 2.798908,
+    "keluar_chan_tinggi": 43,
+    "t_tolak_5": 7,
+    "t_tolak_60": 87
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.295196,
+   "mdd_baru": -0.214152,
+   "cagr_lama": 0.190141,
+   "mdd_lama": -0.216038,
+   "cagr_asal": 0.122682,
+   "mdd_asal": -0.318359,
+   "ubah": {
+    "henti_atr": [
+     2.61818,
+     5.282391
+    ],
+    "keluar_chan": [
+     2.798908,
+     4.029449
+    ],
+    "keluar_chan_tinggi": [
+     43,
+     15
+    ],
+    "t_tolak_5": [
+     7,
+     3
+    ],
+    "t_tolak_60": [
+     87,
+     104
+    ],
+    "tmax": [
+     57,
+     54
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.190141,
+   "mdd_rujuk": -0.216038,
+   "rujuk": "k13",
+   "delta_cagr": 0.10505500000000001
+  },
+  {
+   "kaedah": "M133",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "tmax": 35,
+    "henti_atr": 2.372164,
+    "keluar_sma": 85,
+    "had_henti": 0.447122,
+    "atr_kali_6": 6.353498,
+    "atr_20": 32
+   },
+   "param_lama": {
+    "tmax": 40,
+    "henti_atr": 1.217143,
+    "keluar_sma": 96,
+    "had_henti": 0.909637,
+    "atr_kali_6": 3.17071,
+    "atr_20": 32
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.305144,
+   "mdd_baru": -0.231686,
+   "cagr_lama": 0.413931,
+   "mdd_lama": -0.177089,
+   "cagr_asal": -0.107301,
+   "mdd_asal": -0.399878,
+   "ubah": {
+    "atr_kali_6": [
+     3.17071,
+     6.353498
+    ],
+    "had_henti": [
+     0.909637,
+     0.447122
+    ],
+    "henti_atr": [
+     1.217143,
+     2.372164
+    ],
+    "keluar_sma": [
+     96,
+     85
+    ],
+    "tmax": [
+     40,
+     35
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.413931,
+   "mdd_rujuk": -0.177089,
+   "rujuk": "k13",
+   "delta_cagr": -0.10878699999999997
+  },
+  {
+   "kaedah": "M134",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "henti_atr": 2.886107,
+    "keluar_chan": 5.192993,
+    "keluar_chan_tinggi": 17,
+    "keluar_chan_atr": 20,
+    "rolling_60": 56,
+    "sma_10": 13
+   },
+   "param_lama": {
+    "henti_atr": 2.921543,
+    "keluar_chan": 3.232537,
+    "keluar_chan_tinggi": 21,
+    "keluar_chan_atr": 44,
+    "rolling_60": 109,
+    "sma_10": 11
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.159054,
+   "mdd_baru": -0.186445,
+   "cagr_lama": 0.261954,
+   "mdd_lama": -0.162096,
+   "cagr_asal": 0.114272,
+   "mdd_asal": -0.259945,
+   "ubah": {
+    "henti_atr": [
+     2.921543,
+     2.886107
+    ],
+    "keluar_chan": [
+     3.232537,
+     5.192993
+    ],
+    "keluar_chan_atr": [
+     44,
+     20
+    ],
+    "keluar_chan_tinggi": [
+     21,
+     17
+    ],
+    "rolling_60": [
+     109,
+     56
+    ],
+    "sma_10": [
+     11,
+     13
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.261954,
+   "mdd_rujuk": -0.162096,
+   "rujuk": "k13",
+   "delta_cagr": -0.10290000000000002
+  },
+  {
+   "kaedah": "M135",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "henti_low": 18,
+    "keluar_sma": 28,
+    "had_henti": 0.560138,
+    "rolling_20": 29,
+    "dekat_ambang_2": 1,
+    "rolling_106": 172
+   },
+   "param_lama": {
+    "henti_low": 11,
+    "keluar_sma": 25,
+    "had_henti": 0.566402,
+    "rolling_20": 37,
+    "dekat_ambang_2": 1,
+    "rolling_106": 204
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.217187,
+   "mdd_baru": -0.17629,
+   "cagr_lama": 0.290375,
+   "mdd_lama": -0.18801,
+   "cagr_asal": -0.03811,
+   "mdd_asal": -0.286442,
+   "ubah": {
+    "had_henti": [
+     0.566402,
+     0.560138
+    ],
+    "henti_low": [
+     11,
+     18
+    ],
+    "keluar_sma": [
+     25,
+     28
+    ],
+    "rolling_106": [
+     204,
+     172
+    ],
+    "rolling_20": [
+     37,
+     29
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.290375,
+   "mdd_rujuk": -0.18801,
+   "rujuk": "k13",
+   "delta_cagr": -0.073188
+  },
+  {
+   "kaedah": "M136",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "henti_pct": 13.935349,
+    "had_henti": 0.742596
+   },
+   "param_lama": {
+    "henti_pct": 13.1487,
+    "had_henti": 0.687048
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.214192,
+   "mdd_baru": -0.245235,
+   "cagr_lama": 0.197989,
+   "mdd_lama": -0.228585,
+   "cagr_asal": -0.020591,
+   "mdd_asal": -0.40826,
+   "ubah": {
+    "had_henti": [
+     0.687048,
+     0.742596
+    ],
+    "henti_pct": [
+     13.1487,
+     13.935349
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.197989,
+   "mdd_rujuk": -0.228585,
+   "rujuk": "k13",
+   "delta_cagr": 0.016202999999999995
+  },
+  {
+   "kaedah": "M137",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "henti_atr": 3.182273,
+    "keluar_chan": 3.252524,
+    "keluar_chan_tinggi": 23,
+    "keluar_chan_atr": 44,
+    "a_kali_4": 5.575368,
+    "atr_kali_6": 4.327306
+   },
+   "param_lama": {
+    "henti_atr": 3.595717,
+    "keluar_chan": 2.807143,
+    "keluar_chan_tinggi": 20,
+    "keluar_chan_atr": 41,
+    "a_kali_4": 5.793356,
+    "atr_kali_6": 6.354134
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.280791,
+   "mdd_baru": -0.190936,
+   "cagr_lama": 0.366301,
+   "mdd_lama": -0.229876,
+   "cagr_asal": 0.113023,
+   "mdd_asal": -0.403818,
+   "ubah": {
+    "a_kali_4": [
+     5.793356,
+     5.575368
+    ],
+    "atr_kali_6": [
+     6.354134,
+     4.327306
+    ],
+    "henti_atr": [
+     3.595717,
+     3.182273
+    ],
+    "keluar_chan": [
+     2.807143,
+     3.252524
+    ],
+    "keluar_chan_atr": [
+     41,
+     44
+    ],
+    "keluar_chan_tinggi": [
+     20,
+     23
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.366301,
+   "mdd_rujuk": -0.229876,
+   "rujuk": "k13",
+   "delta_cagr": -0.08550999999999997
+  },
+  {
+   "kaedah": "M138",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "henti_atr": 3.139403,
+    "v_kali_3": 4.363162,
+    "had_henti": 0.534569,
+    "rolling_20": 28,
+    "rolling_5": 2,
+    "vrun_kali_0_5": 0.669732
+   },
+   "param_lama": {
+    "henti_atr": 3.203117,
+    "v_kali_3": 4.402165,
+    "had_henti": 0.607041,
+    "rolling_20": 25,
+    "rolling_5": 2,
+    "vrun_kali_0_5": 0.631346
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.329164,
+   "mdd_baru": -0.270474,
+   "cagr_lama": 0.277969,
+   "mdd_lama": -0.182447,
+   "cagr_asal": -0.009908,
+   "mdd_asal": -0.24409,
+   "ubah": {
+    "had_henti": [
+     0.607041,
+     0.534569
+    ],
+    "henti_atr": [
+     3.203117,
+     3.139403
+    ],
+    "rolling_20": [
+     25,
+     28
+    ],
+    "v_kali_3": [
+     4.402165,
+     4.363162
+    ],
+    "vrun_kali_0_5": [
+     0.631346,
+     0.669732
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.277969,
+   "mdd_rujuk": -0.182447,
+   "rujuk": "k13",
+   "delta_cagr": 0.05119499999999999
+  },
+  {
+   "kaedah": "M139",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "tmax": 40,
+    "henti_pct": 12.024099,
+    "had_henti": 0.491397,
+    "atr_kali_0_5": 0.694272,
+    "sma_5": 7,
+    "sma_10": 10
+   },
+   "param_lama": {
+    "tmax": 42,
+    "henti_pct": 13.533193,
+    "had_henti": 0.52124,
+    "atr_kali_0_5": 0.641636,
+    "sma_5": 9,
+    "sma_10": 8
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.31319,
+   "mdd_baru": -0.147587,
+   "cagr_lama": 0.277543,
+   "mdd_lama": -0.156968,
+   "cagr_asal": 0.053632,
+   "mdd_asal": -0.353036,
+   "ubah": {
+    "atr_kali_0_5": [
+     0.641636,
+     0.694272
+    ],
+    "had_henti": [
+     0.52124,
+     0.491397
+    ],
+    "henti_pct": [
+     13.533193,
+     12.024099
+    ],
+    "sma_10": [
+     8,
+     10
+    ],
+    "sma_5": [
+     9,
+     7
+    ],
+    "tmax": [
+     42,
+     40
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.277543,
+   "mdd_rujuk": -0.156968,
+   "rujuk": "k13",
+   "delta_cagr": 0.03564700000000004
+  },
+  {
+   "kaedah": "M140",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "henti_atr": 1.572143,
+    "keluar_sma": 45,
+    "had_henti": 0.603504,
+    "rolling_60": 37,
+    "sma_60": 103,
+    "float_ambang_40": 34
+   },
+   "param_lama": {
+    "henti_atr": 3.803,
+    "keluar_sma": 48,
+    "had_henti": 0.715831,
+    "rolling_60": 41,
+    "sma_60": 65,
+    "float_ambang_40": 33
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.24978,
+   "mdd_baru": -0.234855,
+   "cagr_lama": 0.296171,
+   "mdd_lama": -0.175909,
+   "cagr_asal": -0.052612,
+   "mdd_asal": -0.339857,
+   "ubah": {
+    "float_ambang_40": [
+     33,
+     34
+    ],
+    "had_henti": [
+     0.715831,
+     0.603504
+    ],
+    "henti_atr": [
+     3.803,
+     1.572143
+    ],
+    "keluar_sma": [
+     48,
+     45
+    ],
+    "rolling_60": [
+     41,
+     37
+    ],
+    "sma_60": [
+     65,
+     103
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.296171,
+   "mdd_rujuk": -0.175909,
+   "rujuk": "k13",
+   "delta_cagr": -0.046391000000000016
+  },
+  {
+   "kaedah": "M141",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "henti_atr": 1.667752,
+    "had_henti": 0.69689,
+    "atr_14": 21,
+    "rolling_60": 30,
+    "a_kali_3": 4.440153
+   },
+   "param_lama": {
+    "henti_atr": 1.372261,
+    "had_henti": 0.757257,
+    "atr_14": 20,
+    "rolling_60": 36,
+    "a_kali_3": 4.417417
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.274646,
+   "mdd_baru": -0.156337,
+   "cagr_lama": 0.373686,
+   "mdd_lama": -0.143928,
+   "cagr_asal": 0.164263,
+   "mdd_asal": -0.234109,
+   "ubah": {
+    "a_kali_3": [
+     4.417417,
+     4.440153
+    ],
+    "atr_14": [
+     20,
+     21
+    ],
+    "had_henti": [
+     0.757257,
+     0.69689
+    ],
+    "henti_atr": [
+     1.372261,
+     1.667752
+    ],
+    "rolling_60": [
+     36,
+     30
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.373686,
+   "mdd_rujuk": -0.143928,
+   "rujuk": "k13",
+   "delta_cagr": -0.09904000000000002
+  },
+  {
+   "kaedah": "M142",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "henti_atr": 5.083081,
+    "keluar_chan": 5.71834,
+    "keluar_chan_tinggi": 38,
+    "keluar_chan_atr": 11,
+    "rolling_20": 17,
+    "sma_250": 211
+   },
+   "param_lama": {
+    "henti_atr": 4.886012,
+    "keluar_chan": 5.824047,
+    "keluar_chan_tinggi": 17,
+    "keluar_chan_atr": 14,
+    "rolling_20": 10,
+    "sma_250": 257
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.376756,
+   "mdd_baru": -0.198955,
+   "cagr_lama": 0.297164,
+   "mdd_lama": -0.235259,
+   "cagr_asal": 0.050179,
+   "mdd_asal": -0.277179,
+   "ubah": {
+    "henti_atr": [
+     4.886012,
+     5.083081
+    ],
+    "keluar_chan": [
+     5.824047,
+     5.71834
+    ],
+    "keluar_chan_atr": [
+     14,
+     11
+    ],
+    "keluar_chan_tinggi": [
+     17,
+     38
+    ],
+    "rolling_20": [
+     10,
+     17
+    ],
+    "sma_250": [
+     257,
+     211
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.297164,
+   "mdd_rujuk": -0.235259,
+   "rujuk": "k13",
+   "delta_cagr": 0.079592
+  },
+  {
+   "kaedah": "M143",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "tmax": 14,
+    "henti_atr": 4.691943,
+    "keluar_chan": 3.977477,
+    "keluar_chan_tinggi": 14,
+    "sma_5": 7,
+    "rolling_20": 19
+   },
+   "param_lama": {
+    "tmax": 33,
+    "henti_atr": 4.560499,
+    "keluar_chan": 4.608092,
+    "keluar_chan_tinggi": 11,
+    "sma_5": 4,
+    "rolling_20": 14
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.137009,
+   "mdd_baru": -0.131157,
+   "cagr_lama": 0.171648,
+   "mdd_lama": -0.198105,
+   "cagr_asal": 0.068554,
+   "mdd_asal": -0.247288,
+   "ubah": {
+    "henti_atr": [
+     4.560499,
+     4.691943
+    ],
+    "keluar_chan": [
+     4.608092,
+     3.977477
+    ],
+    "keluar_chan_tinggi": [
+     11,
+     14
+    ],
+    "rolling_20": [
+     14,
+     19
+    ],
+    "sma_5": [
+     4,
+     7
+    ],
+    "tmax": [
+     33,
+     14
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.171648,
+   "mdd_rujuk": -0.198105,
+   "rujuk": "k13",
+   "delta_cagr": -0.034639
+  },
+  {
+   "kaedah": "M144",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "henti_atr": 2.450508,
+    "keluar_sma": 82,
+    "sma_20": 35,
+    "had_henti": 0.940859,
+    "adr_ambang_0_04": 0.058981,
+    "rolling_20": 40
+   },
+   "param_lama": {
+    "henti_atr": 5.361626,
+    "keluar_sma": 36,
+    "sma_20": 36,
+    "had_henti": 0.833798,
+    "adr_ambang_0_04": 0.055688,
+    "rolling_20": 28
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": -0.021117,
+   "mdd_baru": -0.207024,
+   "cagr_lama": 0.096319,
+   "mdd_lama": -0.260833,
+   "cagr_asal": -0.092041,
+   "mdd_asal": -0.397859,
+   "ubah": {
+    "adr_ambang_0_04": [
+     0.055688,
+     0.058981
+    ],
+    "had_henti": [
+     0.833798,
+     0.940859
+    ],
+    "henti_atr": [
+     5.361626,
+     2.450508
+    ],
+    "keluar_sma": [
+     36,
+     82
+    ],
+    "rolling_20": [
+     28,
+     40
+    ],
+    "sma_20": [
+     36,
+     35
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.096319,
+   "mdd_rujuk": -0.260833,
+   "rujuk": "k13",
+   "delta_cagr": -0.117436
+  },
+  {
+   "kaedah": "M145",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "henti_low": 13,
+    "had_henti": 0.936465,
+    "ffill_limit_3": 5,
+    "ema_20": 20,
+    "pos_ambang_0_75": 0.942094,
+    "rolling_20": 21
+   },
+   "param_lama": {
+    "henti_low": 6,
+    "had_henti": 0.819532,
+    "ffill_limit_3": 6,
+    "ema_20": 39,
+    "pos_ambang_0_75": 0.976388,
+    "rolling_20": 29
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.142383,
+   "mdd_baru": -0.217176,
+   "cagr_lama": 0.403062,
+   "mdd_lama": -0.219403,
+   "cagr_asal": -0.079187,
+   "mdd_asal": -0.36751,
+   "ubah": {
+    "ema_20": [
+     39,
+     20
+    ],
+    "ffill_limit_3": [
+     6,
+     5
+    ],
+    "had_henti": [
+     0.819532,
+     0.936465
+    ],
+    "henti_low": [
+     6,
+     13
+    ],
+    "pos_ambang_0_75": [
+     0.976388,
+     0.942094
+    ],
+    "rolling_20": [
+     29,
+     21
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.403062,
+   "mdd_rujuk": -0.219403,
+   "rujuk": "k13",
+   "delta_cagr": -0.260679
+  },
+  {
+   "kaedah": "M146",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "henti_pct": 6.039361,
+    "keluar_sma": 49,
+    "had_henti": 0.828609,
+    "shift_2": 2,
+    "rolling_20": 25,
+    "shift_3": 2
+   },
+   "param_lama": {
+    "henti_pct": 6.435271,
+    "keluar_sma": 60,
+    "had_henti": 0.737803,
+    "shift_2": 2,
+    "rolling_20": 30,
+    "shift_3": 5
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.256458,
+   "mdd_baru": -0.159351,
+   "cagr_lama": 0.247065,
+   "mdd_lama": -0.197435,
+   "cagr_asal": 0.248387,
+   "mdd_asal": -0.181244,
+   "ubah": {
+    "had_henti": [
+     0.737803,
+     0.828609
+    ],
+    "henti_pct": [
+     6.435271,
+     6.039361
+    ],
+    "keluar_sma": [
+     60,
+     49
+    ],
+    "rolling_20": [
+     30,
+     25
+    ],
+    "shift_3": [
+     5,
+     2
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.247065,
+   "mdd_rujuk": -0.197435,
+   "rujuk": "k13",
+   "delta_cagr": 0.009393000000000012
+  },
+  {
+   "kaedah": "M147",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "henti_pct": 14.887301,
+    "had_henti": 0.709321,
+    "trix_9": 9,
+    "ema_3": 3,
+    "shift_2": 3,
+    "shift_3": 5
+   },
+   "param_lama": {
+    "henti_pct": 20.370762,
+    "had_henti": 0.551807,
+    "trix_9": 4,
+    "ema_3": 6,
+    "shift_2": 3,
+    "shift_3": 6
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.357952,
+   "mdd_baru": -0.170604,
+   "cagr_lama": 0.399939,
+   "mdd_lama": -0.228615,
+   "cagr_asal": 0.098459,
+   "mdd_asal": -0.269222,
+   "ubah": {
+    "ema_3": [
+     6,
+     3
+    ],
+    "had_henti": [
+     0.551807,
+     0.709321
+    ],
+    "henti_pct": [
+     20.370762,
+     14.887301
+    ],
+    "shift_3": [
+     6,
+     5
+    ],
+    "trix_9": [
+     4,
+     9
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.399939,
+   "mdd_rujuk": -0.228615,
+   "rujuk": "k13",
+   "delta_cagr": -0.041987
+  },
+  {
+   "kaedah": "M148",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "tmax": 28,
+    "henti_pct": 7.414961,
+    "keluar_ema": 15,
+    "had_henti": 0.712013,
+    "wma_180": 103,
+    "pulang_5_0": 7.069923
+   },
+   "param_lama": {
+    "tmax": 44,
+    "henti_pct": 5.655879,
+    "keluar_ema": 20,
+    "had_henti": 0.793992,
+    "wma_180": 359,
+    "pulang_5_0": 6.979519
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.108129,
+   "mdd_baru": -0.264272,
+   "cagr_lama": 0.084517,
+   "mdd_lama": -0.242499,
+   "cagr_asal": -0.285514,
+   "mdd_asal": -0.648637,
+   "ubah": {
+    "had_henti": [
+     0.793992,
+     0.712013
+    ],
+    "henti_pct": [
+     5.655879,
+     7.414961
+    ],
+    "keluar_ema": [
+     20,
+     15
+    ],
+    "pulang_5_0": [
+     6.979519,
+     7.069923
+    ],
+    "tmax": [
+     44,
+     28
+    ],
+    "wma_180": [
+     359,
+     103
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.084517,
+   "mdd_rujuk": -0.242499,
+   "rujuk": "k13",
+   "delta_cagr": 0.023612000000000008
+  },
+  {
+   "kaedah": "M149",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "had_henti": 0.45256,
+    "atr_15": 26,
+    "atr_kali_2_5": 2.28053,
+    "ema_15": 23,
+    "a_kali_4": 3.179528,
+    "susut_ambang_0_2": 0.12609
+   },
+   "param_lama": {
+    "had_henti": 0.48849,
+    "atr_15": 25,
+    "atr_kali_2_5": 1.947876,
+    "ema_15": 20,
+    "a_kali_4": 2.270256,
+    "susut_ambang_0_2": 0.283064
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.169848,
+   "mdd_baru": -0.241963,
+   "cagr_lama": 0.285827,
+   "mdd_lama": -0.154767,
+   "cagr_asal": -0.007821,
+   "mdd_asal": -0.517851,
+   "ubah": {
+    "a_kali_4": [
+     2.270256,
+     3.179528
+    ],
+    "atr_15": [
+     25,
+     26
+    ],
+    "atr_kali_2_5": [
+     1.947876,
+     2.28053
+    ],
+    "ema_15": [
+     20,
+     23
+    ],
+    "had_henti": [
+     0.48849,
+     0.45256
+    ],
+    "susut_ambang_0_2": [
+     0.283064,
+     0.12609
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.285827,
+   "mdd_rujuk": -0.154767,
+   "rujuk": "k13",
+   "delta_cagr": -0.115979
+  },
+  {
+   "kaedah": "M150",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "tmax": 36,
+    "henti_pct": 16.448088,
+    "keluar_sma": 22,
+    "had_henti": 0.954405,
+    "ema_20": 15,
+    "r_kali_0_5": 0.50753
+   },
+   "param_lama": {
+    "tmax": 32,
+    "henti_pct": 13.099576,
+    "keluar_sma": 23,
+    "had_henti": 0.92065,
+    "ema_20": 21,
+    "r_kali_0_5": 0.562248
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.151924,
+   "mdd_baru": -0.241137,
+   "cagr_lama": 0.198382,
+   "mdd_lama": -0.219667,
+   "cagr_asal": 0.025305,
+   "mdd_asal": -0.313217,
+   "ubah": {
+    "ema_20": [
+     21,
+     15
+    ],
+    "had_henti": [
+     0.92065,
+     0.954405
+    ],
+    "henti_pct": [
+     13.099576,
+     16.448088
+    ],
+    "keluar_sma": [
+     23,
+     22
+    ],
+    "r_kali_0_5": [
+     0.562248,
+     0.50753
+    ],
+    "tmax": [
+     32,
+     36
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.198382,
+   "mdd_rujuk": -0.219667,
+   "rujuk": "k13",
+   "delta_cagr": -0.046458
+  },
+  {
+   "kaedah": "M151",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "henti_atr": 1.742839,
+    "keluar_chan": 5.612562,
+    "keluar_chan_tinggi": 22,
+    "keluar_chan_atr": 11,
+    "sma_20": 19
+   },
+   "param_lama": {
+    "henti_atr": 1.577627,
+    "keluar_chan": 3.756921,
+    "keluar_chan_tinggi": 12,
+    "keluar_chan_atr": 23,
+    "sma_20": 18
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.31562,
+   "mdd_baru": -0.221079,
+   "cagr_lama": 0.352052,
+   "mdd_lama": -0.149437,
+   "cagr_asal": 0.048825,
+   "mdd_asal": -0.323339,
+   "ubah": {
+    "henti_atr": [
+     1.577627,
+     1.742839
+    ],
+    "keluar_chan": [
+     3.756921,
+     5.612562
+    ],
+    "keluar_chan_atr": [
+     23,
+     11
+    ],
+    "keluar_chan_tinggi": [
+     12,
+     22
+    ],
+    "sma_20": [
+     18,
+     19
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.352052,
+   "mdd_rujuk": -0.149437,
+   "rujuk": "k13",
+   "delta_cagr": -0.036431999999999964
+  },
+  {
+   "kaedah": "M152",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "tmax": 31,
+    "henti_pct": 8.75154,
+    "had_henti": 0.484803
+   },
+   "param_lama": {
+    "tmax": 59,
+    "henti_pct": 14.823717,
+    "had_henti": 0.605785
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.329654,
+   "mdd_baru": -0.193312,
+   "cagr_lama": 0.445284,
+   "mdd_lama": -0.290733,
+   "cagr_asal": -0.000849,
+   "mdd_asal": -0.279476,
+   "ubah": {
+    "had_henti": [
+     0.605785,
+     0.484803
+    ],
+    "henti_pct": [
+     14.823717,
+     8.75154
+    ],
+    "tmax": [
+     59,
+     31
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.445284,
+   "mdd_rujuk": -0.290733,
+   "rujuk": "k13",
+   "delta_cagr": -0.11563000000000001
+  },
+  {
+   "kaedah": "M153",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "tmax": 17,
+    "henti_pct": 8.848945,
+    "keluar_chan": 2.336678,
+    "keluar_chan_tinggi": 39
+   },
+   "param_lama": {
+    "tmax": 19,
+    "henti_pct": 8.101231,
+    "keluar_chan": 2.401842,
+    "keluar_chan_tinggi": 38
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.24391,
+   "mdd_baru": -0.281654,
+   "cagr_lama": 0.257652,
+   "mdd_lama": -0.288116,
+   "cagr_asal": -0.080443,
+   "mdd_asal": -0.408119,
+   "ubah": {
+    "henti_pct": [
+     8.101231,
+     8.848945
+    ],
+    "keluar_chan": [
+     2.401842,
+     2.336678
+    ],
+    "keluar_chan_tinggi": [
+     38,
+     39
+    ],
+    "tmax": [
+     19,
+     17
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.257652,
+   "mdd_rujuk": -0.288116,
+   "rujuk": "k13",
+   "delta_cagr": -0.013742000000000004
+  },
+  {
+   "kaedah": "M154",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "tmax": 56,
+    "henti_atr": 1.28132,
+    "had_henti": 0.890515
+   },
+   "param_lama": {
+    "tmax": 53,
+    "henti_atr": 1.625336,
+    "had_henti": 0.710872
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.123409,
+   "mdd_baru": -0.293945,
+   "cagr_lama": 0.319248,
+   "mdd_lama": -0.249649,
+   "cagr_asal": 0.04599,
+   "mdd_asal": -0.453382,
+   "ubah": {
+    "had_henti": [
+     0.710872,
+     0.890515
+    ],
+    "henti_atr": [
+     1.625336,
+     1.28132
+    ],
+    "tmax": [
+     53,
+     56
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.319248,
+   "mdd_rujuk": -0.249649,
+   "rujuk": "k13",
+   "delta_cagr": -0.19583899999999999
+  },
+  {
+   "kaedah": "M155",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "tmax": 41,
+    "henti_atr": 3.45166,
+    "had_henti": 0.457567,
+    "stoch_k_13": 7,
+    "stoch_k_d_8": 16,
+    "stoch_k_21": 26
+   },
+   "param_lama": {
+    "tmax": 38,
+    "henti_atr": 4.036708,
+    "had_henti": 0.468429,
+    "stoch_k_13": 16,
+    "stoch_k_d_8": 15,
+    "stoch_k_21": 39
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.440358,
+   "mdd_baru": -0.224649,
+   "cagr_lama": 0.34577,
+   "mdd_lama": -0.299885,
+   "cagr_asal": -0.276662,
+   "mdd_asal": -0.665657,
+   "ubah": {
+    "had_henti": [
+     0.468429,
+     0.457567
+    ],
+    "henti_atr": [
+     4.036708,
+     3.45166
+    ],
+    "stoch_k_13": [
+     16,
+     7
+    ],
+    "stoch_k_21": [
+     39,
+     26
+    ],
+    "stoch_k_d_8": [
+     15,
+     16
+    ],
+    "tmax": [
+     38,
+     41
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.34577,
+   "mdd_rujuk": -0.299885,
+   "rujuk": "k13",
+   "delta_cagr": 0.094588
+  },
+  {
+   "kaedah": "M156",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "tmax": 17,
+    "henti_atr": 3.423942,
+    "had_henti": 0.9418,
+    "h_kali_0_382": 0.473629,
+    "h_kali_0_618": 0.884092
+   },
+   "param_lama": {
+    "tmax": 19,
+    "henti_atr": 4.456835,
+    "had_henti": 0.705661,
+    "h_kali_0_382": 0.325586,
+    "h_kali_0_618": 0.844859
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.001052,
+   "mdd_baru": -0.291703,
+   "cagr_lama": 0.407353,
+   "mdd_lama": -0.28191,
+   "cagr_asal": -0.195466,
+   "mdd_asal": -0.519635,
+   "ubah": {
+    "h_kali_0_382": [
+     0.325586,
+     0.473629
+    ],
+    "h_kali_0_618": [
+     0.844859,
+     0.884092
+    ],
+    "had_henti": [
+     0.705661,
+     0.9418
+    ],
+    "henti_atr": [
+     4.456835,
+     3.423942
+    ],
+    "tmax": [
+     19,
+     17
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.407353,
+   "mdd_rujuk": -0.28191,
+   "rujuk": "k13",
+   "delta_cagr": -0.406301
+  },
+  {
+   "kaedah": "M157",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "henti_pct": 8.481776,
+    "had_henti": 0.787705,
+    "rolling_5": 4,
+    "rolling_50": 85,
+    "ema_10": 11,
+    "ema_21": 16
+   },
+   "param_lama": {
+    "henti_pct": 6.555946,
+    "had_henti": 0.794706,
+    "rolling_5": 4,
+    "rolling_50": 91,
+    "ema_10": 11,
+    "ema_21": 23
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.20795,
+   "mdd_baru": -0.138638,
+   "cagr_lama": 0.312741,
+   "mdd_lama": -0.143954,
+   "cagr_asal": 0.116015,
+   "mdd_asal": -0.124973,
+   "ubah": {
+    "ema_21": [
+     23,
+     16
+    ],
+    "had_henti": [
+     0.794706,
+     0.787705
+    ],
+    "henti_pct": [
+     6.555946,
+     8.481776
+    ],
+    "rolling_50": [
+     91,
+     85
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.312741,
+   "mdd_rujuk": -0.143954,
+   "rujuk": "k13",
+   "delta_cagr": -0.104791
+  },
+  {
+   "kaedah": "M158",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "henti_pct": 16.531038,
+    "had_henti": 0.50018,
+    "sma_50": 47,
+    "atr_kali_4": 5.247766,
+    "atr_20": 14,
+    "adx_14": 28
+   },
+   "param_lama": {
+    "henti_pct": 11.728923,
+    "had_henti": 0.684311,
+    "sma_50": 65,
+    "atr_kali_4": 5.587797,
+    "atr_20": 14,
+    "adx_14": 11
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.218272,
+   "mdd_baru": -0.290638,
+   "cagr_lama": 0.460866,
+   "mdd_lama": -0.240665,
+   "cagr_asal": -0.024533,
+   "mdd_asal": -0.354867,
+   "ubah": {
+    "adx_14": [
+     11,
+     28
+    ],
+    "atr_kali_4": [
+     5.587797,
+     5.247766
+    ],
+    "had_henti": [
+     0.684311,
+     0.50018
+    ],
+    "henti_pct": [
+     11.728923,
+     16.531038
+    ],
+    "sma_50": [
+     65,
+     47
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.460866,
+   "mdd_rujuk": -0.240665,
+   "rujuk": "k13",
+   "delta_cagr": -0.242594
+  },
+  {
+   "kaedah": "M159",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": false,
+   "param_baru": {
+    "tmax": 10,
+    "henti_pct": 20.506275,
+    "keluar_sma": 22,
+    "had_henti": 0.788666,
+    "hh_kali_0_1": 0.052045,
+    "shift_5": 9
+   },
+   "param_lama": {
+    "tmax": 10,
+    "henti_pct": 21.964951,
+    "keluar_sma": 22,
+    "had_henti": 0.697717,
+    "hh_kali_0_1": 0.053245,
+    "shift_5": 9
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.047134,
+   "mdd_baru": -0.332964,
+   "cagr_lama": 0.237438,
+   "mdd_lama": -0.304758,
+   "cagr_asal": -0.06084,
+   "mdd_asal": -0.337528,
+   "ubah": {
+    "had_henti": [
+     0.697717,
+     0.788666
+    ],
+    "henti_pct": [
+     21.964951,
+     20.506275
+    ],
+    "hh_kali_0_1": [
+     0.053245,
+     0.052045
+    ]
+   },
+   "tindakan": "KEKAL (tiada calon lulus)",
+   "cagr_rujuk": 0.237438,
+   "mdd_rujuk": -0.304758,
+   "rujuk": "k13",
+   "delta_cagr": -0.190304
+  },
+  {
+   "kaedah": "M160",
+   "label": "GAGAL",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "tmax": 26,
+    "henti_low": 20,
+    "keluar_ema": 40,
+    "had_henti": 0.542293,
+    "a_kali_3": 2.550224,
+    "atr_14": 28
+   },
+   "param_lama": {
+    "tmax": 29,
+    "henti_low": 13,
+    "keluar_ema": 26,
+    "had_henti": 0.804393,
+    "a_kali_3": 2.929077,
+    "atr_14": 20
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.337799,
+   "mdd_baru": -0.212405,
+   "cagr_lama": 0.324249,
+   "mdd_lama": -0.187151,
+   "cagr_asal": -0.018346,
+   "mdd_asal": -0.305311,
+   "ubah": {
+    "a_kali_3": [
+     2.929077,
+     2.550224
+    ],
+    "atr_14": [
+     20,
+     28
+    ],
+    "had_henti": [
+     0.804393,
+     0.542293
+    ],
+    "henti_low": [
+     13,
+     20
+    ],
+    "keluar_ema": [
+     26,
+     40
+    ],
+    "tmax": [
+     29,
+     26
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.324249,
+   "mdd_rujuk": -0.187151,
+   "rujuk": "k13",
+   "delta_cagr": 0.013550000000000006
+  },
+  {
+   "kaedah": "M161",
+   "label": "RENDAH",
+   "status": "SIAP",
+   "belum_ditala": false,
+   "ada_lulus": true,
+   "param_baru": {
+    "henti_pct": 20.845246,
+    "had_henti": 0.836095,
+    "ema_21": 36,
+    "rolling_10": 6,
+    "rolling_5": 5,
+    "supertrend_hijau_10": 17
+   },
+   "param_lama": {
+    "henti_pct": 13.644312,
+    "had_henti": 0.751164,
+    "ema_21": 36,
+    "rolling_10": 12,
+    "rolling_5": 5,
+    "supertrend_hijau_10": 8
+   },
+   "sumber_lama": "k13",
+   "cagr_baru": 0.201022,
+   "mdd_baru": -0.263092,
+   "cagr_lama": 0.332075,
+   "mdd_lama": -0.28279,
+   "cagr_asal": -0.063309,
+   "mdd_asal": -0.49098,
+   "ubah": {
+    "had_henti": [
+     0.751164,
+     0.836095
+    ],
+    "henti_pct": [
+     13.644312,
+     20.845246
+    ],
+    "rolling_10": [
+     12,
+     6
+    ],
+    "supertrend_hijau_10": [
+     8,
+     17
+    ]
+   },
+   "tindakan": "UBAH",
+   "cagr_rujuk": 0.332075,
+   "mdd_rujuk": -0.28279,
+   "rujuk": "k13",
+   "delta_cagr": -0.131053
+  }
+ ]
+}
