@@ -1,242 +1,242 @@
 # Analisis prestasi sebenar Papertrade C lawan jangkaan backtest
 
-Dijana oleh `WFO/kod/analisis_sebenar.py`. Sumber: semua `papertrade/claude*.csv` (51772 posisi sah; 31924 tutup, 19848 terbuka; 2026-10-08 hingga 2026-12-24). Jangkaan = registry set 431 bagi varian modul (dalam sampel bagi M115–M161).
+Dijana oleh `WFO/kod/analisis_sebenar.py`. Sumber: semua `papertrade/claude*.csv` (55731 posisi sah; 34664 tutup, 21067 terbuka; 2026-10-08 hingga 2026-12-31). Jangkaan = registry set 431 bagi varian modul (dalam sampel bagi M115–M161).
 
 Ujian hanya atas posisi MATANG (dibeli >= 1.5 x hari pegang jangkaan dan >= 14 hari lalu; tutup = untung akhir, terbuka = untung semasa) untuk elak bias pemilihan (yang tutup awal kebanyakannya kena henti). Ambang: >= 10 posisi matang. AMARAN = kadar menang (z) atau purata (t) < −2 berbanding jangkaan.
 
-**Ringkasan:** 60 AMARAN, 117 SELARI, 53 data belum cukup.
+**Ringkasan:** 72 AMARAN, 112 SELARI, 46 data belum cukup.
 
 | Kaedah | Status | n | Matang | Menang matang | Menang jangka | Purata matang % | Purata jangka % | Hari jangka | Tutup (awal) | Purata tutup % | Terbuka purata % | z | t |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| M73 ADX(5) > 40 + Julat Terkecil 6 Hari | AMARAN | 514 | 414 | 59% | 63% | -0.43 | 0.18 | 5 | 478 | -0.12 | -0.67 | -1.8 | -2.1 |
-| M14 Walking with the Whales | AMARAN | 511 | 288 | 7% | 21% | -1.25 | 1.52 | 15 | 417 | -2.20 | 8.93 | -5.8 | -6.1 |
-| M159 Heikin-Ashi Trend | AMARAN | 476 | 376 | 33% | 40% | -1.07 | 0.17 | 6 | 414 | -1.13 | 3.15 | -2.9 | -2.8 |
-| M92 CCI-50 | AMARAN | 506 | 323 | 43% | 49% | -1.39 | 1.17 | 13 | 403 | -2.16 | 4.10 | -2.1 | -6.0 |
-| M03 BB Break + Divergence RSI | AMARAN | 488 | 372 | 56% | 56% | -0.81 | 0.58 | 8 | 395 | -0.52 | -0.60 | -0.2 | -3.3 |
-| M13 Garis Trend Action/Safety Line | AMARAN | 493 | 327 | 29% | 34% | -1.21 | 0.97 | 11 | 392 | -2.29 | 5.15 | -1.9 | -4.0 |
-| M20 EMA10/15 Crossover + Sudut | AMARAN | 455 | 366 | 28% | 39% | -1.15 | 0.22 | 7 | 390 | -1.14 | 1.98 | -4.2 | -4.1 |
-| M116 2/20 EMA Breakout (Landry) | AMARAN | 434 | 322 | 38% | 50% | -1.85 | 0.40 | 9 | 357 | -1.92 | 1.23 | -4.3 | -5.3 |
-| M15 Break & Retest + Henti ATR | AMARAN | 434 | 279 | 33% | 33% | -0.41 | 1.08 | 12 | 348 | -1.64 | 5.55 | -0.1 | -2.9 |
-| M102 Stockbee SLTB | AMARAN | 429 | 268 | 14% | 18% | -1.44 | 1.34 | 16 | 346 | -3.20 | 8.64 | -1.8 | -5.7 |
-| M70 Pecahan Hari Dalam | AMARAN | 389 | 293 | 10% | 11% | -0.30 | 0.84 | 10 | 336 | -1.65 | 9.04 | -0.8 | -2.9 |
-| M161 EMA 10/21 + Supertrend (10,3) | AMARAN | 454 | 201 | 25% | 35% | -3.35 | 1.43 | 18 | 327 | -4.94 | 7.32 | -2.9 | -5.3 |
-| M155 Market Cycle Strategy | AMARAN | 469 | 226 | 25% | 49% | -5.48 | 1.56 | 17 | 319 | -5.07 | 4.58 | -7.2 | -8.2 |
-| M12 Parabolic SAR | AMARAN | 421 | 172 | 22% | 29% | -2.02 | 2.04 | 23 | 304 | -5.20 | 9.26 | -2.1 | -4.1 |
-| M08 SMA20 + SMA200 | AMARAN | 364 | 242 | 28% | 32% | -0.81 | 1.07 | 12 | 297 | -2.00 | 6.27 | -1.3 | -3.1 |
-| M19 Sneaky Pivot (proksi harian) | AMARAN | 380 | 276 | 34% | 44% | -1.76 | 0.27 | 11 | 295 | -2.30 | 2.14 | -3.4 | -3.4 |
-| M156 Single Penetration (DiNapoli) | AMARAN | 330 | 249 | 39% | 52% | -1.30 | 0.69 | 9 | 291 | -1.14 | 3.12 | -3.9 | -3.3 |
-| M66 IBD Undur Pertama ke Purata 50 Hari | AMARAN | 377 | 199 | 24% | 28% | -2.16 | 1.71 | 19 | 279 | -3.84 | 7.06 | -1.4 | -5.4 |
-| M124 'Last' Stochastic Technique (ChartSchool) | AMARAN | 375 | 181 | 29% | 36% | -2.33 | 1.74 | 20 | 268 | -5.15 | 8.03 | -2.0 | -4.4 |
-| M55 Guppy GMMA | AMARAN | 372 | 84 | 12% | 26% | -2.61 | 2.71 | 28 | 260 | -5.31 | 7.10 | -2.9 | -4.5 |
-| M153 Range Leader | AMARAN | 300 | 227 | 36% | 43% | -1.91 | 0.18 | 6 | 259 | -1.86 | 2.66 | -2.3 | -4.0 |
-| M111 Sistem Volatiliti Wilder | AMARAN | 369 | 82 | 40% | 39% | -1.01 | 2.39 | 30 | 245 | -6.67 | 5.65 | 0.3 | -3.5 |
-| M36 Turtle 55/20 | AMARAN | 345 | 80 | 30% | 32% | -1.01 | 2.65 | 30 | 241 | -6.24 | 7.33 | -0.4 | -3.6 |
-| M148 Natural Number Method | AMARAN | 273 | 210 | 20% | 35% | -2.66 | 0.50 | 10 | 234 | -2.83 | 3.79 | -4.6 | -7.7 |
-| M99 Three Line Break | AMARAN | 305 | 177 | 28% | 40% | -1.22 | 1.17 | 16 | 222 | -3.83 | 6.99 | -3.2 | -2.3 |
-| M123 CCI Correction (Lambert, ChartSchool) | AMARAN | 226 | 217 | 20% | 28% | -1.60 | 0.92 | 10 | 218 | -2.14 | 13.16 | -2.6 | -8.4 |
-| M31 Band Walk (BB 20/2) | AMARAN | 331 | 41 | 24% | 43% | -5.89 | 3.30 | 32 | 215 | -6.40 | 7.19 | -2.4 | -4.9 |
-| M02 MACD + SMA200 | AMARAN | 283 | 155 | 26% | 44% | -3.38 | 0.66 | 14 | 213 | -3.47 | 0.86 | -4.5 | -3.8 |
-| M89 Chande 65sma-3cc | AMARAN | 296 | 127 | 24% | 34% | -2.55 | 1.83 | 26 | 213 | -5.36 | 5.49 | -2.3 | -5.6 |
-| M106 DMI Wilder | AMARAN | 242 | 160 | 31% | 32% | -0.91 | 1.01 | 12 | 211 | -2.77 | 8.20 | -0.4 | -2.7 |
-| M158 Doubly Adaptive Profit Targets | AMARAN | 327 | 43 | 37% | 34% | -0.65 | 2.94 | 30 | 210 | -5.77 | 5.70 | 0.4 | -2.5 |
-| M57 Landry Trend Knockout (TKO) | AMARAN | 263 | 160 | 14% | 21% | -2.51 | 1.55 | 18 | 206 | -4.22 | 9.59 | -2.1 | -6.3 |
-| M128 Inventory Retracement Bar (IRB, Rob Hoffman) | AMARAN | 257 | 164 | 31% | 34% | -1.04 | 0.55 | 12 | 201 | -2.34 | 5.86 | -0.7 | -2.8 |
-| M160 Measured Move Up | AMARAN | 208 | 149 | 31% | 32% | -1.16 | 0.44 | 8 | 176 | -1.54 | 6.00 | -0.4 | -3.2 |
-| M11 NR7 Breakout + Volume | AMARAN | 207 | 113 | 44% | 36% | -1.17 | 2.86 | 20 | 167 | -1.95 | 6.54 | 1.8 | -5.6 |
-| M28 VWAP Separator + Kiss Pivot | AMARAN | 171 | 150 | 29% | 43% | -0.93 | 0.22 | 5 | 156 | -0.80 | 0.96 | -3.5 | -2.1 |
-| M119 180 Bullish (Cooper) | AMARAN | 217 | 114 | 20% | 27% | -2.82 | 1.17 | 18 | 146 | -4.15 | 4.92 | -1.7 | -5.5 |
-| M122 Moving Momentum (ChartSchool) | AMARAN | 223 | 77 | 9% | 35% | -5.67 | 1.79 | 24 | 146 | -7.13 | 5.50 | -4.8 | -7.1 |
-| M90 Pring KST | AMARAN | 195 | 72 | 14% | 30% | -4.37 | 1.95 | 26 | 145 | -5.99 | 8.12 | -2.9 | -5.4 |
-| M74 Lulus Baharu Trend Template Minervini | AMARAN | 171 | 104 | 18% | 24% | -0.85 | 2.72 | 20 | 143 | -3.39 | 10.17 | -1.4 | -3.6 |
-| M131 Ross Hook (Joe Ross) | AMARAN | 244 | 28 | 21% | 30% | -2.46 | 2.35 | 30 | 133 | -6.76 | 6.74 | -1.0 | -2.5 |
-| M95 Nisbah Kebaharuan High 52 Minggu (Bhootra & Hur) | AMARAN | 175 | 71 | 23% | 32% | -1.75 | 2.68 | 29 | 128 | -5.89 | 6.79 | -1.7 | -4.0 |
-| M150 Trend Bar Failure (Brooks) | AMARAN | 142 | 98 | 26% | 37% | -1.36 | 0.54 | 13 | 125 | -2.20 | 5.93 | -2.4 | -3.1 |
-| M139 均线首次粘合向上发散 (MA berhimpun kali pertama, berkipas naik) | AMARAN | 195 | 83 | 33% | 51% | -4.22 | 1.31 | 19 | 111 | -4.97 | 1.03 | -3.4 | -4.2 |
-| M76 Undercut & Rally pada Low Penting | AMARAN | 133 | 104 | 27% | 37% | -2.19 | 0.67 | 9 | 111 | -2.46 | 3.91 | -2.1 | -5.0 |
-| M04 BB Squeeze Breakout | AMARAN | 154 | 14 | 21% | 36% | -3.67 | 4.96 | 32 | 98 | -7.73 | 9.75 | -1.1 | -2.4 |
-| M154 HOLP (High of Low Period) | AMARAN | 191 | 40 | 15% | 39% | -5.48 | 1.93 | 27 | 95 | -8.80 | 3.49 | -3.1 | -3.3 |
-| M77 Undercut & Rally pada Purata Bergerak (MAU&R) | AMARAN | 120 | 61 | 20% | 25% | -1.18 | 2.69 | 15 | 94 | -2.76 | 7.93 | -0.9 | -3.7 |
-| M118 Expansion Pivot (Cooper) | AMARAN | 143 | 38 | 26% | 33% | -1.61 | 1.56 | 27 | 91 | -6.19 | 6.23 | -0.8 | -2.1 |
-| M127 Slingshot Bullish | AMARAN | 97 | 87 | 11% | 19% | -2.03 | 2.60 | 16 | 88 | -3.23 | 8.96 | -1.8 | -8.2 |
-| M50 Elder Triple Screen | AMARAN | 101 | 68 | 15% | 23% | -3.00 | 1.80 | 18 | 86 | -4.33 | 12.74 | -1.6 | -5.3 |
-| M32 Momentum Burst | AMARAN | 113 | 52 | 15% | 25% | -2.37 | 3.57 | 22 | 81 | -5.48 | 9.16 | -1.5 | -3.5 |
-| M47 Holy Grail Raschke | AMARAN | 82 | 74 | 36% | 51% | -1.80 | 0.25 | 5 | 81 | -1.55 | 0.53 | -2.5 | -2.7 |
-| M91 Stochastic Pop (Bernstein/Steckler) | AMARAN | 61 | 41 | 29% | 42% | -3.60 | 1.63 | 18 | 46 | -4.12 | 2.70 | -1.6 | -2.1 |
-| M101 Bulkowski: Tiga lembah menaik | AMARAN | 63 | 15 | 20% | 35% | -6.90 | 3.46 | 33 | 44 | -7.89 | 11.25 | -1.2 | -5.2 |
-| M140 猎豹出击 (Serangan Cheetah) | AMARAN | 81 | 11 | 18% | 36% | -5.02 | 5.31 | 25 | 43 | -7.57 | 7.64 | -1.2 | -3.7 |
-| M115 Bow Tie (Landry) | AMARAN | 39 | 35 | 11% | 27% | -3.08 | 1.06 | 18 | 36 | -4.14 | 10.15 | -2.1 | -3.5 |
-| M143 장대양봉 이후 눌림목 / 5일선 매매 (Undur ke MA5 selepas lilin naik panjang) | AMARAN | 35 | 24 | 38% | 52% | -3.59 | 0.83 | 18 | 28 | -3.05 | 5.70 | -1.4 | -2.3 |
-| M21 Marius 3 Persediaan (Pecahan+Jurang+Kesinambungan) | AMARAN | 19 | 15 | 20% | 26% | -1.73 | 2.57 | 8 | 15 | -2.10 | 4.03 | -0.5 | -5.7 |
-| M44 Tapak Rata IBD | AMARAN | 16 | 10 | 30% | 30% | -3.79 | 0.39 | 28 | 14 | -5.79 | 8.31 | -0.0 | -2.2 |
-| M82 Arthur Hill Rotasi Sasaran 10% | DATA BELUM CUKUP | 512 | 0 |  | 61% |  | 1.84 | 38 | 239 | -1.51 | -1.53 |  |  |
-| M125 2-Bar Breakout | DATA BELUM CUKUP | 458 | 0 |  | 30% |  | 166.86 | 443 | 215 | -10.00 | 6.48 |  |  |
-| M136 Short/Intermediate-term Low (Larry Williams) | DATA BELUM CUKUP | 433 | 0 |  | 24% |  | 112.90 | 343 | 214 | -10.26 | 5.32 |  |  |
-| M54 IBD Power Trend | DATA BELUM CUKUP | 262 | 0 |  | 30% |  | 3.37 | 37 | 182 | -6.25 | 7.42 |  |  |
-| M80 Radge Saluran Purata Bergerak (MAC) | DATA BELUM CUKUP | 350 | 0 |  | 36% |  | 8.91 | 66 | 178 | -8.86 | 6.92 |  |  |
-| M93 Bollinger Kaedah II: %b + MFI | DATA BELUM CUKUP | 323 | 0 |  | 36% |  | 8.20 | 62 | 166 | -7.26 | 6.17 |  |  |
-| M79 Radge: 20% Flipper | DATA BELUM CUKUP | 348 | 0 |  | 40% |  | 6.25 | 60 | 165 | -10.39 | 5.00 |  |  |
-| M10 EMA3 + CCI + MACD | DATA BELUM CUKUP | 212 | 0 |  | 33% |  | 4.70 | 54 | 145 | -7.35 | 11.03 |  |  |
-| M81 Bensdorp Long Trend High Momentum | DATA BELUM CUKUP | 175 | 0 |  | 32% |  | 8.56 | 105 | 143 | -12.20 | 10.36 |  |  |
-| M137 Livermore System | DATA BELUM CUKUP | 204 | 0 |  | 35% |  | 4.22 | 37 | 129 | -7.09 | 7.82 |  |  |
-| M88 O'Neil Shakeout +3 | DATA BELUM CUKUP | 165 | 8 | 25% | 32% | 2.59 | 5.56 | 32 | 110 | -7.72 | 10.54 |  |  |
-| M145 Yum-Yum Continuation | DATA BELUM CUKUP | 276 | 0 |  | 25% |  | 80.48 | 356 | 105 | -13.00 | 4.21 |  |  |
-| M26 Garis Trend Undur 3 Sentuhan + Pecahan | DATA BELUM CUKUP | 134 | 0 |  | 50% |  | 5.17 | 39 | 102 | -1.59 | 2.20 |  |  |
-| M39 Radge Pecahan Bollinger 100 hari | DATA BELUM CUKUP | 261 | 0 |  | 37% |  | 9.11 | 96 | 98 | -15.35 | 4.63 |  |  |
-| M149 3-Step Pullback | DATA BELUM CUKUP | 223 | 0 |  | 19% |  | 59.37 | 273 | 94 | -8.17 | 5.22 |  |  |
-| M134 First Kiss After Daylight (Landry) | DATA BELUM CUKUP | 105 | 0 |  | 34% |  | 5.41 | 35 | 69 | -6.70 | 8.62 |  |  |
-| M29 EMA3 + RSI75 + Stokastik | DATA BELUM CUKUP | 98 | 0 |  | 18% |  | 3.22 | 35 | 69 | -3.67 | 4.74 |  |  |
-| M48 Cooper 1-2-3-4 | DATA BELUM CUKUP | 104 | 9 | 67% | 34% | 15.82 | 2.79 | 30 | 69 | -6.36 | 9.25 |  |  |
-| M117 Landry Pullback (high 2 bulan) | DATA BELUM CUKUP | 156 | 0 |  | 21% |  | 45.52 | 287 | 62 | -9.97 | 6.59 |  |  |
-| M147 Improved Three-Bar Pullback | DATA BELUM CUKUP | 158 | 0 |  | 31% |  | 91.01 | 442 | 60 | -14.81 | 2.01 |  |  |
-| M09 Volumatic VIDYA Pivot Retest | DATA BELUM CUKUP | 72 | 9 | 22% | 23% | -5.96 | 1.85 | 30 | 56 | -7.08 | 3.48 |  |  |
-| M68 Kell Base n' Break | DATA BELUM CUKUP | 74 | 0 |  | 36% |  | 1.35 | 35 | 44 | -8.54 | 4.76 |  |  |
-| M152 Spike & Ledge | DATA BELUM CUKUP | 109 | 0 |  | 52% |  | 3.20 | 36 | 37 | -10.30 | -0.11 |  |  |
-| M05 MACD Divergence + Pengesahan | DATA BELUM CUKUP | 60 | 0 |  | 35% |  | 10.85 | 108 | 33 | -10.23 | 2.83 |  |  |
-| M59 Anjakan Julat RSI | DATA BELUM CUKUP | 60 | 0 |  | 34% |  | 3.10 | 37 | 33 | -10.17 | 4.70 |  |  |
-| M107 Golden Cross SMA50/200 | DATA BELUM CUKUP | 59 | 0 |  | 32% |  | 15.43 | 110 | 30 | -11.01 | 1.59 |  |  |
-| M142 Pecahan volum dari dasar (底部放量) | DATA BELUM CUKUP | 69 | 0 |  | 41% |  | 6.85 | 44 | 27 | -10.55 | 6.74 |  |  |
-| M141 First Thrust (Landry) | DATA BELUM CUKUP | 44 | 0 |  | 39% |  | 4.05 | 37 | 25 | -12.48 | 5.57 |  |  |
-| M78 Alvarez Pecahan Mingguan DTAYS | DATA BELUM CUKUP | 33 | 0 |  | 32% |  | 3.17 | 40 | 25 | -9.03 | 9.97 |  |  |
-| M144 Screw Bar | DATA BELUM CUKUP | 24 | 3 | 33% | 41% | -4.04 | 7.68 | 23 | 22 | -2.35 | 4.72 |  |  |
-| M129 Wick Play | DATA BELUM CUKUP | 45 | 0 |  | 38% |  | 2.60 | 38 | 20 | -11.35 | 5.20 |  |  |
-| M126 Hidden Smash Day (beli, Larry Williams) | DATA BELUM CUKUP | 30 | 0 |  | 35% |  | 5.15 | 33 | 19 | -7.40 | 6.30 |  |  |
-| M120 Reversal New Highs | DATA BELUM CUKUP | 21 | 9 | 33% | 27% | 0.04 | 1.15 | 28 | 17 | -4.82 | 9.40 |  |  |
-| M84 Jarak purata bergerak MAD 21/200 | DATA BELUM CUKUP | 25 | 0 |  | 37% |  | 3.71 | 26 | 14 | -7.98 | 10.29 |  |  |
-| M87 IBD Tapak Menaik | DATA BELUM CUKUP | 16 | 7 | 43% | 32% | 2.36 | 3.49 | 30 | 12 | -8.19 | 14.01 |  |  |
-| M135 3rd Watch | DATA BELUM CUKUP | 18 | 0 |  | 39% |  | 2.05 | 35 | 10 | -17.07 | 5.44 |  |  |
-| M52 Radge Weekend Trend Trader | DATA BELUM CUKUP | 9 | 0 |  | 37% |  | 5.19 | 37 | 9 | -13.59 |  |  |  |
-| M41 FW Penyatuan Mingguan | DATA BELUM CUKUP | 35 | 0 |  | 36% |  | 15.03 | 117 | 8 | -13.37 | 0.44 |  |  |
-| M130 多方炮 (dua lilin hijau mengapit satu merah) | DATA BELUM CUKUP | 21 | 0 |  | 25% |  | 92.22 | 261 | 7 | -13.96 | 4.52 |  |  |
-| M157 Consolidation Pivot Breakout (versi angka) | DATA BELUM CUKUP | 12 | 0 |  | 14% |  | 32.05 | 179 | 6 | -7.22 | 1.95 |  |  |
-| M96 Momo India: Ranking Sharpe 3/6/12 bulan | DATA BELUM CUKUP | 13 | 0 |  | 43% |  | 12.18 | 54 | 6 | -13.20 | 2.61 |  |  |
-| M38 Darvas Kotak | DATA BELUM CUKUP | 34 | 0 |  | 49% |  | 18.79 | 210 | 5 | -18.96 | -0.82 |  |  |
-| M121 High 2 bull flag (Brooks) | DATA BELUM CUKUP | 16 | 0 |  | 47% |  | 2.47 | 49 | 4 | -16.77 | 4.17 |  |  |
-| M37 Weinstein Peringkat 2 | DATA BELUM CUKUP | 9 | 0 |  | 41% |  | 5.49 | 42 | 4 | -6.78 | 1.35 |  |  |
-| M45 High 52 Minggu (George & Hwang) | DATA BELUM CUKUP | 12 | 0 |  | 32% |  | 12.81 | 61 | 4 | -9.63 | 5.18 |  |  |
-| M64 O'Neil Tiga Minggu Ketat | DATA BELUM CUKUP | 6 | 3 | 33% | 34% | 5.17 | 1.68 | 31 | 3 | -5.14 | 9.08 |  |  |
-| M07 Qullamaggie Breakout | DATA BELUM CUKUP | 2 | 2 | 0% | 20% | -3.04 | 1.05 | 8 | 2 | -3.04 |  |  |  |
-| M138 直升机空中加油 (Helikopter isi minyak di udara) | DATA BELUM CUKUP | 11 | 0 |  | 45% |  | 4.60 | 46 | 1 | -9.77 | 1.17 |  |  |
-| M51 O'Neil Cawan & Pemegang | DATA BELUM CUKUP | 4 | 0 |  | 39% |  | 3.12 | 35 | 1 | -7.27 | 6.47 |  |  |
-| M56 Gray & Vogel Momentum Lancar (FIP) | DATA BELUM CUKUP | 4 | 0 |  | 43% |  | 19.93 | 72 | 1 | -20.00 | 3.52 |  |  |
-| M104 High Tight Flag / Power Play | DATA BELUM CUKUP | 2 | 0 |  | 35% |  | 5.62 | 33 | 0 |  | 25.27 |  |  |
-| M24 Rotasi Momentum ROC12 + SMA200 | DATA BELUM CUKUP | 1 | 0 |  | 54% |  | 28.88 | 65 | 0 |  | 4.68 |  |  |
-| M94 Pecutan Momentum (Chen, Yu & Wang) | DATA BELUM CUKUP | 23 | 0 |  | 63% |  | 24.04 | 121 | 0 |  | -0.53 |  |  |
-| M18 EMA9/21 Pullback | SELARI | 451 | 350 | 23% | 26% | -0.29 | 0.40 | 7 | 390 | -1.06 | 6.63 | -1.0 | -1.7 |
-| N28X16  | SELARI | 391 | 243 | 36% |  | -1.11 |  |  | 344 | -1.67 | 6.88 |  |  |
-| N28X36  | SELARI | 398 | 249 | 41% |  | -1.36 |  |  | 344 | -1.72 | 5.38 |  |  |
-| N74X16  | SELARI | 370 | 230 | 45% |  | -0.36 |  |  | 334 | -1.33 | 9.60 |  |  |
-| M35 Pocket Pivot Morales & Kacher | SELARI | 379 | 296 | 25% | 28% | -0.21 | 0.29 | 9 | 330 | -0.75 | 3.93 | -1.2 | -1.1 |
-| N08X16  | SELARI | 417 | 260 | 38% |  | -0.18 |  |  | 320 | -2.37 | 7.22 |  |  |
-| N08X36  | SELARI | 408 | 259 | 29% |  | -1.12 |  |  | 320 | -3.07 | 7.64 |  |  |
-| M49 Ichimoku (Tutup Atas Awan + Tenkan Silang Kijun) | SELARI | 402 | 22 | 27% | 23% | -0.39 | 3.99 | 34 | 290 | -4.96 | 7.39 | 0.4 | -2.0 |
-| N113X16  | SELARI | 356 | 214 | 46% |  | -0.10 |  |  | 282 | -1.99 | 5.80 |  |  |
-| N41X16  | SELARI | 403 | 250 | 40% |  | -0.80 |  |  | 279 | -2.69 | 5.80 |  |  |
-| N56X16  | SELARI | 388 | 244 | 38% |  | -0.83 |  |  | 279 | -3.21 | 7.06 |  |  |
-| N76X16  | SELARI | 370 | 230 | 40% |  | -0.26 |  |  | 278 | -2.14 | 6.10 |  |  |
-| N113X36  | SELARI | 356 | 214 | 44% |  | 0.28 |  |  | 277 | -2.33 | 6.19 |  |  |
-| N56X36  | SELARI | 386 | 244 | 34% |  | -1.45 |  |  | 268 | -4.22 | 7.42 |  |  |
-| N29X16  | SELARI | 393 | 244 | 37% |  | -1.23 |  |  | 266 | -3.67 | 5.58 |  |  |
-| N41X36  | SELARI | 400 | 248 | 32% |  | -0.56 |  |  | 265 | -3.94 | 7.08 |  |  |
-| N24X36  | SELARI | 380 | 240 | 33% |  | -1.65 |  |  | 251 | -4.32 | 6.54 |  |  |
-| N45X16  | SELARI | 375 | 233 | 42% |  | 0.19 |  |  | 243 | -3.16 | 6.18 |  |  |
-| M25 VWAP Wave (proksi harian) | SELARI | 276 | 207 | 26% | 30% | -0.10 | 0.42 | 10 | 240 | -0.89 | 3.92 | -1.3 | -0.9 |
-| M105 Supertrend tulen | SELARI | 403 | 56 | 48% | 39% | 1.84 | 2.44 | 32 | 237 | -6.76 | 6.26 | 1.4 | -0.5 |
-| N48X36  | SELARI | 311 | 194 | 46% |  | -0.16 |  |  | 235 | -1.87 | 3.98 |  |  |
-| N75X17  | SELARI | 369 | 229 | 40% |  | -1.89 |  |  | 231 | 1.17 | -4.03 |  |  |
-| N76X36  | SELARI | 370 | 230 | 23% |  | -1.04 |  |  | 231 | -5.31 | 7.06 |  |  |
-| N56X17  | SELARI | 384 | 244 | 37% |  | -1.33 |  |  | 230 | -2.15 | 1.79 |  |  |
-| N42X36  | SELARI | 304 | 195 | 42% |  | -1.51 |  |  | 228 | -2.66 | 7.34 |  |  |
-| N36X16  | SELARI | 359 | 220 | 40% |  | -1.27 |  |  | 227 | -3.89 | 5.40 |  |  |
-| N29X36  | SELARI | 387 | 242 | 27% |  | -1.58 |  |  | 226 | -6.58 | 7.08 |  |  |
-| N54X36  | SELARI | 381 | 238 | 31% |  | -1.29 |  |  | 226 | -6.04 | 7.04 |  |  |
-| N42X16  | SELARI | 307 | 198 | 44% |  | -1.37 |  |  | 224 | -2.61 | 6.49 |  |  |
-| N45X36  | SELARI | 373 | 232 | 40% |  | -0.86 |  |  | 218 | -5.66 | 7.33 |  |  |
-| N27X16  | SELARI | 369 | 230 | 37% |  | -0.96 |  |  | 217 | -3.34 | 4.16 |  |  |
-| N36X36  | SELARI | 359 | 220 | 38% |  | -0.97 |  |  | 214 | -4.61 | 5.67 |  |  |
-| N28X14  | SELARI | 382 | 242 | 38% |  | -2.10 |  |  | 207 | 0.45 | -2.07 |  |  |
-| N09X36  | SELARI | 343 | 215 | 26% |  | -1.52 |  |  | 200 | -5.45 | 5.78 |  |  |
-| N36X14  | SELARI | 360 | 220 | 36% |  | -1.80 |  |  | 199 | -1.77 | 0.36 |  |  |
-| N43X36  | SELARI | 344 | 216 | 26% |  | -1.77 |  |  | 199 | -5.92 | 5.69 |  |  |
-| N47X16  | SELARI | 353 | 220 | 34% |  | -1.41 |  |  | 198 | -5.26 | 5.48 |  |  |
-| N24X17  | SELARI | 363 | 240 | 38% |  | -2.05 |  |  | 197 | -2.51 | 1.35 |  |  |
-| N75X14  | SELARI | 369 | 229 | 52% |  | -1.04 |  |  | 196 | 4.53 | -4.83 |  |  |
-| N53X36  | SELARI | 301 | 236 | 34% |  | -2.47 |  |  | 181 | -5.82 | 5.64 |  |  |
-| N25X36  | SELARI | 313 | 233 | 34% |  | -2.13 |  |  | 180 | -6.11 | 5.76 |  |  |
-| N47X36  | SELARI | 352 | 220 | 30% |  | -2.10 |  |  | 180 | -6.76 | 5.36 |  |  |
-| N42X17  | SELARI | 301 | 195 | 44% |  | -1.36 |  |  | 177 | 0.14 | -0.23 |  |  |
-| N27X36  | SELARI | 370 | 230 | 35% |  | -1.11 |  |  | 176 | -6.45 | 5.46 |  |  |
-| N24X16  | SELARI | 352 | 240 | 31% |  | -1.35 |  |  | 168 | -6.89 | 5.59 |  |  |
-| N54X16  | SELARI | 393 | 244 | 33% |  | -0.92 |  |  | 165 | -7.79 | 5.10 |  |  |
-| N68X16  | SELARI | 269 | 167 | 39% |  | -0.94 |  |  | 161 | -4.53 | 5.13 |  |  |
-| N07X16  | SELARI | 285 | 178 | 37% |  | -2.10 |  |  | 160 | -6.34 | 5.58 |  |  |
-| N40X16  | SELARI | 281 | 171 | 43% |  | -0.50 |  |  | 160 | -3.26 | 4.74 |  |  |
-| N07X36  | SELARI | 281 | 177 | 32% |  | -2.07 |  |  | 156 | -7.08 | 6.08 |  |  |
-| N42X14  | SELARI | 293 | 191 | 47% |  | -0.63 |  |  | 154 | 1.52 | -0.04 |  |  |
-| N68X36  | SELARI | 265 | 167 | 36% |  | -1.16 |  |  | 154 | -5.66 | 5.18 |  |  |
-| N53X16  | SELARI | 279 | 235 | 29% |  | -2.22 |  |  | 153 | -6.94 | 5.98 |  |  |
-| N25X16  | SELARI | 294 | 233 | 31% |  | -1.70 |  |  | 151 | -7.02 | 5.88 |  |  |
-| N25X17  | SELARI | 291 | 233 | 36% |  | -2.18 |  |  | 146 | -3.16 | 0.75 |  |  |
-| M33 Supertrend + SMA10 | SELARI | 227 | 12 | 42% | 40% | -0.23 | 1.65 | 33 | 139 | -7.46 | 4.59 | 0.1 | -0.6 |
-| N22X14  | SELARI | 284 | 171 | 28% |  | -1.89 |  |  | 139 | -3.99 | 2.15 |  |  |
-| N53X17  | SELARI | 274 | 231 | 36% |  | -2.56 |  |  | 137 | -3.27 | 0.44 |  |  |
-| M151 Outside Bar Failure | SELARI | 194 | 54 | 28% | 27% | 0.69 | 1.93 | 26 | 134 | -4.43 | 6.54 | 0.2 | -0.8 |
-| N22X36  | SELARI | 282 | 170 | 36% |  | -1.94 |  |  | 134 | -7.50 | 4.86 |  |  |
-| N33X14  | SELARI | 260 | 171 | 31% |  | -1.46 |  |  | 134 | -3.42 | 2.27 |  |  |
-| N22X16  | SELARI | 284 | 170 | 38% |  | -2.22 |  |  | 131 | -7.24 | 4.34 |  |  |
-| N28X17  | SELARI | 382 | 242 | 38% |  | -1.60 |  |  | 131 | -1.44 | -0.56 |  |  |
-| M34 Carter TTM Squeeze | SELARI | 181 | 56 | 39% | 34% | -0.15 | 2.38 | 30 | 129 | -4.79 | 8.45 | 0.9 | -1.7 |
-| M30 BB Free Bar + Himpitan 50/2.5 | SELARI | 162 | 14 | 29% | 37% | -0.27 | 3.80 | 34 | 116 | -6.84 | 9.01 | -0.6 | -1.8 |
-| N40X36  | SELARI | 251 | 150 | 28% |  | -1.87 |  |  | 116 | -6.68 | 4.66 |  |  |
-| M23 Breitstein Kapitulasi + Kesinambungan | SELARI | 127 | 106 | 25% | 22% | 0.06 | 0.55 | 10 | 114 | -1.22 | 9.67 | 0.8 | -0.7 |
-| N33X16  | SELARI | 259 | 171 | 35% |  | -2.57 |  |  | 114 | -8.92 | 4.26 |  |  |
-| N38X36  | SELARI | 193 | 112 | 21% |  | -3.12 |  |  | 112 | -6.61 | 3.68 |  |  |
-| N33X36  | SELARI | 256 | 168 | 38% |  | -1.90 |  |  | 106 | -9.30 | 4.55 |  |  |
-| M01 Bollinger Band + RSI | SELARI | 162 | 85 | 60% | 67% | 0.83 | 2.22 | 22 | 101 | 4.62 | -5.45 | -1.3 | -0.8 |
-| M06 Minervini VCP Breakout | SELARI | 126 | 33 | 33% | 33% | -0.29 | 2.49 | 29 | 88 | -7.18 | 7.52 | 0.0 | -1.3 |
-| N202X36  | SELARI | 157 | 87 | 40% |  | 1.16 |  |  | 81 | -4.55 | 5.66 |  |  |
-| M132 Ascending Scallop (Bulkowski) | SELARI | 109 | 40 | 40% | 42% | -1.84 | 0.98 | 29 | 79 | -6.04 | 4.37 | -0.3 | -1.8 |
-| M133 Bull Hook (Crabel) | SELARI | 90 | 63 | 38% | 41% | -0.43 | 0.68 | 10 | 79 | -1.04 | 4.09 | -0.5 | -1.3 |
-| M146 3-Bar Momentum Pattern | SELARI | 103 | 45 | 29% | 27% | -0.06 | 2.66 | 26 | 72 | -4.36 | 9.88 | 0.2 | -2.0 |
-| M27 Price Action 4 Tiang | SELARI | 85 | 65 | 31% | 35% | -0.22 | 0.36 | 7 | 72 | -0.30 | 0.38 | -0.8 | -0.6 |
-| N37X17  | SELARI | 117 | 89 | 46% |  | 0.36 |  |  | 72 | -1.58 | 3.71 |  |  |
-| N31X36  | SELARI | 198 | 151 | 36% |  | -2.60 |  |  | 71 | -11.10 | 3.94 |  |  |
-| N57X16  | SELARI | 133 | 95 | 24% |  | -4.70 |  |  | 69 | -8.58 | 3.46 |  |  |
-| N37X16  | SELARI | 114 | 89 | 45% |  | -0.66 |  |  | 67 | -5.88 | 7.82 |  |  |
-| N37X36  | SELARI | 115 | 89 | 42% |  | -0.12 |  |  | 66 | -5.85 | 8.15 |  |  |
-| N57X36  | SELARI | 132 | 95 | 28% |  | -4.19 |  |  | 63 | -9.92 | 4.51 |  |  |
-| M100 Bulkowski Segi Empat & Segi Tiga Menaik | SELARI | 84 | 36 | 50% | 46% | 0.02 | 1.32 | 29 | 62 | -1.28 | 0.62 | 0.4 | -0.9 |
-| N35X36  | SELARI | 146 | 119 | 37% |  | -2.26 |  |  | 62 | -10.22 | 4.88 |  |  |
-| N37X14  | SELARI | 112 | 88 | 40% |  | -0.25 |  |  | 61 | -1.46 | 1.58 |  |  |
-| N50X14  | SELARI | 98 | 69 | 52% |  | 0.78 |  |  | 58 | 1.42 | 0.46 |  |  |
-| N80X36  | SELARI | 130 | 105 | 37% |  | -2.38 |  |  | 55 | -10.35 | 5.01 |  |  |
-| N50X17  | SELARI | 98 | 69 | 49% |  | 0.10 |  |  | 48 | -1.15 | 2.31 |  |  |
-| N39X36  | SELARI | 103 | 60 | 33% |  | -3.93 |  |  | 44 | -9.55 | 3.40 |  |  |
-| N64X17  | SELARI | 83 | 61 | 51% |  | -0.28 |  |  | 44 | -1.57 | 1.72 |  |  |
-| N06X36  | SELARI | 70 | 49 | 12% |  | -4.22 |  |  | 41 | -6.94 | 0.80 |  |  |
-| N124X36  | SELARI | 77 | 60 | 37% |  | -1.01 |  |  | 41 | -7.31 | 9.97 |  |  |
-| N201X36  | SELARI | 118 | 51 | 27% |  | -2.26 |  |  | 40 | -7.81 | 3.56 |  |  |
-| N64X36  | SELARI | 82 | 61 | 49% |  | -0.13 |  |  | 38 | -6.82 | 6.79 |  |  |
-| M67 Rayner Teo: Ujian Ketiga pada Purata 50 | SELARI | 53 | 16 | 12% | 30% | -0.44 | 1.90 | 24 | 37 | -5.93 | 8.29 | -1.5 | -0.6 |
-| N64X16  | SELARI | 82 | 61 | 48% |  | -0.98 |  |  | 37 | -7.14 | 5.77 |  |  |
-| N51X36  | SELARI | 62 | 38 | 26% |  | -3.04 |  |  | 36 | -6.10 | 4.61 |  |  |
-| N64X14  | SELARI | 81 | 61 | 46% |  | -0.47 |  |  | 36 | -1.53 | 1.53 |  |  |
-| M46 Jurang Naik Boleh Beli (Buyable Gap Up) | SELARI | 41 | 30 | 20% | 23% | -0.00 | 2.81 | 22 | 32 | -4.34 | 14.34 | -0.4 | -1.3 |
-| N51X16  | SELARI | 58 | 37 | 27% |  | -2.92 |  |  | 30 | -7.18 | 3.98 |  |  |
-| N66X36  | SELARI | 79 | 64 | 44% |  | -2.61 |  |  | 30 | -13.55 | 6.34 |  |  |
-| N119X13  | SELARI | 368 | 228 | 45% |  | -1.49 |  |  | 29 | 13.31 | -1.41 |  |  |
-| N65X14  | SELARI | 39 | 34 | 38% |  | -1.47 |  |  | 16 | -3.82 | 0.62 |  |  |
-| N16X13  | SELARI | 343 | 213 | 44% |  | -1.40 |  |  | 15 | 24.79 | -1.33 |  |  |
-| N203X36  | SELARI | 51 | 24 | 33% |  | -2.31 |  |  | 15 | -12.56 | 4.09 |  |  |
-| N204X36  | SELARI | 37 | 21 | 48% |  | 6.49 |  |  | 15 | -5.01 | 7.91 |  |  |
-| N65X36  | SELARI | 39 | 34 | 47% |  | -0.76 |  |  | 13 | -14.90 | 6.56 |  |  |
-| N19X13  | SELARI | 183 | 123 | 51% |  | 1.15 |  |  | 7 | 40.62 | 0.41 |  |  |
-| N73X13  | SELARI | 304 | 192 | 43% |  | -1.56 |  |  | 7 | 28.83 | -1.43 |  |  |
-| N75X13  | SELARI | 369 | 229 | 41% |  | -1.24 |  |  | 7 | 33.27 | -1.27 |  |  |
-| N55X13  | SELARI | 273 | 173 | 45% |  | -1.24 |  |  | 6 | 16.69 | -0.93 |  |  |
-| N119X15  | SELARI | 367 | 227 | 42% |  | -1.33 |  |  | 1 | 2.28 | -0.11 |  |  |
-| N16X15  | SELARI | 343 | 213 | 44% |  | -0.98 |  |  | 1 | 10.32 | 0.06 |  |  |
-| N42X15  | SELARI | 276 | 187 | 51% |  | 1.35 |  |  | 1 | 0.13 | 1.83 |  |  |
-| N75X15  | SELARI | 369 | 229 | 41% |  | -1.06 |  |  | 1 | 0.51 | -0.51 |  |  |
-| N124X15  | SELARI | 74 | 59 | 58% |  | 5.45 |  |  | 0 |  | 5.66 |  |  |
+| M14 Walking with the Whales | AMARAN | 557 | 332 | 9% | 21% | -0.77 | 1.52 | 15 | 476 | -2.11 | 9.06 | -5.6 | -4.8 |
+| M159 Heikin-Ashi Trend | AMARAN | 516 | 426 | 35% | 40% | -0.66 | 0.17 | 6 | 462 | -0.70 | 0.07 | -2.3 | -2.0 |
+| M20 EMA10/15 Crossover + Sudut | AMARAN | 487 | 405 | 29% | 39% | -0.97 | 0.22 | 7 | 427 | -0.98 | 0.18 | -4.1 | -3.8 |
+| M13 Garis Trend Action/Safety Line | AMARAN | 529 | 371 | 29% | 34% | -1.10 | 0.97 | 11 | 423 | -2.10 | 3.91 | -2.4 | -3.9 |
+| M92 CCI-50 | AMARAN | 539 | 377 | 41% | 49% | -1.57 | 1.17 | 13 | 421 | -2.06 | 1.80 | -3.1 | -6.6 |
+| M03 BB Break + Divergence RSI | AMARAN | 518 | 412 | 53% | 56% | -1.05 | 0.58 | 8 | 417 | -0.76 | -2.15 | -1.2 | -4.1 |
+| M116 2/20 EMA Breakout (Landry) | AMARAN | 474 | 353 | 38% | 50% | -1.83 | 0.40 | 9 | 387 | -1.66 | 0.15 | -4.5 | -5.4 |
+| M102 Stockbee SLTB | AMARAN | 455 | 305 | 13% | 18% | -1.50 | 1.34 | 16 | 377 | -3.04 | 8.75 | -2.3 | -6.4 |
+| M70 Pecahan Hari Dalam | AMARAN | 422 | 323 | 9% | 11% | -0.35 | 0.84 | 10 | 372 | -1.57 | 9.71 | -1.2 | -3.2 |
+| M15 Break & Retest + Henti ATR | AMARAN | 472 | 316 | 32% | 33% | -0.43 | 1.08 | 12 | 371 | -1.72 | 3.97 | -0.6 | -2.8 |
+| M155 Market Cycle Strategy | AMARAN | 509 | 269 | 28% | 49% | -4.87 | 1.56 | 17 | 348 | -3.77 | 0.83 | -7.0 | -8.3 |
+| M161 EMA 10/21 + Supertrend (10,3) | AMARAN | 489 | 250 | 24% | 35% | -3.17 | 1.43 | 18 | 344 | -4.76 | 5.31 | -3.4 | -5.8 |
+| M08 SMA20 + SMA200 | AMARAN | 391 | 270 | 27% | 32% | -1.00 | 1.07 | 12 | 342 | -1.96 | 7.68 | -1.6 | -3.9 |
+| M19 Sneaky Pivot (proksi harian) | AMARAN | 388 | 302 | 33% | 44% | -1.94 | 0.27 | 11 | 324 | -2.01 | -0.21 | -3.9 | -4.0 |
+| M12 Parabolic SAR | AMARAN | 450 | 214 | 23% | 29% | -1.64 | 2.04 | 23 | 318 | -5.12 | 7.51 | -2.0 | -4.0 |
+| M156 Single Penetration (DiNapoli) | AMARAN | 344 | 289 | 40% | 52% | -1.07 | 0.69 | 9 | 316 | -0.73 | -0.71 | -3.8 | -3.2 |
+| M49 Ichimoku (Tutup Atas Awan + Tenkan Silang Kijun) | AMARAN | 420 | 67 | 16% | 23% | -1.53 | 3.99 | 34 | 309 | -4.76 | 6.39 | -1.3 | -3.9 |
+| M66 IBD Undur Pertama ke Purata 50 Hari | AMARAN | 396 | 215 | 23% | 28% | -2.00 | 1.71 | 19 | 301 | -3.75 | 6.20 | -1.6 | -5.1 |
+| M153 Range Leader | AMARAN | 322 | 258 | 38% | 43% | -1.34 | 0.18 | 6 | 288 | -1.34 | 0.25 | -1.5 | -3.0 |
+| M124 'Last' Stochastic Technique (ChartSchool) | AMARAN | 406 | 207 | 27% | 36% | -2.73 | 1.74 | 20 | 285 | -4.96 | 5.59 | -2.8 | -5.3 |
+| M55 Guppy GMMA | AMARAN | 392 | 127 | 13% | 26% | -3.30 | 2.71 | 28 | 278 | -5.15 | 6.34 | -3.2 | -5.6 |
+| M111 Sistem Volatiliti Wilder | AMARAN | 402 | 127 | 32% | 39% | -2.65 | 2.39 | 30 | 260 | -6.38 | 3.40 | -1.5 | -6.1 |
+| M25 VWAP Wave (proksi harian) | AMARAN | 286 | 236 | 24% | 30% | -0.23 | 0.42 | 10 | 254 | -0.72 | 3.04 | -2.0 | -1.2 |
+| M36 Turtle 55/20 | AMARAN | 360 | 130 | 25% | 32% | -2.90 | 2.65 | 30 | 250 | -6.12 | 5.90 | -1.8 | -6.6 |
+| M148 Natural Number Method | AMARAN | 287 | 229 | 20% | 35% | -2.58 | 0.50 | 10 | 246 | -2.77 | 3.61 | -4.8 | -7.9 |
+| M02 MACD + SMA200 | AMARAN | 313 | 181 | 29% | 44% | -2.81 | 0.66 | 14 | 243 | -2.81 | -1.13 | -4.0 | -3.6 |
+| M105 Supertrend tulen | AMARAN | 429 | 102 | 41% | 39% | 0.02 | 2.44 | 32 | 243 | -6.82 | 4.13 | 0.5 | -2.6 |
+| M99 Three Line Break | AMARAN | 327 | 206 | 28% | 40% | -1.02 | 1.17 | 16 | 231 | -3.78 | 6.44 | -3.5 | -2.2 |
+| M106 DMI Wilder | AMARAN | 250 | 197 | 24% | 32% | -1.55 | 1.01 | 12 | 223 | -2.77 | 8.43 | -2.3 | -4.3 |
+| M158 Doubly Adaptive Profit Targets | AMARAN | 350 | 90 | 31% | 34% | -2.46 | 2.94 | 30 | 222 | -5.64 | 4.11 | -0.7 | -5.2 |
+| M31 Band Walk (BB 20/2) | AMARAN | 351 | 95 | 34% | 43% | -1.78 | 3.30 | 32 | 222 | -5.94 | 4.77 | -1.8 | -3.3 |
+| M123 CCI Correction (Lambert, ChartSchool) | AMARAN | 226 | 226 | 20% | 28% | -1.62 | 0.92 | 10 | 218 | -2.14 | 12.39 | -2.4 | -8.9 |
+| M57 Landry Trend Knockout (TKO) | AMARAN | 267 | 180 | 14% | 21% | -2.41 | 1.55 | 18 | 218 | -4.04 | 11.02 | -2.4 | -6.7 |
+| M89 Chande 65sma-3cc | AMARAN | 310 | 155 | 23% | 34% | -3.14 | 1.83 | 26 | 215 | -5.33 | 3.39 | -3.0 | -6.0 |
+| M128 Inventory Retracement Bar (IRB, Rob Hoffman) | AMARAN | 273 | 193 | 28% | 34% | -1.16 | 0.55 | 12 | 213 | -2.22 | 4.69 | -1.7 | -3.1 |
+| M160 Measured Move Up | AMARAN | 221 | 155 | 30% | 32% | -1.15 | 0.44 | 8 | 195 | -1.36 | 4.04 | -0.5 | -3.2 |
+| M11 NR7 Breakout + Volume | AMARAN | 219 | 124 | 44% | 36% | -1.18 | 2.86 | 20 | 176 | -1.92 | 5.36 | 1.7 | -5.8 |
+| M119 180 Bullish (Cooper) | AMARAN | 243 | 130 | 18% | 27% | -2.74 | 1.17 | 18 | 173 | -3.63 | 3.47 | -2.3 | -5.8 |
+| M28 VWAP Separator + Kiss Pivot | AMARAN | 175 | 159 | 32% | 43% | -0.68 | 0.22 | 5 | 168 | -0.85 | -0.78 | -2.7 | -1.7 |
+| M122 Moving Momentum (ChartSchool) | AMARAN | 259 | 94 | 13% | 35% | -5.43 | 1.79 | 24 | 161 | -6.52 | 3.73 | -4.5 | -7.2 |
+| M90 Pring KST | AMARAN | 216 | 90 | 13% | 30% | -4.43 | 1.95 | 26 | 152 | -5.98 | 6.03 | -3.4 | -6.3 |
+| M74 Lulus Baharu Trend Template Minervini | AMARAN | 180 | 117 | 17% | 24% | -0.91 | 2.72 | 20 | 150 | -3.39 | 9.97 | -1.8 | -3.8 |
+| M151 Outside Bar Failure | AMARAN | 205 | 77 | 19% | 27% | -0.87 | 1.93 | 26 | 140 | -4.42 | 4.37 | -1.4 | -2.5 |
+| M33 Supertrend + SMA10 | AMARAN | 229 | 45 | 38% | 40% | -1.80 | 1.65 | 33 | 140 | -7.46 | 2.51 | -0.3 | -2.2 |
+| M131 Ross Hook (Joe Ross) | AMARAN | 255 | 70 | 20% | 30% | -1.85 | 2.35 | 30 | 138 | -6.72 | 5.27 | -1.8 | -3.0 |
+| M139 均线首次粘合向上发散 (MA berhimpun kali pertama, berkipas naik) | AMARAN | 201 | 93 | 32% | 51% | -3.81 | 1.31 | 19 | 138 | -3.99 | -1.08 | -3.6 | -4.1 |
+| M34 Carter TTM Squeeze | AMARAN | 197 | 87 | 32% | 34% | -1.33 | 2.38 | 30 | 133 | -4.64 | 5.65 | -0.3 | -2.8 |
+| M95 Nisbah Kebaharuan High 52 Minggu (Bhootra & Hur) | AMARAN | 182 | 94 | 17% | 32% | -2.77 | 2.68 | 29 | 131 | -5.87 | 6.60 | -3.1 | -5.1 |
+| M150 Trend Bar Failure (Brooks) | AMARAN | 152 | 113 | 25% | 37% | -1.31 | 0.54 | 13 | 130 | -2.09 | 2.44 | -2.7 | -2.9 |
+| M30 BB Free Bar + Himpitan 50/2.5 | AMARAN | 163 | 46 | 30% | 37% | -1.73 | 3.80 | 34 | 123 | -6.36 | 7.94 | -0.9 | -4.0 |
+| M76 Undercut & Rally pada Low Penting | AMARAN | 136 | 105 | 27% | 37% | -2.24 | 0.67 | 9 | 120 | -2.34 | 3.39 | -2.2 | -5.3 |
+| M01 Bollinger Band + RSI | AMARAN | 162 | 102 | 57% | 67% | 0.02 | 2.22 | 22 | 114 | 3.93 | -8.79 | -2.1 | -1.5 |
+| M04 BB Squeeze Breakout | AMARAN | 155 | 36 | 28% | 36% | -1.57 | 4.96 | 32 | 104 | -7.19 | 8.66 | -1.0 | -3.3 |
+| M154 HOLP (High of Low Period) | AMARAN | 193 | 58 | 16% | 39% | -5.47 | 1.93 | 27 | 103 | -8.03 | 2.29 | -3.7 | -4.3 |
+| M77 Undercut & Rally pada Purata Bergerak (MAU&R) | AMARAN | 121 | 71 | 21% | 25% | -1.01 | 2.69 | 15 | 96 | -2.76 | 7.30 | -0.7 | -3.6 |
+| M118 Expansion Pivot (Cooper) | AMARAN | 143 | 56 | 27% | 33% | -2.71 | 1.56 | 27 | 95 | -6.16 | 5.38 | -0.9 | -3.9 |
+| M127 Slingshot Bullish | AMARAN | 97 | 87 | 10% | 19% | -2.24 | 2.60 | 16 | 90 | -3.23 | 9.77 | -2.1 | -9.5 |
+| M50 Elder Triple Screen | AMARAN | 101 | 79 | 13% | 23% | -3.04 | 1.80 | 18 | 90 | -4.24 | 16.97 | -2.2 | -5.8 |
+| M132 Ascending Scallop (Bulkowski) | AMARAN | 112 | 64 | 28% | 42% | -4.49 | 0.98 | 29 | 87 | -5.42 | 3.81 | -2.2 | -4.7 |
+| M32 Momentum Burst | AMARAN | 117 | 58 | 16% | 25% | -2.69 | 3.57 | 22 | 83 | -5.47 | 8.89 | -1.6 | -4.0 |
+| M47 Holy Grail Raschke | AMARAN | 82 | 77 | 39% | 51% | -1.55 | 0.25 | 5 | 81 | -1.55 | 6.41 | -2.1 | -2.4 |
+| M146 3-Bar Momentum Pattern | AMARAN | 109 | 68 | 31% | 27% | -0.36 | 2.66 | 26 | 77 | -4.33 | 10.10 | 0.7 | -2.2 |
+| M09 Volumatic VIDYA Pivot Retest | AMARAN | 77 | 17 | 12% | 23% | -6.62 | 1.85 | 30 | 60 | -6.94 | 2.49 | -1.1 | -4.1 |
+| M91 Stochastic Pop (Bernstein/Steckler) | AMARAN | 62 | 42 | 29% | 42% | -3.75 | 1.63 | 18 | 49 | -4.40 | 4.29 | -1.7 | -2.2 |
+| M140 猎豹出击 (Serangan Cheetah) | AMARAN | 83 | 33 | 21% | 36% | -4.33 | 5.31 | 25 | 48 | -7.15 | 5.99 | -1.8 | -4.8 |
+| M115 Bow Tie (Landry) | AMARAN | 40 | 36 | 11% | 27% | -3.12 | 1.06 | 18 | 39 | -3.96 | 23.08 | -2.2 | -4.0 |
+| M67 Rayner Teo: Ujian Ketiga pada Purata 50 | AMARAN | 54 | 28 | 11% | 30% | -3.13 | 1.90 | 24 | 39 | -5.73 | 9.00 | -2.3 | -2.2 |
+| M143 장대양봉 이후 눌림목 / 5일선 매매 (Undur ke MA5 selepas lilin naik panjang) | AMARAN | 35 | 28 | 43% | 52% | -3.05 | 0.83 | 18 | 28 | -3.05 | 4.90 | -1.0 | -2.2 |
+| M120 Reversal New Highs | AMARAN | 21 | 14 | 21% | 27% | -3.52 | 1.15 | 28 | 17 | -4.82 | 9.87 | -0.5 | -2.1 |
+| M21 Marius 3 Persediaan (Pecahan+Jurang+Kesinambungan) | AMARAN | 19 | 16 | 25% | 26% | -1.27 | 2.57 | 8 | 17 | -1.81 | 5.34 | -0.1 | -4.5 |
+| M84 Jarak purata bergerak MAD 21/200 | AMARAN | 25 | 10 | 20% | 37% | -5.12 | 3.71 | 26 | 15 | -6.47 | 9.85 | -1.1 | -2.2 |
+| M44 Tapak Rata IBD | AMARAN | 17 | 11 | 27% | 30% | -4.04 | 0.39 | 28 | 14 | -5.79 | 11.39 | -0.2 | -2.6 |
+| M136 Short/Intermediate-term Low (Larry Williams) | DATA BELUM CUKUP | 473 | 0 |  | 24% |  | 112.90 | 343 | 218 | -10.26 | 3.43 |  |  |
+| M125 2-Bar Breakout | DATA BELUM CUKUP | 498 | 0 |  | 30% |  | 166.86 | 443 | 216 | -9.98 | 4.28 |  |  |
+| M80 Radge Saluran Purata Bergerak (MAC) | DATA BELUM CUKUP | 396 | 0 |  | 36% |  | 8.91 | 66 | 180 | -8.85 | 4.17 |  |  |
+| M79 Radge: 20% Flipper | DATA BELUM CUKUP | 360 | 0 |  | 40% |  | 6.25 | 60 | 171 | -10.40 | 3.67 |  |  |
+| M93 Bollinger Kaedah II: %b + MFI | DATA BELUM CUKUP | 360 | 0 |  | 36% |  | 8.20 | 62 | 171 | -7.29 | 3.71 |  |  |
+| M10 EMA3 + CCI + MACD | DATA BELUM CUKUP | 223 | 0 |  | 33% |  | 4.70 | 54 | 147 | -7.27 | 8.74 |  |  |
+| M81 Bensdorp Long Trend High Momentum | DATA BELUM CUKUP | 175 | 0 |  | 32% |  | 8.56 | 105 | 143 | -12.20 | 10.31 |  |  |
+| M137 Livermore System | DATA BELUM CUKUP | 211 | 0 |  | 35% |  | 4.22 | 37 | 134 | -6.88 | 7.35 |  |  |
+| M145 Yum-Yum Continuation | DATA BELUM CUKUP | 283 | 0 |  | 25% |  | 80.48 | 356 | 108 | -12.91 | 2.84 |  |  |
+| M26 Garis Trend Undur 3 Sentuhan + Pecahan | DATA BELUM CUKUP | 136 | 0 |  | 50% |  | 5.17 | 39 | 105 | -1.67 | 0.35 |  |  |
+| M39 Radge Pecahan Bollinger 100 hari | DATA BELUM CUKUP | 268 | 0 |  | 37% |  | 9.11 | 96 | 101 | -15.33 | 3.47 |  |  |
+| M149 3-Step Pullback | DATA BELUM CUKUP | 238 | 0 |  | 19% |  | 59.37 | 273 | 96 | -8.10 | 3.23 |  |  |
+| M29 EMA3 + RSI75 + Stokastik | DATA BELUM CUKUP | 104 | 3 | 0% | 18% | -3.79 | 3.22 | 35 | 76 | -3.54 | 4.47 |  |  |
+| M134 First Kiss After Daylight (Landry) | DATA BELUM CUKUP | 108 | 6 | 17% | 34% | -5.40 | 5.41 | 35 | 72 | -6.29 | 5.75 |  |  |
+| M117 Landry Pullback (high 2 bulan) | DATA BELUM CUKUP | 162 | 0 |  | 21% |  | 45.52 | 287 | 63 | -9.95 | 5.28 |  |  |
+| M147 Improved Three-Bar Pullback | DATA BELUM CUKUP | 166 | 0 |  | 31% |  | 91.01 | 442 | 61 | -14.80 | -0.46 |  |  |
+| M68 Kell Base n' Break | DATA BELUM CUKUP | 77 | 6 | 17% | 36% | -2.60 | 1.35 | 35 | 48 | -8.35 | 3.97 |  |  |
+| M152 Spike & Ledge | DATA BELUM CUKUP | 122 | 0 |  | 52% |  | 3.20 | 36 | 43 | -8.67 | -1.14 |  |  |
+| M59 Anjakan Julat RSI | DATA BELUM CUKUP | 67 | 0 |  | 34% |  | 3.10 | 37 | 35 | -9.99 | 4.29 |  |  |
+| M05 MACD Divergence + Pengesahan | DATA BELUM CUKUP | 65 | 0 |  | 35% |  | 10.85 | 108 | 33 | -10.23 | 0.85 |  |  |
+| M107 Golden Cross SMA50/200 | DATA BELUM CUKUP | 64 | 0 |  | 32% |  | 15.43 | 110 | 33 | -10.66 | 0.66 |  |  |
+| M142 Pecahan volum dari dasar (底部放量) | DATA BELUM CUKUP | 69 | 0 |  | 41% |  | 6.85 | 44 | 33 | -9.35 | 6.75 |  |  |
+| M141 First Thrust (Landry) | DATA BELUM CUKUP | 58 | 0 |  | 39% |  | 4.05 | 37 | 25 | -12.48 | 1.01 |  |  |
+| M78 Alvarez Pecahan Mingguan DTAYS | DATA BELUM CUKUP | 33 | 0 |  | 32% |  | 3.17 | 40 | 25 | -9.03 | 12.21 |  |  |
+| M144 Screw Bar | DATA BELUM CUKUP | 24 | 9 | 11% | 41% | -3.85 | 7.68 | 23 | 22 | -2.35 | 3.32 |  |  |
+| M126 Hidden Smash Day (beli, Larry Williams) | DATA BELUM CUKUP | 31 | 6 | 0% | 35% | -6.47 | 5.15 | 33 | 20 | -6.71 | 8.61 |  |  |
+| M129 Wick Play | DATA BELUM CUKUP | 46 | 0 |  | 38% |  | 2.60 | 38 | 20 | -11.35 | 3.97 |  |  |
+| M07 Qullamaggie Breakout | DATA BELUM CUKUP | 18 | 2 | 0% | 20% | -3.04 | 1.05 | 8 | 12 | -2.34 | -0.53 |  |  |
+| M87 IBD Tapak Menaik | DATA BELUM CUKUP | 16 | 9 | 33% | 32% | 1.58 | 3.49 | 30 | 12 | -8.19 | 16.27 |  |  |
+| M135 3rd Watch | DATA BELUM CUKUP | 19 | 1 | 0% | 39% | -6.81 | 2.05 | 35 | 11 | -15.73 | 4.52 |  |  |
+| M52 Radge Weekend Trend Trader | DATA BELUM CUKUP | 19 | 9 | 0% | 37% | -13.59 | 5.19 | 37 | 9 | -13.59 | 3.98 |  |  |
+| M41 FW Penyatuan Mingguan | DATA BELUM CUKUP | 35 | 0 |  | 36% |  | 15.03 | 117 | 8 | -13.37 | -2.04 |  |  |
+| M130 多方炮 (dua lilin hijau mengapit satu merah) | DATA BELUM CUKUP | 24 | 0 |  | 25% |  | 92.22 | 261 | 7 | -13.96 | 1.89 |  |  |
+| M96 Momo India: Ranking Sharpe 3/6/12 bulan | DATA BELUM CUKUP | 13 | 0 |  | 43% |  | 12.18 | 54 | 7 | -13.38 | 3.43 |  |  |
+| M157 Consolidation Pivot Breakout (versi angka) | DATA BELUM CUKUP | 16 | 0 |  | 14% |  | 32.05 | 179 | 6 | -7.22 | 0.12 |  |  |
+| M38 Darvas Kotak | DATA BELUM CUKUP | 34 | 0 |  | 49% |  | 18.79 | 210 | 5 | -18.96 | -1.84 |  |  |
+| M121 High 2 bull flag (Brooks) | DATA BELUM CUKUP | 18 | 0 |  | 47% |  | 2.47 | 49 | 4 | -16.77 | 2.93 |  |  |
+| M37 Weinstein Peringkat 2 | DATA BELUM CUKUP | 9 | 0 |  | 41% |  | 5.49 | 42 | 4 | -6.78 | -0.57 |  |  |
+| M45 High 52 Minggu (George & Hwang) | DATA BELUM CUKUP | 12 | 0 |  | 32% |  | 12.81 | 61 | 4 | -9.63 | 2.80 |  |  |
+| M64 O'Neil Tiga Minggu Ketat | DATA BELUM CUKUP | 6 | 3 | 33% | 34% | 5.46 | 1.68 | 31 | 3 | -5.14 | 13.64 |  |  |
+| M138 直升机空中加油 (Helikopter isi minyak di udara) | DATA BELUM CUKUP | 26 | 0 |  | 45% |  | 4.60 | 46 | 1 | -9.77 | -1.32 |  |  |
+| M51 O'Neil Cawan & Pemegang | DATA BELUM CUKUP | 4 | 0 |  | 39% |  | 3.12 | 35 | 1 | -7.27 | 7.07 |  |  |
+| M56 Gray & Vogel Momentum Lancar (FIP) | DATA BELUM CUKUP | 4 | 0 |  | 43% |  | 19.93 | 72 | 1 | -20.00 | -3.11 |  |  |
+| M104 High Tight Flag / Power Play | DATA BELUM CUKUP | 3 | 0 |  | 35% |  | 5.62 | 33 | 0 |  | 15.44 |  |  |
+| M24 Rotasi Momentum ROC12 + SMA200 | DATA BELUM CUKUP | 1 | 0 |  | 54% |  | 28.88 | 65 | 0 |  | 1.30 |  |  |
+| M94 Pecutan Momentum (Chen, Yu & Wang) | DATA BELUM CUKUP | 23 | 0 |  | 63% |  | 24.04 | 121 | 0 |  | -0.65 |  |  |
+| M73 ADX(5) > 40 + Julat Terkecil 6 Hari | SELARI | 553 | 464 | 61% | 63% | -0.27 | 0.18 | 5 | 513 | -0.02 | -2.71 | -1.1 | -1.6 |
+| M18 EMA9/21 Pullback | SELARI | 479 | 394 | 23% | 26% | -0.28 | 0.40 | 7 | 441 | -1.03 | 7.83 | -1.2 | -1.8 |
+| N28X36  | SELARI | 438 | 289 | 39% |  | -1.27 |  |  | 384 | -1.57 | 4.98 |  |  |
+| N28X16  | SELARI | 431 | 283 | 36% |  | -0.96 |  |  | 379 | -1.53 | 6.01 |  |  |
+| N74X16  | SELARI | 410 | 270 | 44% |  | -0.58 |  |  | 369 | -1.23 | 8.72 |  |  |
+| N08X36  | SELARI | 455 | 301 | 27% |  | -1.34 |  |  | 368 | -2.74 | 7.55 |  |  |
+| N08X16  | SELARI | 467 | 302 | 34% |  | -0.57 |  |  | 365 | -2.15 | 6.34 |  |  |
+| M35 Pocket Pivot Morales & Kacher | SELARI | 382 | 319 | 24% | 28% | -0.30 | 0.29 | 9 | 344 | -0.81 | 4.78 | -1.6 | -1.4 |
+| N41X16  | SELARI | 445 | 291 | 39% |  | -0.76 |  |  | 312 | -2.54 | 4.78 |  |  |
+| N56X16  | SELARI | 428 | 286 | 33% |  | -1.10 |  |  | 309 | -2.97 | 5.55 |  |  |
+| N56X36  | SELARI | 426 | 284 | 29% |  | -1.61 |  |  | 307 | -3.78 | 6.58 |  |  |
+| N41X36  | SELARI | 443 | 289 | 29% |  | -0.86 |  |  | 306 | -3.55 | 6.21 |  |  |
+| N76X16  | SELARI | 410 | 270 | 38% |  | -0.28 |  |  | 306 | -2.02 | 4.89 |  |  |
+| N113X16  | SELARI | 392 | 255 | 42% |  | -0.53 |  |  | 305 | -1.93 | 4.75 |  |  |
+| N113X36  | SELARI | 391 | 255 | 39% |  | -0.39 |  |  | 305 | -2.27 | 5.55 |  |  |
+| N29X16  | SELARI | 438 | 286 | 34% |  | -1.33 |  |  | 300 | -3.37 | 4.38 |  |  |
+| N24X36  | SELARI | 420 | 280 | 33% |  | -1.45 |  |  | 287 | -3.97 | 5.79 |  |  |
+| N75X17  | SELARI | 409 | 269 | 42% |  | -2.18 |  |  | 279 | 0.86 | -6.10 |  |  |
+| N45X16  | SELARI | 415 | 275 | 36% |  | -0.29 |  |  | 276 | -2.94 | 4.94 |  |  |
+| N56X17  | SELARI | 424 | 284 | 37% |  | -1.33 |  |  | 271 | -2.16 | 1.22 |  |  |
+| N48X36  | SELARI | 346 | 230 | 40% |  | -0.56 |  |  | 264 | -1.75 | 3.51 |  |  |
+| N54X36  | SELARI | 425 | 280 | 25% |  | -1.72 |  |  | 263 | -5.33 | 6.10 |  |  |
+| M82 Arthur Hill Rotasi Sasaran 10% | SELARI | 534 | 10 | 60% | 61% | 1.86 | 1.84 | 38 | 258 | -1.30 | -2.88 | -0.1 | 0.0 |
+| N76X36  | SELARI | 410 | 270 | 21% |  | -1.40 |  |  | 247 | -5.16 | 5.20 |  |  |
+| N36X16  | SELARI | 389 | 259 | 34% |  | -1.43 |  |  | 245 | -3.76 | 3.95 |  |  |
+| N45X36  | SELARI | 414 | 273 | 33% |  | -1.16 |  |  | 245 | -5.26 | 5.89 |  |  |
+| N29X36  | SELARI | 429 | 285 | 24% |  | -1.62 |  |  | 241 | -6.39 | 5.23 |  |  |
+| N42X36  | SELARI | 315 | 229 | 39% |  | -0.88 |  |  | 239 | -2.68 | 6.03 |  |  |
+| N36X36  | SELARI | 388 | 259 | 32% |  | -1.31 |  |  | 237 | -4.42 | 4.69 |  |  |
+| N27X16  | SELARI | 409 | 269 | 34% |  | -0.92 |  |  | 235 | -3.22 | 2.85 |  |  |
+| N24X17  | SELARI | 386 | 280 | 36% |  | -1.79 |  |  | 233 | -2.44 | 0.61 |  |  |
+| N42X16  | SELARI | 318 | 232 | 41% |  | -1.00 |  |  | 232 | -2.61 | 4.57 |  |  |
+| N47X16  | SELARI | 395 | 260 | 31% |  | -1.55 |  |  | 228 | -4.73 | 4.23 |  |  |
+| N28X14  | SELARI | 422 | 282 | 39% |  | -1.84 |  |  | 226 | 0.16 | -3.13 |  |  |
+| N09X36  | SELARI | 370 | 255 | 24% |  | -1.93 |  |  | 224 | -5.11 | 4.78 |  |  |
+| N75X14  | SELARI | 409 | 269 | 49% |  | -1.64 |  |  | 222 | 4.26 | -6.78 |  |  |
+| N36X14  | SELARI | 389 | 260 | 34% |  | -1.64 |  |  | 217 | -1.84 | -0.76 |  |  |
+| N43X36  | SELARI | 370 | 256 | 23% |  | -2.23 |  |  | 216 | -5.72 | 4.12 |  |  |
+| N47X36  | SELARI | 394 | 260 | 27% |  | -1.99 |  |  | 204 | -6.21 | 3.96 |  |  |
+| N25X36  | SELARI | 335 | 273 | 32% |  | -1.83 |  |  | 203 | -5.61 | 4.86 |  |  |
+| N42X17  | SELARI | 314 | 230 | 43% |  | -1.43 |  |  | 203 | 0.07 | -2.84 |  |  |
+| N53X36  | SELARI | 321 | 268 | 32% |  | -2.02 |  |  | 199 | -5.48 | 4.77 |  |  |
+| N27X36  | SELARI | 410 | 270 | 33% |  | -1.17 |  |  | 186 | -6.32 | 3.72 |  |  |
+| N68X16  | SELARI | 300 | 201 | 31% |  | -1.31 |  |  | 185 | -4.12 | 3.75 |  |  |
+| M54 IBD Power Trend | SELARI | 271 | 26 | 27% | 30% | -0.85 | 3.37 | 37 | 184 | -6.24 | 6.49 | -0.3 | -1.5 |
+| N40X16  | SELARI | 316 | 203 | 39% |  | -0.77 |  |  | 182 | -3.00 | 3.02 |  |  |
+| N68X36  | SELARI | 296 | 200 | 28% |  | -1.84 |  |  | 180 | -5.10 | 3.78 |  |  |
+| N24X16  | SELARI | 372 | 280 | 28% |  | -1.48 |  |  | 174 | -6.84 | 3.73 |  |  |
+| N25X17  | SELARI | 305 | 261 | 37% |  | -2.04 |  |  | 171 | -3.23 | 0.17 |  |  |
+| N54X16  | SELARI | 434 | 288 | 28% |  | -1.51 |  |  | 170 | -7.78 | 3.41 |  |  |
+| N28X17  | SELARI | 422 | 282 | 34% |  | -2.23 |  |  | 169 | -1.81 | -1.97 |  |  |
+| N42X14  | SELARI | 304 | 223 | 48% |  | -0.22 |  |  | 168 | 1.43 | -2.49 |  |  |
+| N07X16  | SELARI | 325 | 218 | 31% |  | -2.59 |  |  | 165 | -6.23 | 2.74 |  |  |
+| N07X36  | SELARI | 321 | 217 | 27% |  | -2.51 |  |  | 162 | -6.88 | 3.38 |  |  |
+| N53X17  | SELARI | 287 | 253 | 37% |  | -2.33 |  |  | 161 | -3.55 | 0.19 |  |  |
+| N53X16  | SELARI | 291 | 259 | 29% |  | -1.91 |  |  | 156 | -6.87 | 4.48 |  |  |
+| N25X16  | SELARI | 307 | 265 | 30% |  | -1.67 |  |  | 154 | -6.96 | 4.24 |  |  |
+| N22X36  | SELARI | 302 | 208 | 33% |  | -1.49 |  |  | 150 | -7.39 | 4.11 |  |  |
+| N22X14  | SELARI | 306 | 209 | 29% |  | -1.12 |  |  | 147 | -3.88 | 0.64 |  |  |
+| N33X14  | SELARI | 290 | 206 | 33% |  | -0.90 |  |  | 144 | -3.41 | 1.33 |  |  |
+| N22X16  | SELARI | 301 | 208 | 37% |  | -1.60 |  |  | 140 | -7.08 | 3.31 |  |  |
+| N40X36  | SELARI | 281 | 177 | 27% |  | -2.03 |  |  | 130 | -6.59 | 2.93 |  |  |
+| N38X36  | SELARI | 233 | 131 | 20% |  | -3.57 |  |  | 126 | -6.40 | 1.93 |  |  |
+| N33X16  | SELARI | 281 | 206 | 34% |  | -2.25 |  |  | 121 | -8.62 | 3.08 |  |  |
+| M23 Breitstein Kapitulasi + Kesinambungan | SELARI | 130 | 114 | 24% | 22% | -0.25 | 0.55 | 10 | 117 | -1.02 | 7.53 | 0.4 | -1.2 |
+| N33X36  | SELARI | 281 | 202 | 36% |  | -1.87 |  |  | 116 | -9.00 | 3.49 |  |  |
+| M88 O'Neil Shakeout +3 | SELARI | 165 | 13 | 38% | 32% | 3.35 | 5.56 | 32 | 114 | -7.63 | 9.85 | 0.5 | -0.4 |
+| M27 Price Action 4 Tiang | SELARI | 119 | 65 | 31% | 35% | -0.22 | 0.36 | 7 | 100 | -0.58 | -0.24 | -0.8 | -0.6 |
+| N202X36  | SELARI | 174 | 111 | 29% |  | 0.13 |  |  | 91 | -4.49 | 4.81 |  |  |
+| M06 Minervini VCP Breakout | SELARI | 128 | 50 | 30% | 33% | -0.74 | 2.49 | 29 | 90 | -7.20 | 7.40 | -0.5 | -1.8 |
+| M133 Bull Hook (Crabel) | SELARI | 99 | 67 | 36% | 41% | -0.80 | 0.68 | 10 | 88 | -0.89 | -0.10 | -0.9 | -1.7 |
+| N31X36  | SELARI | 210 | 169 | 35% |  | -2.47 |  |  | 79 | -10.69 | 3.03 |  |  |
+| N37X17  | SELARI | 119 | 102 | 44% |  | 0.43 |  |  | 79 | -1.61 | 2.51 |  |  |
+| M48 Cooper 1-2-3-4 | SELARI | 105 | 17 | 41% | 34% | 4.70 | 2.79 | 30 | 76 | -6.15 | 10.97 | 0.6 | 0.3 |
+| N57X16  | SELARI | 149 | 108 | 21% |  | -4.66 |  |  | 71 | -8.43 | 1.70 |  |  |
+| N35X36  | SELARI | 155 | 132 | 33% |  | -1.99 |  |  | 69 | -9.81 | 4.78 |  |  |
+| N37X16  | SELARI | 116 | 100 | 40% |  | -0.84 |  |  | 68 | -5.94 | 5.60 |  |  |
+| N37X36  | SELARI | 117 | 101 | 37% |  | -0.28 |  |  | 67 | -5.91 | 6.47 |  |  |
+| N57X36  | SELARI | 147 | 107 | 24% |  | -4.22 |  |  | 65 | -9.69 | 2.73 |  |  |
+| M100 Bulkowski Segi Empat & Segi Tiga Menaik | SELARI | 85 | 45 | 47% | 46% | -1.32 | 1.32 | 29 | 62 | -1.28 | -1.16 | 0.0 | -1.9 |
+| N37X14  | SELARI | 114 | 98 | 38% |  | -0.36 |  |  | 62 | -1.40 | -0.83 |  |  |
+| N50X17  | SELARI | 99 | 77 | 44% |  | -0.74 |  |  | 60 | -1.07 | 1.04 |  |  |
+| N80X36  | SELARI | 139 | 117 | 36% |  | -2.05 |  |  | 60 | -10.01 | 4.55 |  |  |
+| N50X14  | SELARI | 99 | 77 | 48% |  | -0.02 |  |  | 59 | 1.45 | -1.43 |  |  |
+| N39X36  | SELARI | 132 | 74 | 32% |  | -3.02 |  |  | 51 | -8.79 | 2.09 |  |  |
+| N64X17  | SELARI | 85 | 72 | 49% |  | -0.17 |  |  | 50 | -1.46 | -0.07 |  |  |
+| N06X36  | SELARI | 77 | 56 | 5% |  | -5.02 |  |  | 48 | -6.29 | -0.69 |  |  |
+| N201X36  | SELARI | 152 | 68 | 28% |  | -2.60 |  |  | 46 | -7.39 | 1.18 |  |  |
+| M101 Bulkowski: Tiga lembah menaik | SELARI | 65 | 30 | 37% | 35% | -0.74 | 3.46 | 33 | 44 | -7.89 | 12.16 | 0.2 | -1.6 |
+| N124X36  | SELARI | 77 | 70 | 37% |  | 0.25 |  |  | 41 | -7.31 | 8.33 |  |  |
+| N119X13  | SELARI | 408 | 268 | 37% |  | -2.61 |  |  | 39 | 14.20 | -3.29 |  |  |
+| N64X36  | SELARI | 84 | 72 | 44% |  | 0.04 |  |  | 39 | -6.90 | 5.07 |  |  |
+| N64X16  | SELARI | 84 | 72 | 43% |  | -0.95 |  |  | 38 | -7.21 | 3.36 |  |  |
+| N51X36  | SELARI | 69 | 47 | 32% |  | -2.59 |  |  | 37 | -6.02 | 2.44 |  |  |
+| N64X14  | SELARI | 83 | 71 | 44% |  | -0.24 |  |  | 37 | -1.43 | -0.82 |  |  |
+| M46 Jurang Naik Boleh Beli (Buyable Gap Up) | SELARI | 42 | 33 | 18% | 23% | -0.47 | 2.81 | 22 | 33 | -4.12 | 12.67 | -0.6 | -1.6 |
+| N66X36  | SELARI | 85 | 73 | 44% |  | -1.50 |  |  | 32 | -13.29 | 6.27 |  |  |
+| N51X16  | SELARI | 65 | 44 | 32% |  | -3.09 |  |  | 30 | -7.18 | 1.48 |  |  |
+| N16X13  | SELARI | 375 | 253 | 36% |  | -2.31 |  |  | 18 | 26.09 | -3.14 |  |  |
+| N203X36  | SELARI | 73 | 32 | 38% |  | -2.69 |  |  | 18 | -11.10 | 1.16 |  |  |
+| N65X14  | SELARI | 41 | 37 | 35% |  | -1.34 |  |  | 17 | -4.02 | 0.51 |  |  |
+| N204X36  | SELARI | 37 | 23 | 43% |  | 4.82 |  |  | 16 | -5.45 | 7.74 |  |  |
+| N65X36  | SELARI | 41 | 37 | 43% |  | -0.84 |  |  | 13 | -14.90 | 5.57 |  |  |
+| N75X13  | SELARI | 406 | 269 | 32% |  | -3.21 |  |  | 10 | 34.88 | -3.42 |  |  |
+| N55X13  | SELARI | 284 | 202 | 37% |  | -2.83 |  |  | 9 | 16.71 | -2.97 |  |  |
+| N73X13  | SELARI | 311 | 227 | 34% |  | -3.66 |  |  | 9 | 27.72 | -3.47 |  |  |
+| N19X13  | SELARI | 183 | 128 | 40% |  | -1.04 |  |  | 8 | 39.38 | -1.67 |  |  |
+| N119X15  | SELARI | 407 | 267 | 35% |  | -2.49 |  |  | 1 | 2.28 | -1.65 |  |  |
+| N16X15  | SELARI | 375 | 253 | 36% |  | -2.06 |  |  | 1 | 10.32 | -1.58 |  |  |
+| N42X15  | SELARI | 285 | 212 | 40% |  | -0.45 |  |  | 1 | 0.13 | -0.45 |  |  |
+| N75X15  | SELARI | 406 | 269 | 32% |  | -2.99 |  |  | 1 | 0.51 | -2.34 |  |  |
+| N124X15  | SELARI | 74 | 67 | 52% |  | 3.61 |  |  | 0 |  | 2.83 |  |  |
 
 Nota: lajur "Tutup (awal)" dan "Purata tutup" ialah maklumat sahaja (berat sebelah ke arah kena henti), tidak dipakai dalam ujian.
